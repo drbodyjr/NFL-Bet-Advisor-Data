@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 12,
-  "updatedAt": "2026-11-28T22:50:32.047899+00:00",
+  "updatedAt": "2026-11-29T03:48:00.341334+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -1182,7 +1182,7 @@
         "kind": "MONEYLINE",
         "label": "CIN",
         "confidence": 67,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1241,7 +1241,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1294,7 +1294,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1382,9 +1382,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.7395,
           "modelAway": 0.2605,
-          "marketHomeNoVig": 0.8139,
-          "marketAwayNoVig": 0.1861,
-          "homeProbabilityEdge": -0.0743
+          "marketHomeNoVig": 0.8132,
+          "marketAwayNoVig": 0.1868,
+          "homeProbabilityEdge": -0.0736
         },
         "baseHomeMargin": 8.67,
         "baseTotal": 48.22,
@@ -1396,8 +1396,8 @@
         "spread_line": 9.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 48.5,
-        "away_moneyline": 417.0,
-        "home_moneyline": -548.0
+        "away_moneyline": 415.0,
+        "home_moneyline": -546.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.13,
@@ -1501,7 +1501,7 @@
         "kind": "MONEYLINE",
         "label": "HOU",
         "confidence": 64,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1560,7 +1560,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1613,7 +1613,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1701,9 +1701,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6966,
           "modelAway": 0.3034,
-          "marketHomeNoVig": 0.7369,
-          "marketAwayNoVig": 0.2631,
-          "homeProbabilityEdge": -0.0403
+          "marketHomeNoVig": 0.7368,
+          "marketAwayNoVig": 0.2632,
+          "homeProbabilityEdge": -0.0402
         },
         "baseHomeMargin": 6.95,
         "baseTotal": 47.64,
@@ -1716,7 +1716,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 47.5,
         "away_moneyline": 265.0,
-        "home_moneyline": -330.0
+        "home_moneyline": -329.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.51,
@@ -1833,7 +1833,7 @@
         "kind": "MONEYLINE",
         "label": "NYG",
         "confidence": 63,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1875,7 +1875,7 @@
             "title": "Sérülések és kezdők",
             "weight": 10,
             "impact": -1.14,
-            "detail": "NYG: Elijah Campbell (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; NYG: Shelby Harris (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYG: Dru Phillips (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Jerry Tillery (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Jalen Travis (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; IND: Cam Taylor-Britt (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Drew Ogletree (TE) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; IND: Will Mallory (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; IND: Charvarius Ward (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; IND: Seth McGowan (RB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 1.14 pont, vendég oldal felé.",
+            "detail": "NYG: Elijah Campbell (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; NYG: Dru Phillips (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NYG: Shelby Harris (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Cam Taylor-Britt (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Jerry Tillery (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Jalen Travis (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; IND: Drew Ogletree (TE) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; IND: Will Mallory (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; IND: Charvarius Ward (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; IND: Seth McGowan (RB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 1.14 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -1892,7 +1892,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1928,7 +1928,7 @@
             "title": "Sérülések és kezdők",
             "weight": 10,
             "impact": -1.14,
-            "detail": "NYG: Elijah Campbell (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; NYG: Shelby Harris (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYG: Dru Phillips (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Jerry Tillery (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Jalen Travis (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; IND: Cam Taylor-Britt (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Drew Ogletree (TE) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; IND: Will Mallory (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; IND: Charvarius Ward (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; IND: Seth McGowan (RB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 1.14 pont, vendég oldal felé.",
+            "detail": "NYG: Elijah Campbell (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; NYG: Dru Phillips (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NYG: Shelby Harris (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Cam Taylor-Britt (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Jerry Tillery (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Jalen Travis (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; IND: Drew Ogletree (TE) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; IND: Will Mallory (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; IND: Charvarius Ward (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; IND: Seth McGowan (RB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 1.14 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -1945,7 +1945,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1987,7 +1987,7 @@
             "title": "Sérülések és kezdők",
             "weight": 10,
             "impact": 0.1,
-            "detail": "NYG: Elijah Campbell (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; NYG: Shelby Harris (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYG: Dru Phillips (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Jerry Tillery (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Jalen Travis (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; IND: Cam Taylor-Britt (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Drew Ogletree (TE) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; IND: Will Mallory (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; IND: Charvarius Ward (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; IND: Seth McGowan (RB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 0.10 pont, magasabb total felé.",
+            "detail": "NYG: Elijah Campbell (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; NYG: Dru Phillips (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NYG: Shelby Harris (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Cam Taylor-Britt (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; IND: Jerry Tillery (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; IND: Jalen Travis (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; IND: Drew Ogletree (TE) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; IND: Will Mallory (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; IND: Charvarius Ward (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; IND: Seth McGowan (RB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 0.10 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -2033,9 +2033,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.3838,
           "modelAway": 0.6162,
-          "marketHomeNoVig": 0.3085,
-          "marketAwayNoVig": 0.6915,
-          "homeProbabilityEdge": 0.0752
+          "marketHomeNoVig": 0.3027,
+          "marketAwayNoVig": 0.6973,
+          "homeProbabilityEdge": 0.0811
         },
         "baseHomeMargin": -3.99,
         "baseTotal": 43.34,
@@ -2047,8 +2047,8 @@
         "spread_line": -5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": -255.0,
-        "home_moneyline": 212.0
+        "away_moneyline": -263.0,
+        "home_moneyline": 218.0
       },
       "injuryImpact": {
         "spreadAdjustment": -1.14,
@@ -2183,7 +2183,7 @@
         "kind": "MONEYLINE",
         "label": "JAX",
         "confidence": 73,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2242,7 +2242,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2295,7 +2295,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2383,9 +2383,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.8582,
           "modelAway": 0.1418,
-          "marketHomeNoVig": 0.8666,
-          "marketAwayNoVig": 0.1334,
-          "homeProbabilityEdge": -0.0083
+          "marketHomeNoVig": 0.8664,
+          "marketAwayNoVig": 0.1336,
+          "homeProbabilityEdge": -0.0082
         },
         "baseHomeMargin": 14.48,
         "baseTotal": 48.24,
@@ -2398,7 +2398,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 48.5,
         "away_moneyline": 620.0,
-        "home_moneyline": -920.0
+        "home_moneyline": -910.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.02,
@@ -2483,7 +2483,7 @@
         "kind": "MONEYLINE",
         "label": "NYJ",
         "confidence": 59,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2542,7 +2542,7 @@
         "kind": "SPREAD",
         "label": "MIA +5.5",
         "confidence": 63,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2595,7 +2595,7 @@
         "kind": "OVER",
         "label": "Over 39.5",
         "confidence": 57,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2683,9 +2683,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4658,
           "modelAway": 0.5342,
-          "marketHomeNoVig": 0.3069,
-          "marketAwayNoVig": 0.6931,
-          "homeProbabilityEdge": 0.1589
+          "marketHomeNoVig": 0.3081,
+          "marketAwayNoVig": 0.6919,
+          "homeProbabilityEdge": 0.1577
         },
         "baseHomeMargin": -1.16,
         "baseTotal": 41.63,
@@ -2697,8 +2697,8 @@
         "spread_line": -5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 39.5,
-        "away_moneyline": -259.0,
-        "home_moneyline": 213.0
+        "away_moneyline": -257.0,
+        "home_moneyline": 212.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.43,
@@ -2794,13 +2794,13 @@
         "kind": "MONEYLINE",
         "label": "MIN",
         "confidence": 64,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +6.3 (alap +6.0, sérülési korrekció +0.24)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +6.2 (alap +5.9, sérülési korrekció +0.24)."
           },
           {
             "title": "2026-os szezon",
@@ -2830,7 +2830,7 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin +7.0 (hazai handicap -7.0)."
+            "detail": "A referencia piaci hazai margin +6.5 (hazai handicap -6.5)."
           },
           {
             "title": "Sérülések és kezdők",
@@ -2853,13 +2853,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin +6.3, piaci margin +7.0; edge -0.7, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin +6.2, piaci margin +6.5; edge -0.3, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -2906,7 +2906,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2968,10 +2968,10 @@
         "underRisk": 41.5
       },
       "forecast": {
-        "homeMargin": 6.26,
+        "homeMargin": 6.16,
         "rawHomeMargin": 5.78,
-        "marketHomeMargin": 7.0,
-        "spreadEdge": -0.74,
+        "marketHomeMargin": 6.5,
+        "spreadEdge": -0.34,
         "total": 41.25,
         "rawTotal": 41.42,
         "marketTotal": 41.5,
@@ -2992,24 +2992,24 @@
         "overFairOdds": 2.03,
         "underFairOdds": 1.971,
         "moneylineProbabilities": {
-          "modelHome": 0.6723,
-          "modelAway": 0.3277,
-          "marketHomeNoVig": 0.7269,
-          "marketAwayNoVig": 0.2731,
-          "homeProbabilityEdge": -0.0546
+          "modelHome": 0.6696,
+          "modelAway": 0.3304,
+          "marketHomeNoVig": 0.7214,
+          "marketAwayNoVig": 0.2786,
+          "homeProbabilityEdge": -0.0518
         },
-        "baseHomeMargin": 6.02,
+        "baseHomeMargin": 5.92,
         "baseTotal": 41.47,
         "injurySpreadAdjustment": 0.24,
         "injuryTotalAdjustment": -0.22,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": 7.0,
+        "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": 252.0,
-        "home_moneyline": -310.0
+        "away_moneyline": 245.0,
+        "home_moneyline": -301.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.24,
@@ -3149,7 +3149,7 @@
         "kind": "MONEYLINE",
         "label": "NE",
         "confidence": 60,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3208,7 +3208,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3261,7 +3261,7 @@
         "kind": "OVER",
         "label": "Over 35.5",
         "confidence": 60,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3349,9 +3349,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4499,
           "modelAway": 0.5501,
-          "marketHomeNoVig": 0.4176,
-          "marketAwayNoVig": 0.5824,
-          "homeProbabilityEdge": 0.0323
+          "marketHomeNoVig": 0.3908,
+          "marketAwayNoVig": 0.6092,
+          "homeProbabilityEdge": 0.0591
         },
         "baseHomeMargin": -1.7,
         "baseTotal": 40.0,
@@ -3363,8 +3363,8 @@
         "spread_line": -3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 35.5,
-        "away_moneyline": -154.0,
-        "home_moneyline": 130.0
+        "away_moneyline": -173.0,
+        "home_moneyline": 146.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.65,
@@ -3560,7 +3560,7 @@
         "kind": "MONEYLINE",
         "label": "WAS",
         "confidence": 65,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3619,7 +3619,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3672,7 +3672,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3760,9 +3760,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.3326,
           "modelAway": 0.6674,
-          "marketHomeNoVig": 0.2496,
-          "marketAwayNoVig": 0.7504,
-          "homeProbabilityEdge": 0.083
+          "marketHomeNoVig": 0.255,
+          "marketAwayNoVig": 0.745,
+          "homeProbabilityEdge": 0.0776
         },
         "baseHomeMargin": -5.84,
         "baseTotal": 43.68,
@@ -3774,8 +3774,8 @@
         "spread_line": -6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": -356.0,
-        "home_moneyline": 285.0
+        "away_moneyline": -344.0,
+        "home_moneyline": 277.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.78,
@@ -3861,7 +3861,7 @@
         "kind": "MONEYLINE",
         "label": "SF",
         "confidence": 62,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3920,7 +3920,7 @@
         "kind": "SPREAD",
         "label": "SF +1.5",
         "confidence": 67,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3973,7 +3973,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4061,9 +4061,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.636,
           "modelAway": 0.364,
-          "marketHomeNoVig": 0.477,
-          "marketAwayNoVig": 0.523,
-          "homeProbabilityEdge": 0.159
+          "marketHomeNoVig": 0.478,
+          "marketAwayNoVig": 0.522,
+          "homeProbabilityEdge": 0.158
         },
         "baseHomeMargin": 4.69,
         "baseTotal": 43.56,
@@ -4075,7 +4075,7 @@
         "spread_line": -1.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": -120.0,
+        "away_moneyline": -119.0,
         "home_moneyline": 101.0
       },
       "injuryImpact": {
@@ -4203,13 +4203,13 @@
         "kind": "MONEYLINE",
         "label": "CLE",
         "confidence": 62,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +4.2 (alap +3.8, sérülési korrekció +0.48)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +4.6 (alap +4.1, sérülési korrekció +0.48)."
           },
           {
             "title": "2026-os szezon",
@@ -4239,7 +4239,7 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin +4.5 (hazai handicap -4.5)."
+            "detail": "A referencia piaci hazai margin +6.0 (hazai handicap -6.0)."
           },
           {
             "title": "Sérülések és kezdők",
@@ -4262,13 +4262,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin +4.2, piaci margin +4.5; edge -0.2, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin +4.6, piaci margin +6.0; edge -1.4, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -4315,7 +4315,7 @@
         "kind": "OVER",
         "label": "Over 38.5",
         "confidence": 59,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4377,10 +4377,10 @@
         "underRisk": 38.5
       },
       "forecast": {
-        "homeMargin": 4.25,
+        "homeMargin": 4.55,
         "rawHomeMargin": 3.59,
-        "marketHomeMargin": 4.5,
-        "spreadEdge": -0.25,
+        "marketHomeMargin": 6.0,
+        "spreadEdge": -1.45,
         "total": 42.34,
         "rawTotal": 46.54,
         "marketTotal": 38.5,
@@ -4401,24 +4401,24 @@
         "overFairOdds": 1.631,
         "underFairOdds": 2.585,
         "moneylineProbabilities": {
-          "modelHome": 0.6101,
-          "modelAway": 0.3899,
-          "marketHomeNoVig": 0.6768,
-          "marketAwayNoVig": 0.3232,
-          "homeProbabilityEdge": -0.0667
+          "modelHome": 0.6186,
+          "modelAway": 0.3814,
+          "marketHomeNoVig": 0.7114,
+          "marketAwayNoVig": 0.2886,
+          "homeProbabilityEdge": -0.0928
         },
-        "baseHomeMargin": 3.77,
+        "baseHomeMargin": 4.07,
         "baseTotal": 42.12,
         "injurySpreadAdjustment": 0.48,
         "injuryTotalAdjustment": 0.22,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": 4.5,
+        "spread_line": 6.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 38.5,
-        "away_moneyline": 197.0,
-        "home_moneyline": -239.0
+        "away_moneyline": 233.0,
+        "home_moneyline": -285.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.48,
@@ -4543,7 +4543,7 @@
         "kind": "MONEYLINE",
         "label": "TB",
         "confidence": 60,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4591,7 +4591,7 @@
             "title": "Sérülések és kezdők",
             "weight": 10,
             "impact": 0.1,
-            "detail": "CAR: Patrick Jones II (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Feleipe Franks (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CAR: Bobby Okereke (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Jackson Kuwatch (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Antoine Winfield Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TB: Tez Johnson (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TB: SirVocea Dennis (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Elijah Simmons (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, hazai oldal felé.",
+            "detail": "CAR: Patrick Jones II (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Feleipe Franks (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CAR: Bobby Okereke (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Jackson Kuwatch (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Tez Johnson (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TB: Antoine Winfield Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TB: SirVocea Dennis (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Elijah Simmons (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -4601,7 +4601,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4643,7 +4643,7 @@
             "title": "Sérülések és kezdők",
             "weight": 10,
             "impact": 0.1,
-            "detail": "CAR: Patrick Jones II (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Feleipe Franks (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CAR: Bobby Okereke (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Jackson Kuwatch (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Antoine Winfield Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TB: Tez Johnson (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TB: SirVocea Dennis (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Elijah Simmons (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, hazai oldal felé.",
+            "detail": "CAR: Patrick Jones II (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Feleipe Franks (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CAR: Bobby Okereke (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Jackson Kuwatch (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Tez Johnson (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TB: Antoine Winfield Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TB: SirVocea Dennis (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Elijah Simmons (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -4653,7 +4653,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-11-28T22:50:32.047899+00:00",
+        "updated": "2026-11-29T03:48:00.341334+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4701,7 +4701,7 @@
             "title": "Sérülések és kezdők",
             "weight": 10,
             "impact": 0.16,
-            "detail": "CAR: Patrick Jones II (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Feleipe Franks (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CAR: Bobby Okereke (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Jackson Kuwatch (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Antoine Winfield Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TB: Tez Johnson (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TB: SirVocea Dennis (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Elijah Simmons (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.16 pont, magasabb total felé.",
+            "detail": "CAR: Patrick Jones II (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Feleipe Franks (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CAR: Bobby Okereke (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; CAR: Jackson Kuwatch (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Tez Johnson (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TB: Antoine Winfield Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TB: SirVocea Dennis (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TB: Elijah Simmons (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.16 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -4740,9 +4740,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.57,
           "modelAway": 0.43,
-          "marketHomeNoVig": 0.5928,
-          "marketAwayNoVig": 0.4072,
-          "homeProbabilityEdge": -0.0228
+          "marketHomeNoVig": 0.5996,
+          "marketAwayNoVig": 0.4004,
+          "homeProbabilityEdge": -0.0296
         },
         "baseHomeMargin": 2.38,
         "baseTotal": 44.85,
@@ -4754,8 +4754,8 @@
         "spread_line": 3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": 136.0,
-        "home_moneyline": -161.0
+        "away_moneyline": 140.0,
+        "home_moneyline": -166.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.1,
