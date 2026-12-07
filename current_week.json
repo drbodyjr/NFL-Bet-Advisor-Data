@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "updatedAt": "2026-12-07T02:34:17.449621+00:00",
+  "updatedAt": "2026-12-07T07:58:55.326464+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -2801,9 +2801,9 @@
       "away": "HOU",
       "home": "PIT",
       "venue": "Acrisure Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 10,
+      "homeScore": 13,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "PIT",
@@ -3041,13 +3041,13 @@
         "kind": "MONEYLINE",
         "label": "SEA",
         "confidence": 61,
-        "updated": "2026-12-07T02:34:17.449621+00:00",
+        "updated": "2026-12-07T07:58:55.326464+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +3.9 (alap +3.6, sérülési korrekció +0.34)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +3.8 (alap +3.5, sérülési korrekció +0.34)."
           },
           {
             "title": "2026-os szezon",
@@ -3083,7 +3083,7 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin +7.0 (hazai handicap -7.0)."
+            "detail": "A referencia piaci hazai margin +6.5 (hazai handicap -6.5)."
           },
           {
             "title": "Sérülések és kezdők",
@@ -3097,15 +3097,15 @@
       },
       "spread": {
         "kind": "SPREAD",
-        "label": "DAL +7.0",
-        "confidence": 62,
-        "updated": "2026-12-07T02:34:17.449621+00:00",
+        "label": "DAL +6.5",
+        "confidence": 61,
+        "updated": "2026-12-07T07:58:55.326464+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +3.9 (alap +3.6, sérülési korrekció +0.34), piaci margin +7.0; edge -3.1."
+            "detail": "Sérülésekkel korrigált hazai margin +3.8 (alap +3.5, sérülési korrekció +0.34), piaci margin +6.5; edge -2.7."
           },
           {
             "title": "2026-os szezon",
@@ -3151,7 +3151,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-07T02:34:17.449621+00:00",
+        "updated": "2026-12-07T07:58:55.326464+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3212,48 +3212,48 @@
         "underRisk": 51.5
       },
       "forecast": {
-        "homeMargin": 3.91,
+        "homeMargin": 3.81,
         "rawHomeMargin": 2.71,
-        "marketHomeMargin": 7.0,
-        "spreadEdge": -3.09,
-        "total": 49.86,
-        "rawTotal": 49.33,
+        "marketHomeMargin": 6.5,
+        "spreadEdge": -2.69,
+        "total": 49.85,
+        "rawTotal": 49.3,
         "marketTotal": 51.5,
-        "totalEdge": -1.64,
-        "leagueTotalPrior": 46.16,
+        "totalEdge": -1.65,
+        "leagueTotalPrior": 46.04,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
         "totalThreshold": 2.0,
         "modelVersion": "v4-historical-market",
         "totalSigma": 12.92,
         "totalMarketWeight": 0.55,
-        "expectedHomePoints": 25.38,
-        "expectedAwayPoints": 23.95,
+        "expectedHomePoints": 25.37,
+        "expectedAwayPoints": 23.93,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4495,
-        "underProbability": 0.5505,
-        "overFairOdds": 2.225,
-        "underFairOdds": 1.817,
+        "overProbability": 0.4492,
+        "underProbability": 0.5508,
+        "overFairOdds": 2.226,
+        "underFairOdds": 1.816,
         "moneylineProbabilities": {
-          "modelHome": 0.6043,
-          "modelAway": 0.3957,
-          "marketHomeNoVig": 0.7375,
-          "marketAwayNoVig": 0.2625,
-          "homeProbabilityEdge": -0.1332
+          "modelHome": 0.6014,
+          "modelAway": 0.3986,
+          "marketHomeNoVig": 0.7231,
+          "marketAwayNoVig": 0.2769,
+          "homeProbabilityEdge": -0.1217
         },
-        "baseHomeMargin": 3.57,
-        "baseTotal": 50.52,
+        "baseHomeMargin": 3.47,
+        "baseTotal": 50.51,
         "injurySpreadAdjustment": 0.34,
         "injuryTotalAdjustment": -0.66,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": 7.0,
+        "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 51.5,
-        "away_moneyline": 266.0,
-        "home_moneyline": -330.0
+        "away_moneyline": 247.0,
+        "home_moneyline": -304.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.34,
