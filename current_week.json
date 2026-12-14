@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updatedAt": "2026-12-13T20:01:39.979159+00:00",
+  "updatedAt": "2026-12-14T03:47:29.059294+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -238,9 +238,9 @@
       "away": "TB",
       "home": "BAL",
       "venue": "M&T Bank Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 33,
+      "homeScore": 32,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "TB",
@@ -471,9 +471,9 @@
       "away": "NO",
       "home": "CAR",
       "venue": "Bank of America Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 35,
+      "homeScore": 52,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "CAR",
@@ -704,9 +704,9 @@
       "away": "KC",
       "home": "CIN",
       "venue": "Paycor Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 20,
+      "homeScore": 30,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "KC",
@@ -937,9 +937,9 @@
       "away": "ATL",
       "home": "CLE",
       "venue": "Huntington Bank Field",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 13,
+      "homeScore": 27,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "CLE",
@@ -1170,9 +1170,9 @@
       "away": "TEN",
       "home": "DET",
       "venue": "Ford Field",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 24,
+      "homeScore": 31,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "DET",
@@ -1403,9 +1403,9 @@
       "away": "CHI",
       "home": "MIA",
       "venue": "Hard Rock Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 29,
+      "homeScore": 23,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "CHI",
@@ -1636,9 +1636,9 @@
       "away": "DEN",
       "home": "NYJ",
       "venue": "MetLife Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 24,
+      "homeScore": 22,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "DEN",
@@ -1869,9 +1869,9 @@
       "away": "IND",
       "home": "PHI",
       "venue": "Lincoln Financial Field",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 27,
+      "homeScore": 0,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "PHI",
@@ -2102,9 +2102,9 @@
       "away": "HOU",
       "home": "WAS",
       "venue": "Northwest Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 19,
+      "homeScore": 22,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "HOU",
@@ -2335,9 +2335,9 @@
       "away": "LAC",
       "home": "LV",
       "venue": "Allegiant Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 41,
+      "homeScore": 18,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "LV",
@@ -2559,167 +2559,6 @@
         "away_moneyline": 139.0,
         "home_moneyline": -165.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.08,
-        "totalAdjustment": -0.47,
-        "awayBurden": 2.16,
-        "homeBurden": 2.08,
-        "keyDrivers": [
-          "Jake Browning OUT: 0.60 pt",
-          "Tre' Harris OUT: 0.35 pt",
-          "Alex Harkey OUT: 0.35 pt",
-          "Dont'e Thornton Jr. OUT: 0.35 pt",
-          "Darrell Luter Jr. OUT: 0.35 pt",
-          "Malik Benson OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "LAC",
-          "name": "Jake Browning",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "LAC",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "LAC",
-          "name": "Alex Harkey",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "LV",
-          "name": "Dont'e Thornton Jr.",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "LV",
-          "name": "Darrell Luter Jr.",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "LV",
-          "name": "Malik Benson",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "LV",
-          "name": "Dalton Johnson",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "LAC",
-          "name": "Bud Dupree",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "LAC",
-          "name": "Daiyan Henley",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Soreness",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "LV",
-          "name": "Carter Runyon",
-          "position": "TE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "LV",
-          "name": "JJ Pegues",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "LV",
-          "name": "Thomas Booker IV",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "LAC",
-          "name": "Kimani Vidal",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Sprain",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "LAC",
-          "name": "Jaleel McLaughlin",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92747.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92738.png"
     },
@@ -2729,9 +2568,9 @@
       "away": "NYG",
       "home": "SEA",
       "venue": "Lumen Field",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 10,
+      "homeScore": 38,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "SEA",
@@ -2950,86 +2789,9 @@
         "spread_line": 9.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 39.5,
-        "away_moneyline": 356.0,
-        "home_moneyline": -458.0
+        "away_moneyline": 363.0,
+        "home_moneyline": -469.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": -1.19,
-        "totalAdjustment": -0.04,
-        "awayBurden": 0.06,
-        "homeBurden": 1.25,
-        "keyDrivers": [
-          "Abraham Lucas OUT: 0.55 pt",
-          "Nehemiah Pritchett OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "SEA",
-          "name": "Abraham Lucas",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Sprain",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "SEA",
-          "name": "Nehemiah Pritchett",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "SEA",
-          "name": "Jarran Reed",
-          "position": "DT",
-          "status": "DOUBTFUL",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.2,
-          "consequence": "erősen kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "SEA",
-          "name": "Quenton Nelson",
-          "position": "G",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "NYG",
-          "name": "Tyrone Tracy Jr.",
-          "position": "RB",
-          "status": "QUESTIONABLE",
-          "injury": "Strain",
-          "importance": "KIS",
-          "modelPoints": 0.06,
-          "consequence": "kérdéses; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "SEA",
-          "name": "Michael Dickson",
-          "position": "P",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.03,
-          "consequence": "kérdéses; lehetséges hatás: posztmélység"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92753.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92744.png"
     },
@@ -3039,9 +2801,9 @@
       "away": "LA",
       "home": "SF",
       "venue": "Levi's Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 12,
+      "homeScore": 27,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "SF",
@@ -3260,93 +3022,9 @@
         "spread_line": 4.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 46.5,
-        "away_moneyline": 193.0,
-        "home_moneyline": -232.0
+        "away_moneyline": 200.0,
+        "home_moneyline": -241.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.16,
-        "totalAdjustment": 0.09,
-        "awayBurden": 0.65,
-        "homeBurden": 0.49,
-        "keyDrivers": [],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "LA",
-          "name": "Josh Wallace",
-          "position": "CB",
-          "status": "DOUBTFUL",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "erősen kérdéses; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "LA",
-          "name": "Omar Speights",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Sprain",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "LA",
-          "name": "Myles Garrett",
-          "position": "DE",
-          "status": "QUESTIONABLE",
-          "injury": "",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "SF",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "status": "QUESTIONABLE",
-          "injury": "Soreness",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "SF",
-          "name": "Mike Evans",
-          "position": "WR",
-          "status": "QUESTIONABLE",
-          "injury": "Tendinitis",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "SF",
-          "name": "Dominick Puni",
-          "position": "G",
-          "status": "QUESTIONABLE",
-          "injury": "Bruise",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "SF",
-          "name": "Upton Stout",
-          "position": "CB",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92749.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92739.png"
     },
@@ -3577,95 +3255,9 @@
         "spread_line": -2.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 51.5,
-        "away_moneyline": -150.0,
-        "home_moneyline": 127.0
+        "away_moneyline": -151.0,
+        "home_moneyline": 128.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": -0.62,
-        "totalAdjustment": -0.18,
-        "awayBurden": 0.25,
-        "homeBurden": 0.87,
-        "keyDrivers": [
-          "Skyy Moore OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "GB",
-          "name": "Skyy Moore",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "BUF",
-          "name": "Greg Rousseau",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "GB",
-          "name": "Jacob Monk",
-          "position": "C",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "GB",
-          "name": "Sean Rhyan",
-          "position": "G",
-          "status": "QUESTIONABLE",
-          "injury": "Ankle",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "GB",
-          "name": "Aaron Banks",
-          "position": "G",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "GB",
-          "name": "Jonathan Ford",
-          "position": "DT",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "GB",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "status": "QUESTIONABLE",
-          "injury": "Surgery",
-          "importance": "KIS",
-          "modelPoints": 0.06,
-          "consequence": "kérdéses; lehetséges hatás: futójáték és checkdown/pass protection"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92740.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92742.png"
     },
@@ -3682,7 +3274,7 @@
         "kind": "MONEYLINE",
         "label": "JAX",
         "confidence": 64,
-        "updated": "2026-12-13T20:01:39.979159+00:00",
+        "updated": "2026-12-14T03:47:29.059294+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3740,7 +3332,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-13T20:01:39.979159+00:00",
+        "updated": "2026-12-14T03:47:29.059294+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3792,13 +3384,13 @@
         "kind": "OVER",
         "label": "Over 37.5",
         "confidence": 58,
-        "updated": "2026-12-13T20:01:39.979159+00:00",
+        "updated": "2026-12-14T03:47:29.059294+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 40.3 (alap 40.1, sérülési korrekció +0.13), referencia 37.5; edge +2.8."
+            "detail": "Sérülésekkel korrigált total 40.3 (alap 40.2, sérülési korrekció +0.13), referencia 37.5; edge +2.8."
           },
           {
             "title": "2026-os szezon",
@@ -3857,34 +3449,34 @@
         "rawHomeMargin": 5.5,
         "marketHomeMargin": 6.5,
         "spreadEdge": -0.2,
-        "total": 40.26,
-        "rawTotal": 43.34,
+        "total": 40.29,
+        "rawTotal": 43.4,
         "marketTotal": 37.5,
-        "totalEdge": 2.76,
-        "leagueTotalPrior": 45.9,
+        "totalEdge": 2.79,
+        "leagueTotalPrior": 46.18,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
         "totalThreshold": 2.0,
         "modelVersion": "v4-historical-market",
-        "totalSigma": 12.93,
+        "totalSigma": 13.18,
         "totalMarketWeight": 0.55,
-        "expectedHomePoints": 23.17,
-        "expectedAwayPoints": 20.17,
+        "expectedHomePoints": 23.2,
+        "expectedAwayPoints": 20.2,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5845,
-        "underProbability": 0.4155,
-        "overFairOdds": 1.711,
-        "underFairOdds": 2.407,
+        "overProbability": 0.5838,
+        "underProbability": 0.4162,
+        "overFairOdds": 1.713,
+        "underFairOdds": 2.403,
         "moneylineProbabilities": {
           "modelHome": 0.6635,
           "modelAway": 0.3365,
-          "marketHomeNoVig": 0.7114,
-          "marketAwayNoVig": 0.2886,
-          "homeProbabilityEdge": -0.0479
+          "marketHomeNoVig": 0.7096,
+          "marketAwayNoVig": 0.2904,
+          "homeProbabilityEdge": -0.0461
         },
         "baseHomeMargin": 5.7,
-        "baseTotal": 40.13,
+        "baseTotal": 40.16,
         "injurySpreadAdjustment": 0.6,
         "injuryTotalAdjustment": 0.13,
         "injuryApplied": true
@@ -3893,8 +3485,8 @@
         "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 37.5,
-        "away_moneyline": 233.0,
-        "home_moneyline": -285.0
+        "away_moneyline": 231.0,
+        "home_moneyline": -282.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.6,
