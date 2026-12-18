@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updatedAt": "2026-12-18T05:12:55.147110+00:00",
+  "updatedAt": "2026-12-18T11:26:51.131837+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -245,7 +245,7 @@
         "kind": "MONEYLINE",
         "label": "SEA",
         "confidence": 68,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -295,7 +295,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy night 2.82°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy night 2.23°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -304,7 +304,7 @@
         "kind": "SPREAD",
         "label": "PHI +11.5",
         "confidence": 60,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -348,7 +348,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy night 2.82°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy night 2.23°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -357,7 +357,7 @@
         "kind": "OVER",
         "label": "Over 38.5",
         "confidence": 58,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -407,7 +407,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy night 2.82°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy night 2.23°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -445,9 +445,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.2482,
           "modelAway": 0.7518,
-          "marketHomeNoVig": 0.1676,
-          "marketAwayNoVig": 0.8324,
-          "homeProbabilityEdge": 0.0806
+          "marketHomeNoVig": 0.1674,
+          "marketAwayNoVig": 0.8326,
+          "homeProbabilityEdge": 0.0809
         },
         "baseHomeMargin": -9.18,
         "baseTotal": 40.78,
@@ -460,7 +460,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 38.5,
         "away_moneyline": -650.0,
-        "home_moneyline": 473.0
+        "home_moneyline": 474.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.64,
@@ -617,7 +617,7 @@
         "kind": "MONEYLINE",
         "label": "BUF",
         "confidence": 61,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -667,7 +667,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy -1.3°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy -1.28°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -676,7 +676,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -720,7 +720,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy -1.3°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy -1.28°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -729,7 +729,7 @@
         "kind": "UNDER",
         "label": "Under 56.5",
         "confidence": 60,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -779,7 +779,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy -1.3°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy -1.28°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -938,7 +938,7 @@
         "kind": "MONEYLINE",
         "label": "CIN",
         "confidence": 60,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -988,7 +988,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 10.59°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 9.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -997,7 +997,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1041,7 +1041,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 10.59°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 9.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1050,7 +1050,7 @@
         "kind": "UNDER",
         "label": "Under 55.5",
         "confidence": 59,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1100,7 +1100,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 10.59°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 9.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1287,7 +1287,7 @@
         "kind": "MONEYLINE",
         "label": "GB",
         "confidence": 67,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1337,7 +1337,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 2.65°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 3.45°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1346,7 +1346,7 @@
         "kind": "SPREAD",
         "label": "MIA +13.5",
         "confidence": 65,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1390,7 +1390,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 2.65°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 3.45°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1399,7 +1399,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1449,7 +1449,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 2.65°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 3.45°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1487,9 +1487,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.7642,
           "modelAway": 0.2358,
-          "marketHomeNoVig": 0.8613,
-          "marketAwayNoVig": 0.1387,
-          "homeProbabilityEdge": -0.097
+          "marketHomeNoVig": 0.8627,
+          "marketAwayNoVig": 0.1373,
+          "homeProbabilityEdge": -0.0985
         },
         "baseHomeMargin": 9.72,
         "baseTotal": 43.68,
@@ -1501,8 +1501,8 @@
         "spread_line": 13.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 42.5,
-        "away_moneyline": 593.0,
-        "home_moneyline": -860.0
+        "away_moneyline": 600.0,
+        "home_moneyline": -880.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.77,
@@ -1646,7 +1646,7 @@
         "kind": "MONEYLINE",
         "label": "JAX",
         "confidence": 60,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1696,7 +1696,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: rain 14.12°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: rain 13.65°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1705,7 +1705,7 @@
         "kind": "SPREAD",
         "label": "JAX +3.0",
         "confidence": 66,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1749,7 +1749,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: rain 14.12°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: rain 13.65°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1758,7 +1758,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1808,7 +1808,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: rain 14.12°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: rain 13.65°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1846,9 +1846,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4503,
           "modelAway": 0.5497,
-          "marketHomeNoVig": 0.6062,
-          "marketAwayNoVig": 0.3938,
-          "homeProbabilityEdge": -0.1559
+          "marketHomeNoVig": 0.6017,
+          "marketAwayNoVig": 0.3983,
+          "homeProbabilityEdge": -0.1514
         },
         "baseHomeMargin": -1.69,
         "baseTotal": 43.12,
@@ -1860,8 +1860,8 @@
         "spread_line": 3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": 144.0,
-        "home_moneyline": -171.0
+        "away_moneyline": 141.0,
+        "home_moneyline": -168.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.64,
@@ -2043,7 +2043,7 @@
         "kind": "MONEYLINE",
         "label": "NYG",
         "confidence": 58,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2093,7 +2093,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 3.84°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 3.93°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2102,7 +2102,7 @@
         "kind": "SPREAD",
         "label": "CLE +3.0",
         "confidence": 61,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2146,7 +2146,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 3.84°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 3.93°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2155,7 +2155,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2205,7 +2205,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 3.84°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 3.93°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2410,7 +2410,7 @@
         "kind": "MONEYLINE",
         "label": "PIT",
         "confidence": 63,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2460,7 +2460,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 4.52°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 5.02°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2469,7 +2469,7 @@
         "kind": "SPREAD",
         "label": "PIT -2.5",
         "confidence": 62,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2513,7 +2513,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 4.52°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 5.02°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2522,7 +2522,7 @@
         "kind": "OVER",
         "label": "Over 39.5",
         "confidence": 57,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2572,7 +2572,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 4.52°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 5.02°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2747,7 +2747,7 @@
         "kind": "MONEYLINE",
         "label": "TB",
         "confidence": 65,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2797,7 +2797,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 15.88°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 16.43°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2806,7 +2806,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2850,7 +2850,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 15.88°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 16.43°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2859,7 +2859,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2909,7 +2909,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 15.88°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 16.43°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3157,7 +3157,7 @@
         "kind": "MONEYLINE",
         "label": "IND",
         "confidence": 58,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3207,7 +3207,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 11.61°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 11.17°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3216,7 +3216,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3260,7 +3260,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 11.61°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 11.17°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3269,7 +3269,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3319,7 +3319,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 11.61°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 11.17°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3454,7 +3454,7 @@
         "kind": "MONEYLINE",
         "label": "WAS",
         "confidence": 64,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3504,7 +3504,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy day 7.11°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 6.69°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3513,7 +3513,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3557,7 +3557,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy day 7.11°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 6.69°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3566,7 +3566,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3616,7 +3616,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy day 7.11°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 6.69°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3654,9 +3654,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6552,
           "modelAway": 0.3448,
-          "marketHomeNoVig": 0.6851,
-          "marketAwayNoVig": 0.3149,
-          "homeProbabilityEdge": -0.0299
+          "marketHomeNoVig": 0.687,
+          "marketAwayNoVig": 0.313,
+          "homeProbabilityEdge": -0.0318
         },
         "baseHomeMargin": 5.39,
         "baseTotal": 43.13,
@@ -3668,8 +3668,8 @@
         "spread_line": 5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": 205.0,
-        "home_moneyline": -249.0
+        "away_moneyline": 207.0,
+        "home_moneyline": -251.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.27,
@@ -3933,7 +3933,7 @@
         "kind": "MONEYLINE",
         "label": "NYJ",
         "confidence": 62,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3983,7 +3983,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 21.17°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 21.06°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3992,7 +3992,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4036,7 +4036,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 21.17°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 21.06°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4045,7 +4045,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4095,7 +4095,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 21.17°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 21.06°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4133,9 +4133,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.3715,
           "modelAway": 0.6285,
-          "marketHomeNoVig": 0.3248,
-          "marketAwayNoVig": 0.6752,
-          "homeProbabilityEdge": 0.0468
+          "marketHomeNoVig": 0.3271,
+          "marketAwayNoVig": 0.6729,
+          "homeProbabilityEdge": 0.0444
         },
         "baseHomeMargin": -4.42,
         "baseTotal": 45.36,
@@ -4147,8 +4147,8 @@
         "spread_line": -5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": -236.0,
-        "home_moneyline": 196.0
+        "away_moneyline": -233.0,
+        "home_moneyline": 194.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.35,
@@ -4272,7 +4272,7 @@
         "kind": "MONEYLINE",
         "label": "LA",
         "confidence": 61,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4322,7 +4322,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 20.84°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 20.91°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4331,7 +4331,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4375,7 +4375,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 20.84°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 20.91°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4384,7 +4384,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4434,7 +4434,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 20.84°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 20.91°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4472,9 +4472,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6081,
           "modelAway": 0.3919,
-          "marketHomeNoVig": 0.6492,
-          "marketAwayNoVig": 0.3508,
-          "homeProbabilityEdge": -0.0411
+          "marketHomeNoVig": 0.653,
+          "marketAwayNoVig": 0.347,
+          "homeProbabilityEdge": -0.0449
         },
         "baseHomeMargin": 3.7,
         "baseTotal": 51.24,
@@ -4486,8 +4486,8 @@
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 51.5,
-        "away_moneyline": 174.0,
-        "home_moneyline": -208.0
+        "away_moneyline": 177.0,
+        "home_moneyline": -212.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.23,
@@ -4589,7 +4589,7 @@
         "kind": "MONEYLINE",
         "label": "DEN",
         "confidence": 63,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4639,7 +4639,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy day 16.62°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 16.13°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4648,7 +4648,7 @@
         "kind": "SPREAD",
         "label": "LV +7.0",
         "confidence": 60,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4692,7 +4692,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy day 16.62°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 16.13°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4701,7 +4701,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4751,7 +4751,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy day 16.62°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 16.13°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4789,9 +4789,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.3731,
           "modelAway": 0.6269,
-          "marketHomeNoVig": 0.2771,
-          "marketAwayNoVig": 0.7229,
-          "homeProbabilityEdge": 0.096
+          "marketHomeNoVig": 0.2769,
+          "marketAwayNoVig": 0.7231,
+          "homeProbabilityEdge": 0.0962
         },
         "baseHomeMargin": -4.37,
         "baseTotal": 46.49,
@@ -4803,7 +4803,7 @@
         "spread_line": -7.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 45.5,
-        "away_moneyline": -303.0,
+        "away_moneyline": -304.0,
         "home_moneyline": 247.0
       },
       "injuryImpact": {
@@ -4926,7 +4926,7 @@
         "kind": "MONEYLINE",
         "label": "MIN",
         "confidence": 62,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4976,7 +4976,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy night -0.29°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 0.36°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4985,7 +4985,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5029,7 +5029,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy night -0.29°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 0.36°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -5038,7 +5038,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5088,7 +5088,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: partly cloudy night -0.29°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 0.36°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -5126,9 +5126,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5553,
           "modelAway": 0.4447,
-          "marketHomeNoVig": 0.6468,
-          "marketAwayNoVig": 0.3532,
-          "homeProbabilityEdge": -0.0915
+          "marketHomeNoVig": 0.6456,
+          "marketAwayNoVig": 0.3544,
+          "homeProbabilityEdge": -0.0903
         },
         "baseHomeMargin": 1.88,
         "baseTotal": 43.6,
@@ -5140,8 +5140,8 @@
         "spread_line": 4.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 44.5,
-        "away_moneyline": 172.0,
-        "home_moneyline": -206.0
+        "away_moneyline": 171.0,
+        "home_moneyline": -205.0
       },
       "injuryImpact": {
         "spreadAdjustment": 2.08,
@@ -5297,7 +5297,7 @@
         "kind": "MONEYLINE",
         "label": "KC",
         "confidence": 67,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5355,7 +5355,7 @@
         "kind": "SPREAD",
         "label": "NE +10.5",
         "confidence": 60,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5407,7 +5407,7 @@
         "kind": "OVER",
         "label": "Over 37.5",
         "confidence": 57,
-        "updated": "2026-12-18T05:12:55.147110+00:00",
+        "updated": "2026-12-18T11:26:51.131837+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5494,9 +5494,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.688,
           "modelAway": 0.312,
-          "marketHomeNoVig": 0.8233,
-          "marketAwayNoVig": 0.1767,
-          "homeProbabilityEdge": -0.1353
+          "marketHomeNoVig": 0.8236,
+          "marketAwayNoVig": 0.1764,
+          "homeProbabilityEdge": -0.1356
         },
         "baseHomeMargin": 6.62,
         "baseTotal": 40.34,
@@ -5508,7 +5508,7 @@
         "spread_line": 10.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 37.5,
-        "away_moneyline": 444.0,
+        "away_moneyline": 445.0,
         "home_moneyline": -597.0
       },
       "injuryImpact": {
