@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updatedAt": "2026-12-20T17:21:14.653305+00:00",
+  "updatedAt": "2026-12-20T20:35:55.361755+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -925,151 +925,9 @@
         "spread_line": -3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 56.5,
-        "away_moneyline": -179.0,
-        "home_moneyline": 150.0
+        "away_moneyline": -196.0,
+        "home_moneyline": 164.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": -0.65,
-        "totalAdjustment": -0.63,
-        "awayBurden": 1.85,
-        "homeBurden": 2.5,
-        "keyDrivers": [
-          "Mitchell Tinsley OUT: 0.35 pt",
-          "Brian Parker II OUT: 0.55 pt",
-          "Jalen Davis OUT: 0.35 pt",
-          "Jacob Bayer OUT: 0.35 pt",
-          "Haynes King OUT: 0.60 pt",
-          "Sam Hecht OUT: 0.35 pt",
-          "Ikem Ekwonu OUT: 0.55 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "CAR",
-          "name": "Haynes King",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "CIN",
-          "name": "Brian Parker II",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "CAR",
-          "name": "Ikem Ekwonu",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Surgery",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "CIN",
-          "name": "Mitchell Tinsley",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "CIN",
-          "name": "Jalen Davis",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "CIN",
-          "name": "Jacob Bayer",
-          "position": "C",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "CAR",
-          "name": "Sam Hecht",
-          "position": "C",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "CIN",
-          "name": "Landon Robinson",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "CAR",
-          "name": "Devin Lloyd",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Strain",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "CAR",
-          "name": "Patrick Jones II",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "CAR",
-          "name": "TeRah Edwards",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "CAR",
-          "name": "Darren Waller",
-          "position": "TE",
-          "status": "OUT",
-          "injury": "Soreness",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92730.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92741.png"
     },
@@ -1300,141 +1158,9 @@
         "spread_line": 13.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 45.5,
-        "away_moneyline": 660.0,
-        "home_moneyline": -1000.0
+        "away_moneyline": 670.0,
+        "home_moneyline": -1020.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": -0.07,
-        "totalAdjustment": -0.47,
-        "awayBurden": 1.76,
-        "homeBurden": 1.83,
-        "keyDrivers": [
-          "Christian Haynes OUT: 0.35 pt",
-          "Brady Cook OUT: 0.60 pt",
-          "Marcellas Dial Jr. OUT: 0.35 pt",
-          "Donovan Jennings OUT: 0.35 pt",
-          "Jager Burton OUT: 0.35 pt",
-          "Brandon Cisse OUT: 0.35 pt",
-          "Aaron Banks OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "MIA",
-          "name": "Brady Cook",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "MIA",
-          "name": "Christian Haynes",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "MIA",
-          "name": "Marcellas Dial Jr.",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "GB",
-          "name": "Donovan Jennings",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "GB",
-          "name": "Jager Burton",
-          "position": "C",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "GB",
-          "name": "Brandon Cisse",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Sprain",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "GB",
-          "name": "Aaron Banks",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "MIA",
-          "name": "Dante Trader Jr.",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "GB",
-          "name": "Tanner Arkin",
-          "position": "TE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "MIA",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Soreness",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "GB",
-          "name": "MarShawn Lloyd",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92735.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92742.png"
     },
@@ -1668,158 +1394,6 @@
         "away_moneyline": 170.0,
         "home_moneyline": -203.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.46,
-        "totalAdjustment": -0.26,
-        "awayBurden": 2.36,
-        "homeBurden": 1.9,
-        "keyDrivers": [
-          "CJ Williams OUT: 0.35 pt",
-          "Bryan Thomas Jr. OUT: 0.35 pt",
-          "Trevor Lawrence OUT: 0.60 pt",
-          "Kayshon Boutte OUT: 0.35 pt",
-          "Wyatt Teller OUT: 0.35 pt",
-          "Logan Hall OUT: 0.35 pt",
-          "Ed Ingram OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "JAX",
-          "name": "Trevor Lawrence",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "JAX",
-          "name": "CJ Williams",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "JAX",
-          "name": "Bryan Thomas Jr.",
-          "position": "DE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "HOU",
-          "name": "Kayshon Boutte",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "HOU",
-          "name": "Wyatt Teller",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "HOU",
-          "name": "Logan Hall",
-          "position": "DE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "HOU",
-          "name": "Ed Ingram",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "JAX",
-          "name": "Kaevon Merriweather",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "JAX",
-          "name": "Jalen Huskey",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "JAX",
-          "name": "Albert Regis",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "JAX",
-          "name": "Jalen McLeod",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "HOU",
-          "name": "Marlin Klein",
-          "position": "TE",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "HOU",
-          "name": "Jake Hansen",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92737.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92748.png"
     },
@@ -2050,161 +1624,9 @@
         "spread_line": 2.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": 119.0,
-        "home_moneyline": -140.0
+        "away_moneyline": 116.0,
+        "home_moneyline": -137.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.23,
-        "totalAdjustment": -0.56,
-        "awayBurden": 2.33,
-        "homeBurden": 2.1,
-        "keyDrivers": [
-          "Isaiah Bond OUT: 0.35 pt",
-          "Toriano Pride Jr. OUT: 0.35 pt",
-          "Taylen Green OUT: 0.60 pt",
-          "Parker Brailsford OUT: 0.35 pt",
-          "Francis Mauigoa OUT: 0.55 pt",
-          "Darnell Mooney OUT: 0.35 pt",
-          "J.C. Davis OUT: 0.55 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "CLE",
-          "name": "Taylen Green",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "NYG",
-          "name": "Francis Mauigoa",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "NYG",
-          "name": "J.C. Davis",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "CLE",
-          "name": "Isaiah Bond",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "CLE",
-          "name": "Toriano Pride Jr.",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "CLE",
-          "name": "Parker Brailsford",
-          "position": "C",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "NYG",
-          "name": "Darnell Mooney",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "NYG",
-          "name": "Tavierre Thomas",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "CLE",
-          "name": "Justin Jefferson",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "CLE",
-          "name": "Mike Hall Jr.",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "NYG",
-          "name": "Von Miller",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "CLE",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "NYG",
-          "name": "Dominic Zvada",
-          "position": "PK",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "biztos hiányzó; lehetséges hatás: posztmélység"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92745.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92753.png"
     },
@@ -2438,178 +1860,6 @@
         "away_moneyline": 120.0,
         "home_moneyline": -142.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": -0.24,
-        "totalAdjustment": 0.17,
-        "awayBurden": 2.21,
-        "homeBurden": 2.45,
-        "keyDrivers": [
-          "Nate Wiggins OUT: 0.35 pt",
-          "Keyon Martin OUT: 0.35 pt",
-          "Emery Jones Jr. OUT: 0.55 pt",
-          "Kaden Wetjen OUT: 0.35 pt",
-          "Drew Allar OUT: 0.60 pt",
-          "Sean Murphy-Bunting OUT: 0.35 pt",
-          "Donte Kent OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "PIT",
-          "name": "Drew Allar",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "BAL",
-          "name": "Emery Jones Jr.",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "BAL",
-          "name": "Nate Wiggins",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "BAL",
-          "name": "Keyon Martin",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Concussion",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "PIT",
-          "name": "Kaden Wetjen",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "PIT",
-          "name": "Sean Murphy-Bunting",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "PIT",
-          "name": "Donte Kent",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Surgery",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "BAL",
-          "name": "Rayshawn Jenkins",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "BAL",
-          "name": "Aeneas Peebles",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "BAL",
-          "name": "John Jenkins",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "PIT",
-          "name": "Esezi Otomewo",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "PIT",
-          "name": "Jack Sawyer",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "BAL",
-          "name": "Adam Randall",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "PIT",
-          "name": "Eli Heidenreich",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "PIT",
-          "name": "Chris Boswell",
-          "position": "PK",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "biztos hiányzó; lehetséges hatás: posztmélység"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92743.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92755.png"
     },
@@ -2840,152 +2090,9 @@
         "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": 248.0,
-        "home_moneyline": -306.0
+        "away_moneyline": 246.0,
+        "home_moneyline": -303.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.74,
-        "totalAdjustment": -0.65,
-        "awayBurden": 2.7,
-        "homeBurden": 1.96,
-        "keyDrivers": [
-          "Bryce Lance OUT: 0.35 pt",
-          "Asim Richards OUT: 0.55 pt",
-          "Tyler Shough OUT: 0.60 pt",
-          "Barion Brown OUT: 0.35 pt",
-          "Martin Emerson Jr. OUT: 0.35 pt",
-          "Easton Stick OUT: 0.60 pt",
-          "Elijah Roberts OUT: 0.35 pt",
-          "Justin Skule OUT: 0.55 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "NO",
-          "name": "Tyler Shough",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Sprain",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "TB",
-          "name": "Easton Stick",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "NO",
-          "name": "Asim Richards",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "TB",
-          "name": "Justin Skule",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "NO",
-          "name": "Bryce Lance",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "NO",
-          "name": "Barion Brown",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "NO",
-          "name": "Martin Emerson Jr.",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "TB",
-          "name": "Elijah Roberts",
-          "position": "DE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "TB",
-          "name": "Antoine Winfield Jr.",
-          "position": "S",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.28,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "NO",
-          "name": "Pete Werner",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "NO",
-          "name": "Nathan Shepherd",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "TB",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Sprain",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92768.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92734.png"
     },
@@ -3216,152 +2323,9 @@
         "spread_line": 1.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 47.5,
-        "away_moneyline": 106.0,
-        "home_moneyline": -126.0
+        "away_moneyline": 110.0,
+        "home_moneyline": -130.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 1.15,
-        "totalAdjustment": -0.11,
-        "awayBurden": 2.7,
-        "homeBurden": 1.55,
-        "keyDrivers": [
-          "Shane Buechele OUT: 0.60 pt",
-          "Wanya Morris OUT: 0.55 pt",
-          "Kenneth Harris OUT: 0.35 pt",
-          "Arden Key OUT: 0.35 pt",
-          "Easton Kilty OUT: 0.35 pt",
-          "Chandler Zavala OUT: 0.35 pt",
-          "Corey Thornton OUT: 0.35 pt",
-          "Truman Jones OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "IND",
-          "name": "Shane Buechele",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Coach's Decision",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "IND",
-          "name": "Wanya Morris",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "IND",
-          "name": "Kenneth Harris",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "IND",
-          "name": "Arden Key",
-          "position": "DE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "IND",
-          "name": "Easton Kilty",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "TEN",
-          "name": "Chandler Zavala",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "TEN",
-          "name": "Corey Thornton",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "TEN",
-          "name": "Truman Jones",
-          "position": "DE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "IND",
-          "name": "Tim Smith",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "IND",
-          "name": "Drew Ogletree",
-          "position": "TE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "TEN",
-          "name": "DeMonte Capehart",
-          "position": "DT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "TEN",
-          "name": "Tatum Bethune",
-          "position": "LB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.25,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92731.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92769.png"
     },
@@ -3592,152 +2556,9 @@
         "spread_line": 5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": 239.0,
-        "home_moneyline": -293.0
+        "away_moneyline": 237.0,
+        "home_moneyline": -290.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.0,
-        "totalAdjustment": -0.63,
-        "awayBurden": 2.38,
-        "homeBurden": 2.38,
-        "keyDrivers": [
-          "Olamide Zaccheaus OUT: 0.35 pt",
-          "Cameron Williams OUT: 0.55 pt",
-          "Jack Strand OUT: 0.60 pt",
-          "Robert Longerbeam OUT: 0.35 pt",
-          "Billy Bowman Jr. OUT: 0.35 pt",
-          "Athan Kaliakmanis OUT: 0.60 pt",
-          "Tanoa Togiai OUT: 0.35 pt",
-          "Charles Omenihu OUT: 0.35 pt"
-        ],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [
-        {
-          "team": "ATL",
-          "name": "Jack Strand",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "WAS",
-          "name": "Athan Kaliakmanis",
-          "position": "QB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "NAGY",
-          "modelPoints": 0.6,
-          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "ATL",
-          "name": "Cameron Williams",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "WAS",
-          "name": "Esa Pole",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "ATL",
-          "name": "Olamide Zaccheaus",
-          "position": "WR",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "ATL",
-          "name": "Robert Longerbeam",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "ATL",
-          "name": "Billy Bowman Jr.",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "WAS",
-          "name": "Tanoa Togiai",
-          "position": "G",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "WAS",
-          "name": "Charles Omenihu",
-          "position": "DE",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "WAS",
-          "name": "Fabian Moreau",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "ATL",
-          "name": "Jam Miller",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "WAS",
-          "name": "Robert Henry Jr.",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
-        }
-      ],
-      "injurySource": "ESPN core injury feed",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92736.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92766.png"
     },
@@ -3753,14 +2574,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "NYJ",
-        "confidence": 62,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "confidence": 63,
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -4.0 (alap -4.2, sérülési korrekció +0.23)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -5.2 (alap -4.2, sérülési korrekció -0.98)."
           },
           {
             "title": "2026-os szezon",
@@ -3795,8 +2616,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.23,
-            "detail": "NYJ: Max Mitchell (OT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; NYJ: Marcelino McCrary-Ball (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Tyler Baron (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Carson Beck (QB) — QUESTIONABLE, Spasms [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Teagan Quitoriano (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.23 pont, hazai oldal felé.",
+            "impact": -0.98,
+            "detail": "NYJ: Tim Patrick (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; NYJ: Jelani Woods (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; NYJ: Trevin Wallace (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Jaden Keller (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Jack Heflin (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Tyler Baron (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Wydett Williams Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; ARI: Teagan Quitoriano (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; ARI: Josh Johnson (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; ARI: Riley Wilson (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Jared Harrison-Hunte (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Hayden Conner (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Joey Aguilar (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense] | Beépített modellhatás: 0.98 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3813,13 +2634,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin -4.0, piaci margin -4.5; edge +0.5, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin -5.2, piaci margin -4.5; edge -0.7, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3848,8 +2669,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.23,
-            "detail": "NYJ: Max Mitchell (OT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; NYJ: Marcelino McCrary-Ball (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Tyler Baron (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Carson Beck (QB) — QUESTIONABLE, Spasms [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Teagan Quitoriano (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.23 pont, hazai oldal felé.",
+            "impact": -0.98,
+            "detail": "NYJ: Tim Patrick (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; NYJ: Jelani Woods (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; NYJ: Trevin Wallace (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Jaden Keller (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Jack Heflin (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Tyler Baron (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Wydett Williams Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; ARI: Teagan Quitoriano (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; ARI: Josh Johnson (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; ARI: Riley Wilson (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Jared Harrison-Hunte (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Hayden Conner (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Joey Aguilar (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense] | Beépített modellhatás: 0.98 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3863,16 +2684,16 @@
         ]
       },
       "total": {
-        "kind": "OVER",
-        "label": "Over 42.5",
-        "confidence": 57,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "kind": "NO_BET",
+        "label": "NO BET",
+        "confidence": 0,
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 44.8 (alap 44.8, sérülési korrekció -0.03), referencia 42.5; edge +2.3."
+            "detail": "Sérülésekkel korrigált total 45.0 (alap 45.4, sérülési korrekció -0.40), referencia 43.5; eltérés +1.5, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3907,8 +2728,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.03,
-            "detail": "NYJ: Max Mitchell (OT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; NYJ: Marcelino McCrary-Ball (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Tyler Baron (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Carson Beck (QB) — QUESTIONABLE, Spasms [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Teagan Quitoriano (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.03 pont, alacsonyabb total felé.",
+            "impact": -0.4,
+            "detail": "NYJ: Tim Patrick (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; NYJ: Jelani Woods (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; NYJ: Trevin Wallace (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Jaden Keller (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Jack Heflin (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NYJ: Tyler Baron (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Wydett Williams Jr. (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; ARI: Teagan Quitoriano (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; ARI: Josh Johnson (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; ARI: Riley Wilson (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Jared Harrison-Hunte (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Hayden Conner (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Joey Aguilar (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense] | Beépített modellhatás: 0.40 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3922,20 +2743,20 @@
         ]
       },
       "totalTests": {
-        "overSafe": 39.5,
-        "overRisk": 42.5,
-        "underSafe": 45.5,
-        "underRisk": 42.5
+        "overSafe": 40.5,
+        "overRisk": 43.5,
+        "underSafe": 46.5,
+        "underRisk": 43.5
       },
       "forecast": {
-        "homeMargin": -3.99,
+        "homeMargin": -5.2,
         "rawHomeMargin": -4.16,
         "marketHomeMargin": -4.5,
-        "spreadEdge": 0.51,
-        "total": 44.79,
+        "spreadEdge": -0.7,
+        "total": 44.97,
         "rawTotal": 47.65,
-        "marketTotal": 42.5,
-        "totalEdge": 2.29,
+        "marketTotal": 43.5,
+        "totalEdge": 1.47,
         "leagueTotalPrior": 46.36,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -3947,37 +2768,42 @@
         "expectedAwayPoints": 25.04,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5688,
-        "underProbability": 0.4312,
-        "overFairOdds": 1.758,
-        "underFairOdds": 2.319,
+        "overProbability": 0.5443,
+        "underProbability": 0.4557,
+        "overFairOdds": 1.837,
+        "underFairOdds": 2.194,
         "moneylineProbabilities": {
           "modelHome": 0.3772,
           "modelAway": 0.6228,
-          "marketHomeNoVig": 0.3398,
-          "marketAwayNoVig": 0.6602,
-          "homeProbabilityEdge": 0.0374
+          "marketHomeNoVig": 0.3395,
+          "marketAwayNoVig": 0.6605,
+          "homeProbabilityEdge": 0.0377
         },
         "baseHomeMargin": -4.22,
-        "baseTotal": 44.82,
-        "injurySpreadAdjustment": 0.23,
-        "injuryTotalAdjustment": -0.03,
+        "baseTotal": 45.37,
+        "injurySpreadAdjustment": -0.98,
+        "injuryTotalAdjustment": -0.4,
         "injuryApplied": true
       },
       "market": {
         "spread_line": -4.5,
         "spread_convention": "nflverse_signed_home_margin",
-        "total_line": 42.5,
-        "away_moneyline": -219.0,
+        "total_line": 43.5,
+        "away_moneyline": -220.0,
         "home_moneyline": 183.0
       },
       "injuryImpact": {
-        "spreadAdjustment": 0.23,
-        "totalAdjustment": -0.03,
-        "awayBurden": 0.63,
-        "homeBurden": 0.4,
+        "spreadAdjustment": -0.98,
+        "totalAdjustment": -0.4,
+        "awayBurden": 1.7,
+        "homeBurden": 2.68,
         "keyDrivers": [
-          "Tyler Baron OUT: 0.35 pt"
+          "Tim Patrick OUT: 0.35 pt",
+          "Tyler Baron OUT: 0.35 pt",
+          "Josh Johnson OUT: 0.60 pt",
+          "Jared Harrison-Hunte OUT: 0.35 pt",
+          "Hayden Conner OUT: 0.35 pt",
+          "Joey Aguilar OUT: 0.60 pt"
         ],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
@@ -3985,6 +2811,36 @@
         "appliedToForecast": true
       },
       "injuries": [
+        {
+          "team": "ARI",
+          "name": "Josh Johnson",
+          "position": "QB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "NAGY",
+          "modelPoints": 0.6,
+          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
+        },
+        {
+          "team": "ARI",
+          "name": "Joey Aguilar",
+          "position": "QB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "NAGY",
+          "modelPoints": 0.6,
+          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
+        },
+        {
+          "team": "NYJ",
+          "name": "Tim Patrick",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
         {
           "team": "NYJ",
           "name": "Tyler Baron",
@@ -3997,53 +2853,93 @@
         },
         {
           "team": "ARI",
-          "name": "Carson Beck",
-          "position": "QB",
-          "status": "QUESTIONABLE",
-          "injury": "Spasms",
-          "importance": "KIS",
-          "modelPoints": 0.21,
-          "consequence": "kérdéses; lehetséges hatás: irányító/passing offense"
+          "name": "Jared Harrison-Hunte",
+          "position": "DE",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
         },
         {
-          "team": "NYJ",
-          "name": "Max Mitchell",
-          "position": "OT",
-          "status": "QUESTIONABLE",
-          "injury": "Concussion",
-          "importance": "KIS",
-          "modelPoints": 0.19,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
+          "team": "ARI",
+          "name": "Hayden Conner",
+          "position": "G",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
         },
         {
           "team": "ARI",
           "name": "Wydett Williams Jr.",
           "position": "S",
-          "status": "QUESTIONABLE",
+          "status": "OUT",
           "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.1,
-          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
+          "importance": "KÖZEPES",
+          "modelPoints": 0.28,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
         },
         {
           "team": "NYJ",
-          "name": "Marcelino McCrary-Ball",
-          "position": "LB",
-          "status": "QUESTIONABLE",
+          "name": "Jelani Woods",
+          "position": "TE",
+          "status": "OUT",
           "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "NYJ",
+          "name": "Trevin Wallace",
+          "position": "LB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "NYJ",
+          "name": "Jaden Keller",
+          "position": "LB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "NYJ",
+          "name": "Jack Heflin",
+          "position": "DT",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
         },
         {
           "team": "ARI",
           "name": "Teagan Quitoriano",
           "position": "TE",
-          "status": "QUESTIONABLE",
+          "status": "OUT",
           "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "ARI",
+          "name": "Riley Wilson",
+          "position": "LB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
         }
       ],
       "injurySource": "ESPN core injury feed",
@@ -4062,14 +2958,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "LA",
-        "confidence": 61,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "confidence": 60,
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +3.2 (alap +3.7, sérülési korrekció -0.51)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +3.0 (alap +3.7, sérülési korrekció -0.70)."
           },
           {
             "title": "2026-os szezon",
@@ -4104,8 +3000,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.51,
-            "detail": "DAL: Jake Ferguson (TE) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; DAL: KaVontae Turpin (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LA: Josh Wallace (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Omar Speights (LB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Myles Garrett (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.51 pont, vendég oldal felé.",
+            "impact": -0.7,
+            "detail": "DAL: Elijah Klein (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DAL: Camden Brown (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DAL: Alijah Clark (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; DAL: Justin Barron (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DAL: Jake Ferguson (TE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DAL: Anthony Smith (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LA: Ty Simpson (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; LA: Omar Speights (LB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Josh Wallace (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Brennan Presley (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LA: Maximus Pulley (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Larrell Murchison (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Desjuan Johnson (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.70 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4122,13 +3018,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin +3.2, piaci margin +3.5; edge -0.3, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin +3.0, piaci margin +3.5; edge -0.5, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -4157,8 +3053,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.51,
-            "detail": "DAL: Jake Ferguson (TE) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; DAL: KaVontae Turpin (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LA: Josh Wallace (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Omar Speights (LB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Myles Garrett (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.51 pont, vendég oldal felé.",
+            "impact": -0.7,
+            "detail": "DAL: Elijah Klein (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DAL: Camden Brown (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DAL: Alijah Clark (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; DAL: Justin Barron (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DAL: Jake Ferguson (TE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DAL: Anthony Smith (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LA: Ty Simpson (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; LA: Omar Speights (LB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Josh Wallace (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Brennan Presley (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LA: Maximus Pulley (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Larrell Murchison (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Desjuan Johnson (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.70 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4175,13 +3071,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 51.4 (alap 51.2, sérülési korrekció +0.12), referencia 51.5; eltérés -0.1, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 51.0 (alap 51.2, sérülési korrekció -0.20), referencia 51.5; eltérés -0.5, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -4216,8 +3112,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.12,
-            "detail": "DAL: Jake Ferguson (TE) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; DAL: KaVontae Turpin (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LA: Josh Wallace (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Omar Speights (LB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Myles Garrett (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.12 pont, magasabb total felé.",
+            "impact": -0.2,
+            "detail": "DAL: Elijah Klein (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DAL: Camden Brown (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DAL: Alijah Clark (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; DAL: Justin Barron (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DAL: Jake Ferguson (TE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DAL: Anthony Smith (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LA: Ty Simpson (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; LA: Omar Speights (LB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Josh Wallace (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Brennan Presley (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LA: Maximus Pulley (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LA: Larrell Murchison (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LA: Desjuan Johnson (DE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.20 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4237,14 +3133,14 @@
         "underRisk": 51.5
       },
       "forecast": {
-        "homeMargin": 3.19,
+        "homeMargin": 3.0,
         "rawHomeMargin": 3.75,
         "marketHomeMargin": 3.5,
-        "spreadEdge": -0.31,
-        "total": 51.37,
+        "spreadEdge": -0.5,
+        "total": 51.05,
         "rawTotal": 50.94,
         "marketTotal": 51.5,
-        "totalEdge": -0.13,
+        "totalEdge": -0.45,
         "leagueTotalPrior": 46.36,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -4256,37 +3152,44 @@
         "expectedAwayPoints": 24.09,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4961,
-        "underProbability": 0.5039,
-        "overFairOdds": 2.016,
-        "underFairOdds": 1.984,
+        "overProbability": 0.4864,
+        "underProbability": 0.5136,
+        "overFairOdds": 2.056,
+        "underFairOdds": 1.947,
         "moneylineProbabilities": {
           "modelHome": 0.6081,
           "modelAway": 0.3919,
-          "marketHomeNoVig": 0.6557,
-          "marketAwayNoVig": 0.3443,
-          "homeProbabilityEdge": -0.0476
+          "marketHomeNoVig": 0.6545,
+          "marketAwayNoVig": 0.3455,
+          "homeProbabilityEdge": -0.0464
         },
         "baseHomeMargin": 3.7,
         "baseTotal": 51.25,
-        "injurySpreadAdjustment": -0.51,
-        "injuryTotalAdjustment": 0.12,
+        "injurySpreadAdjustment": -0.7,
+        "injuryTotalAdjustment": -0.2,
         "injuryApplied": true
       },
       "market": {
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 51.5,
-        "away_moneyline": 179.0,
-        "home_moneyline": -215.0
+        "away_moneyline": 178.0,
+        "home_moneyline": -214.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.51,
-        "totalAdjustment": 0.12,
-        "awayBurden": 0.21,
-        "homeBurden": 0.72,
+        "spreadAdjustment": -0.7,
+        "totalAdjustment": -0.2,
+        "awayBurden": 1.83,
+        "homeBurden": 2.53,
         "keyDrivers": [
-          "Josh Wallace OUT: 0.35 pt"
+          "Elijah Klein OUT: 0.35 pt",
+          "Camden Brown OUT: 0.35 pt",
+          "Anthony Smith OUT: 0.35 pt",
+          "Ty Simpson OUT: 0.60 pt",
+          "Josh Wallace OUT: 0.35 pt",
+          "Brennan Presley OUT: 0.35 pt",
+          "Larrell Murchison OUT: 0.35 pt",
+          "Desjuan Johnson OUT: 0.35 pt"
         ],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
@@ -4294,6 +3197,46 @@
         "appliedToForecast": true
       },
       "injuries": [
+        {
+          "team": "LA",
+          "name": "Ty Simpson",
+          "position": "QB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "NAGY",
+          "modelPoints": 0.6,
+          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
+        },
+        {
+          "team": "DAL",
+          "name": "Elijah Klein",
+          "position": "G",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
+        },
+        {
+          "team": "DAL",
+          "name": "Camden Brown",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "DAL",
+          "name": "Anthony Smith",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
         {
           "team": "LA",
           "name": "Josh Wallace",
@@ -4306,6 +3249,76 @@
         },
         {
           "team": "LA",
+          "name": "Brennan Presley",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "LA",
+          "name": "Larrell Murchison",
+          "position": "DE",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "LA",
+          "name": "Desjuan Johnson",
+          "position": "DE",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "DAL",
+          "name": "Alijah Clark",
+          "position": "S",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.28,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
+        },
+        {
+          "team": "LA",
+          "name": "Maximus Pulley",
+          "position": "S",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.28,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
+        },
+        {
+          "team": "DAL",
+          "name": "Justin Barron",
+          "position": "LB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "DAL",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "status": "OUT",
+          "injury": "Sprain",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "LA",
           "name": "Omar Speights",
           "position": "LB",
           "status": "OUT",
@@ -4313,36 +3326,6 @@
           "importance": "KÖZEPES",
           "modelPoints": 0.25,
           "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "DAL",
-          "name": "KaVontae Turpin",
-          "position": "WR",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "LA",
-          "name": "Myles Garrett",
-          "position": "DE",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "DAL",
-          "name": "Jake Ferguson",
-          "position": "TE",
-          "status": "QUESTIONABLE",
-          "injury": "Sprain",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
         }
       ],
       "injurySource": "ESPN core injury feed",
@@ -4361,14 +3344,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "DEN",
-        "confidence": 62,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "confidence": 61,
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -4.6 (alap -4.3, sérülési korrekció -0.30)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -3.8 (alap -4.3, sérülési korrekció +0.45)."
           },
           {
             "title": "2026-os szezon",
@@ -4403,8 +3386,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.3,
-            "detail": "DEN: Jonathon Cooper (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Back [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Darrell Luter Jr. (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Trey Zuhn III (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; LV: JJ Pegues (DT) — QUESTIONABLE, Elbow [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jack Bech (WR) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.30 pont, vendég oldal felé.",
+            "impact": 0.45,
+            "detail": "DEN: Lil'Jordan Humphrey (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DEN: Sam Ehlinger (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; DEN: Taylor Rapp (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; DEN: Kage Casey (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DEN: Jonathon Cooper (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Dallen Bentley (TE) — OUT, Abrasion [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: JJ Pegues (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Darrell Luter Jr. (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LV: Jack Bech (WR) — OUT, Concussion [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Dont'e Thornton Jr. (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Carter Runyon (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Dalton Johnson (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.45 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4420,14 +3403,14 @@
       "spread": {
         "kind": "SPREAD",
         "label": "LV +6.5",
-        "confidence": 60,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "confidence": 61,
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin -4.6 (alap -4.3, sérülési korrekció -0.30), piaci margin -6.5; edge +1.9."
+            "detail": "Sérülésekkel korrigált hazai margin -3.8 (alap -4.3, sérülési korrekció +0.45), piaci margin -6.5; edge +2.7."
           },
           {
             "title": "2026-os szezon",
@@ -4456,8 +3439,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.3,
-            "detail": "DEN: Jonathon Cooper (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Back [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Darrell Luter Jr. (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Trey Zuhn III (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; LV: JJ Pegues (DT) — QUESTIONABLE, Elbow [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jack Bech (WR) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.30 pont, vendég oldal felé.",
+            "impact": 0.45,
+            "detail": "DEN: Lil'Jordan Humphrey (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DEN: Sam Ehlinger (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; DEN: Taylor Rapp (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; DEN: Kage Casey (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DEN: Jonathon Cooper (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Dallen Bentley (TE) — OUT, Abrasion [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: JJ Pegues (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Darrell Luter Jr. (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LV: Jack Bech (WR) — OUT, Concussion [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Dont'e Thornton Jr. (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Carter Runyon (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Dalton Johnson (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.45 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4474,13 +3457,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 46.0 (alap 45.9, sérülési korrekció +0.06), referencia 44.5; eltérés +1.5, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 45.5 (alap 45.9, sérülési korrekció -0.48), referencia 44.5; eltérés +1.0, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -4515,8 +3498,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.06,
-            "detail": "DEN: Jonathon Cooper (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Back [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Darrell Luter Jr. (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Trey Zuhn III (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; LV: JJ Pegues (DT) — QUESTIONABLE, Elbow [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jack Bech (WR) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.06 pont, magasabb total felé.",
+            "impact": -0.48,
+            "detail": "DEN: Lil'Jordan Humphrey (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; DEN: Sam Ehlinger (QB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: irányító/passing offense]; DEN: Taylor Rapp (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; DEN: Kage Casey (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DEN: Jonathon Cooper (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Dallen Bentley (TE) — OUT, Abrasion [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: JJ Pegues (DT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Darrell Luter Jr. (CB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; LV: Jack Bech (WR) — OUT, Concussion [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Dont'e Thornton Jr. (WR) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Carter Runyon (TE) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység]; LV: Dalton Johnson (S) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.48 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4536,14 +3519,14 @@
         "underRisk": 44.5
       },
       "forecast": {
-        "homeMargin": -4.57,
+        "homeMargin": -3.82,
         "rawHomeMargin": -3.71,
         "marketHomeMargin": -6.5,
-        "spreadEdge": 1.93,
-        "total": 46.0,
+        "spreadEdge": 2.68,
+        "total": 45.46,
         "rawTotal": 47.71,
         "marketTotal": 44.5,
-        "totalEdge": 1.5,
+        "totalEdge": 0.96,
         "leagueTotalPrior": 46.36,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -4555,42 +3538,129 @@
         "expectedAwayPoints": 26.6,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5452,
-        "underProbability": 0.4548,
-        "overFairOdds": 1.834,
-        "underFairOdds": 2.199,
+        "overProbability": 0.5289,
+        "underProbability": 0.4711,
+        "overFairOdds": 1.891,
+        "underFairOdds": 2.123,
         "moneylineProbabilities": {
           "modelHome": 0.3759,
           "modelAway": 0.6241,
-          "marketHomeNoVig": 0.2835,
-          "marketAwayNoVig": 0.7165,
-          "homeProbabilityEdge": 0.0924
+          "marketHomeNoVig": 0.2902,
+          "marketAwayNoVig": 0.7098,
+          "homeProbabilityEdge": 0.0857
         },
         "baseHomeMargin": -4.27,
         "baseTotal": 45.94,
-        "injurySpreadAdjustment": -0.3,
-        "injuryTotalAdjustment": 0.06,
+        "injurySpreadAdjustment": 0.45,
+        "injuryTotalAdjustment": -0.48,
         "injuryApplied": true
       },
       "market": {
         "spread_line": -6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 44.5,
-        "away_moneyline": -293.0,
-        "home_moneyline": 239.0
+        "away_moneyline": -283.0,
+        "home_moneyline": 231.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.3,
-        "totalAdjustment": 0.06,
-        "awayBurden": 0.25,
-        "homeBurden": 0.55,
-        "keyDrivers": [],
+        "spreadAdjustment": 0.45,
+        "totalAdjustment": -0.48,
+        "awayBurden": 2.28,
+        "homeBurden": 1.83,
+        "keyDrivers": [
+          "Lil'Jordan Humphrey OUT: 0.35 pt",
+          "Sam Ehlinger OUT: 0.60 pt",
+          "Kage Casey OUT: 0.55 pt",
+          "Darrell Luter Jr. OUT: 0.35 pt",
+          "Jack Bech OUT: 0.35 pt",
+          "Dont'e Thornton Jr. OUT: 0.35 pt"
+        ],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
         "dataAvailable": true,
         "appliedToForecast": true
       },
       "injuries": [
+        {
+          "team": "DEN",
+          "name": "Sam Ehlinger",
+          "position": "QB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "NAGY",
+          "modelPoints": 0.6,
+          "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
+        },
+        {
+          "team": "DEN",
+          "name": "Kage Casey",
+          "position": "OT",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.55,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
+        },
+        {
+          "team": "DEN",
+          "name": "Lil'Jordan Humphrey",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "LV",
+          "name": "Darrell Luter Jr.",
+          "position": "CB",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
+        },
+        {
+          "team": "LV",
+          "name": "Jack Bech",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Concussion",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "LV",
+          "name": "Dont'e Thornton Jr.",
+          "position": "WR",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.35,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "DEN",
+          "name": "Taylor Rapp",
+          "position": "S",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.28,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
+        },
+        {
+          "team": "LV",
+          "name": "Dalton Johnson",
+          "position": "S",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.28,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
+        },
         {
           "team": "DEN",
           "name": "Jonathon Cooper",
@@ -4602,54 +3672,34 @@
           "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
         },
         {
-          "team": "LV",
-          "name": "Darrell Luter Jr.",
-          "position": "CB",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "LV",
-          "name": "Trey Zuhn III",
-          "position": "C",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "LV",
-          "name": "Jack Bech",
-          "position": "WR",
-          "status": "QUESTIONABLE",
-          "injury": "Concussion",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
-        },
-        {
-          "team": "LV",
-          "name": "Jeremy Chinn",
-          "position": "S",
-          "status": "QUESTIONABLE",
-          "injury": "Back",
-          "importance": "KIS",
-          "modelPoints": 0.1,
-          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
+          "team": "DEN",
+          "name": "Dallen Bentley",
+          "position": "TE",
+          "status": "OUT",
+          "injury": "Abrasion",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
         },
         {
           "team": "LV",
           "name": "JJ Pegues",
           "position": "DT",
-          "status": "QUESTIONABLE",
-          "injury": "Elbow",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "LV",
+          "name": "Carter Runyon",
+          "position": "TE",
+          "status": "OUT",
+          "injury": "Not Specified",
+          "importance": "KÖZEPES",
+          "modelPoints": 0.25,
+          "consequence": "biztos hiányzó; lehetséges hatás: passzjáték és célpontmélység"
         }
       ],
       "injurySource": "ESPN core injury feed",
@@ -4669,7 +3719,7 @@
         "kind": "MONEYLINE",
         "label": "MIN",
         "confidence": 62,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4728,7 +3778,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4781,7 +3831,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4869,9 +3919,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5494,
           "modelAway": 0.4506,
-          "marketHomeNoVig": 0.6202,
-          "marketAwayNoVig": 0.3798,
-          "homeProbabilityEdge": -0.0708
+          "marketHomeNoVig": 0.6188,
+          "marketAwayNoVig": 0.3812,
+          "homeProbabilityEdge": -0.0694
         },
         "baseHomeMargin": 1.68,
         "baseTotal": 44.16,
@@ -4883,8 +3933,8 @@
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 45.5,
-        "away_moneyline": 153.0,
-        "home_moneyline": -182.0
+        "away_moneyline": 152.0,
+        "home_moneyline": -181.0
       },
       "injuryImpact": {
         "spreadAdjustment": 2.65,
@@ -5011,7 +4061,7 @@
         "kind": "MONEYLINE",
         "label": "KC",
         "confidence": 66,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5069,7 +4119,7 @@
         "kind": "SPREAD",
         "label": "NE +10.5",
         "confidence": 61,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5121,7 +4171,7 @@
         "kind": "OVER",
         "label": "Over 36.5",
         "confidence": 58,
-        "updated": "2026-12-20T17:21:14.653305+00:00",
+        "updated": "2026-12-20T20:35:55.361755+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5208,9 +4258,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.688,
           "modelAway": 0.312,
-          "marketHomeNoVig": 0.8209,
-          "marketAwayNoVig": 0.1791,
-          "homeProbabilityEdge": -0.133
+          "marketHomeNoVig": 0.8272,
+          "marketAwayNoVig": 0.1728,
+          "homeProbabilityEdge": -0.1393
         },
         "baseHomeMargin": 6.62,
         "baseTotal": 39.79,
@@ -5222,8 +4272,8 @@
         "spread_line": 10.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 36.5,
-        "away_moneyline": 437.0,
-        "home_moneyline": -584.0
+        "away_moneyline": 456.0,
+        "home_moneyline": -620.0
       },
       "injuryImpact": {
         "spreadAdjustment": 1.28,
