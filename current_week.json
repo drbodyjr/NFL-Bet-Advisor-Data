@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updatedAt": "2026-12-21T13:11:25.363470+00:00",
+  "updatedAt": "2026-12-21T23:38:49.546303+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -3501,14 +3501,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "KC",
-        "confidence": 66,
-        "updated": "2026-12-21T13:11:25.363470+00:00",
+        "confidence": 65,
+        "updated": "2026-12-21T23:38:49.546303+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +7.9 (alap +6.6, sérülési korrekció +1.28)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +7.2 (alap +6.6, sérülési korrekció +0.61)."
           },
           {
             "title": "2026-os szezon",
@@ -3549,8 +3549,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 1.28,
-            "detail": "NE: Caleb Lomu (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; NE: DeMario Douglas (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; NE: Tommy DeVito (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; NE: Harold Landry III (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; KC: Jaylon Moore (OT) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; KC: Bryson Eason (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jeffrey Bassa (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 1.28 pont, hazai oldal felé.",
+            "impact": 0.61,
+            "detail": "NE: Tommy DeVito (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; NE: DeMario Douglas (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; NE: Harold Landry III (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Jaylon Moore (OT) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; KC: Bryson Eason (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jeffrey Bassa (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.61 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -3559,14 +3559,14 @@
       "spread": {
         "kind": "SPREAD",
         "label": "NE +10.5",
-        "confidence": 61,
-        "updated": "2026-12-21T13:11:25.363470+00:00",
+        "confidence": 62,
+        "updated": "2026-12-21T23:38:49.546303+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +7.9 (alap +6.6, sérülési korrekció +1.28), piaci margin +10.5; edge -2.6."
+            "detail": "Sérülésekkel korrigált hazai margin +7.2 (alap +6.6, sérülési korrekció +0.61), piaci margin +10.5; edge -3.3."
           },
           {
             "title": "2026-os szezon",
@@ -3601,8 +3601,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 1.28,
-            "detail": "NE: Caleb Lomu (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; NE: DeMario Douglas (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; NE: Tommy DeVito (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; NE: Harold Landry III (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; KC: Jaylon Moore (OT) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; KC: Bryson Eason (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jeffrey Bassa (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 1.28 pont, hazai oldal felé.",
+            "impact": 0.61,
+            "detail": "NE: Tommy DeVito (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; NE: DeMario Douglas (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; NE: Harold Landry III (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Jaylon Moore (OT) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; KC: Bryson Eason (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jeffrey Bassa (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.61 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -3610,15 +3610,15 @@
       },
       "total": {
         "kind": "OVER",
-        "label": "Over 37.5",
-        "confidence": 57,
-        "updated": "2026-12-21T13:11:25.363470+00:00",
+        "label": "Over 36.5",
+        "confidence": 58,
+        "updated": "2026-12-21T23:38:49.546303+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 39.9 (alap 40.3, sérülési korrekció -0.46), referencia 37.5; edge +2.4."
+            "detail": "Sérülésekkel korrigált total 39.5 (alap 39.8, sérülési korrekció -0.27), referencia 36.5; edge +3.0."
           },
           {
             "title": "2026-os szezon",
@@ -3659,28 +3659,28 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.46,
-            "detail": "NE: Caleb Lomu (OT) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; NE: DeMario Douglas (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; NE: Tommy DeVito (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; NE: Harold Landry III (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; KC: Jaylon Moore (OT) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; KC: Bryson Eason (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jeffrey Bassa (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.46 pont, alacsonyabb total felé.",
+            "impact": -0.27,
+            "detail": "NE: Tommy DeVito (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; NE: DeMario Douglas (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; NE: Harold Landry III (LB) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Jaylon Moore (OT) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; KC: Bryson Eason (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jeffrey Bassa (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.27 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
         ]
       },
       "totalTests": {
-        "overSafe": 34.5,
-        "overRisk": 37.5,
-        "underSafe": 40.5,
-        "underRisk": 37.5
+        "overSafe": 33.5,
+        "overRisk": 36.5,
+        "underSafe": 39.5,
+        "underRisk": 36.5
       },
       "forecast": {
-        "homeMargin": 7.9,
+        "homeMargin": 7.23,
         "rawHomeMargin": 5.65,
         "marketHomeMargin": 10.5,
-        "spreadEdge": -2.6,
-        "total": 39.87,
+        "spreadEdge": -3.27,
+        "total": 39.51,
         "rawTotal": 43.79,
-        "marketTotal": 37.5,
-        "totalEdge": 2.37,
+        "marketTotal": 36.5,
+        "totalEdge": 3.01,
         "leagueTotalPrior": 46.24,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -3692,37 +3692,36 @@
         "expectedAwayPoints": 21.35,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5711,
-        "underProbability": 0.4289,
-        "overFairOdds": 1.751,
-        "underFairOdds": 2.332,
+        "overProbability": 0.5901,
+        "underProbability": 0.4099,
+        "overFairOdds": 1.695,
+        "underFairOdds": 2.439,
         "moneylineProbabilities": {
           "modelHome": 0.688,
           "modelAway": 0.312,
-          "marketHomeNoVig": 0.8251,
-          "marketAwayNoVig": 0.1749,
-          "homeProbabilityEdge": -0.1371
+          "marketHomeNoVig": 0.8304,
+          "marketAwayNoVig": 0.1696,
+          "homeProbabilityEdge": -0.1424
         },
         "baseHomeMargin": 6.62,
-        "baseTotal": 40.33,
-        "injurySpreadAdjustment": 1.28,
-        "injuryTotalAdjustment": -0.46,
+        "baseTotal": 39.78,
+        "injurySpreadAdjustment": 0.61,
+        "injuryTotalAdjustment": -0.27,
         "injuryApplied": true
       },
       "market": {
         "spread_line": 10.5,
         "spread_convention": "nflverse_signed_home_margin",
-        "total_line": 37.5,
-        "away_moneyline": 449.0,
-        "home_moneyline": -610.0
+        "total_line": 36.5,
+        "away_moneyline": 466.0,
+        "home_moneyline": -640.0
       },
       "injuryImpact": {
-        "spreadAdjustment": 1.28,
-        "totalAdjustment": -0.46,
-        "awayBurden": 1.73,
-        "homeBurden": 0.46,
+        "spreadAdjustment": 0.61,
+        "totalAdjustment": -0.27,
+        "awayBurden": 1.18,
+        "homeBurden": 0.58,
         "keyDrivers": [
-          "Caleb Lomu OUT: 0.55 pt",
           "Drake Maye OUT: 0.60 pt"
         ],
         "model": "provisional-injury-impact-v1.1-depth-role",
@@ -3740,16 +3739,6 @@
           "importance": "NAGY",
           "modelPoints": 0.6,
           "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "NE",
-          "name": "Caleb Lomu",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Not Specified",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
         },
         {
           "team": "NE",
@@ -3790,6 +3779,16 @@
           "importance": "KIS",
           "modelPoints": 0.12,
           "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "KC",
+          "name": "L'Jarius Sneed",
+          "position": "CB",
+          "status": "QUESTIONABLE",
+          "injury": "Not Specified",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
         },
         {
           "team": "KC",
