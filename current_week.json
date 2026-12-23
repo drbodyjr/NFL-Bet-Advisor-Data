@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updatedAt": "2026-12-23T12:27:01.942851+00:00",
+  "updatedAt": "2026-12-23T21:58:56.795276+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -17,7 +17,7 @@
         "kind": "MONEYLINE",
         "label": "HOU",
         "confidence": 63,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -76,7 +76,7 @@
         "kind": "SPREAD",
         "label": "PHI +7.0",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -127,15 +127,15 @@
       },
       "total": {
         "kind": "OVER",
-        "label": "Over 36.5",
+        "label": "Over 35.5",
         "confidence": 59,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 40.0 (alap 40.0, sérülési korrekció +0.00), referencia 36.5; edge +3.5."
+            "detail": "Sérülésekkel korrigált total 39.5 (alap 39.5, sérülési korrekció +0.00), referencia 35.5; edge +4.0."
           },
           {
             "title": "2026-os szezon",
@@ -185,20 +185,20 @@
         ]
       },
       "totalTests": {
-        "overSafe": 33.5,
-        "overRisk": 36.5,
-        "underSafe": 39.5,
-        "underRisk": 36.5
+        "overSafe": 32.5,
+        "overRisk": 35.5,
+        "underSafe": 38.5,
+        "underRisk": 35.5
       },
       "forecast": {
         "homeMargin": -5.21,
         "rawHomeMargin": -4.76,
         "marketHomeMargin": -7.0,
         "spreadEdge": 1.79,
-        "total": 40.01,
+        "total": 39.46,
         "rawTotal": 44.3,
-        "marketTotal": 36.5,
-        "totalEdge": 3.51,
+        "marketTotal": 35.5,
+        "totalEdge": 3.96,
         "leagueTotalPrior": 46.23,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -210,10 +210,10 @@
         "expectedAwayPoints": 24.53,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.6055,
-        "underProbability": 0.3945,
-        "overFairOdds": 1.652,
-        "underFairOdds": 2.535,
+        "overProbability": 0.6186,
+        "underProbability": 0.3814,
+        "overFairOdds": 1.617,
+        "underFairOdds": 2.622,
         "moneylineProbabilities": {
           "modelHome": 0.3499,
           "modelAway": 0.6501,
@@ -222,7 +222,7 @@
           "homeProbabilityEdge": 0.0982
         },
         "baseHomeMargin": -5.21,
-        "baseTotal": 40.01,
+        "baseTotal": 39.46,
         "injurySpreadAdjustment": 0.0,
         "injuryTotalAdjustment": 0.0,
         "injuryApplied": true
@@ -230,7 +230,7 @@
       "market": {
         "spread_line": -7.0,
         "spread_convention": "nflverse_signed_home_margin",
-        "total_line": 36.5,
+        "total_line": 35.5,
         "away_moneyline": -351.0,
         "home_moneyline": 282.0
       },
@@ -263,7 +263,7 @@
         "kind": "MONEYLINE",
         "label": "CHI",
         "confidence": 61,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -322,7 +322,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -375,13 +375,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 47.4 (alap 47.4, sérülési korrekció +0.00), referencia 47.5; eltérés -0.1, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 47.9 (alap 47.9, sérülési korrekció +0.00), referencia 48.5; eltérés -0.6, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -431,20 +431,20 @@
         ]
       },
       "totalTests": {
-        "overSafe": 44.5,
-        "overRisk": 47.5,
-        "underSafe": 50.5,
-        "underRisk": 47.5
+        "overSafe": 45.5,
+        "overRisk": 48.5,
+        "underSafe": 51.5,
+        "underRisk": 48.5
       },
       "forecast": {
         "homeMargin": 3.82,
         "rawHomeMargin": 3.9,
         "marketHomeMargin": 3.5,
         "spreadEdge": 0.32,
-        "total": 47.39,
+        "total": 47.94,
         "rawTotal": 47.26,
-        "marketTotal": 47.5,
-        "totalEdge": -0.11,
+        "marketTotal": 48.5,
+        "totalEdge": -0.56,
         "leagueTotalPrior": 46.23,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -456,19 +456,19 @@
         "expectedAwayPoints": 22.99,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4967,
-        "underProbability": 0.5033,
-        "overFairOdds": 2.013,
-        "underFairOdds": 1.987,
+        "overProbability": 0.483,
+        "underProbability": 0.517,
+        "overFairOdds": 2.07,
+        "underFairOdds": 1.934,
         "moneylineProbabilities": {
           "modelHome": 0.6114,
           "modelAway": 0.3886,
-          "marketHomeNoVig": 0.6155,
-          "marketAwayNoVig": 0.3845,
-          "homeProbabilityEdge": -0.0041
+          "marketHomeNoVig": 0.6112,
+          "marketAwayNoVig": 0.3888,
+          "homeProbabilityEdge": 0.0002
         },
         "baseHomeMargin": 3.82,
-        "baseTotal": 47.39,
+        "baseTotal": 47.94,
         "injurySpreadAdjustment": 0.0,
         "injuryTotalAdjustment": 0.0,
         "injuryApplied": true
@@ -476,9 +476,9 @@
       "market": {
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
-        "total_line": 47.5,
-        "away_moneyline": 150.0,
-        "home_moneyline": -178.0
+        "total_line": 48.5,
+        "away_moneyline": 147.0,
+        "home_moneyline": -175.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -509,7 +509,7 @@
         "kind": "MONEYLINE",
         "label": "BUF",
         "confidence": 58,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -568,7 +568,7 @@
         "kind": "SPREAD",
         "label": "DEN +3.0",
         "confidence": 61,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -621,7 +621,7 @@
         "kind": "UNDER",
         "label": "Under 52.5",
         "confidence": 57,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -709,9 +709,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4832,
           "modelAway": 0.5168,
-          "marketHomeNoVig": 0.3888,
-          "marketAwayNoVig": 0.6112,
-          "homeProbabilityEdge": 0.0944
+          "marketHomeNoVig": 0.3923,
+          "marketAwayNoVig": 0.6077,
+          "homeProbabilityEdge": 0.0909
         },
         "baseHomeMargin": -0.57,
         "baseTotal": 50.26,
@@ -723,8 +723,8 @@
         "spread_line": -3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 52.5,
-        "away_moneyline": -175.0,
-        "home_moneyline": 147.0
+        "away_moneyline": -172.0,
+        "home_moneyline": 145.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -755,7 +755,7 @@
         "kind": "MONEYLINE",
         "label": "SEA",
         "confidence": 63,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -814,7 +814,7 @@
         "kind": "SPREAD",
         "label": "SEA -3.5",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -867,7 +867,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -955,9 +955,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6506,
           "modelAway": 0.3494,
-          "marketHomeNoVig": 0.6318,
-          "marketAwayNoVig": 0.3682,
-          "homeProbabilityEdge": 0.0188
+          "marketHomeNoVig": 0.6331,
+          "marketAwayNoVig": 0.3669,
+          "homeProbabilityEdge": 0.0175
         },
         "baseHomeMargin": 5.22,
         "baseTotal": 42.03,
@@ -969,8 +969,8 @@
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": 161.0,
-        "home_moneyline": -192.0
+        "away_moneyline": 162.0,
+        "home_moneyline": -193.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -1001,7 +1001,7 @@
         "kind": "MONEYLINE",
         "label": "CIN",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1060,7 +1060,7 @@
         "kind": "SPREAD",
         "label": "IND +7.0",
         "confidence": 64,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1113,7 +1113,7 @@
         "kind": "UNDER",
         "label": "Under 53.5",
         "confidence": 58,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1201,9 +1201,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4158,
           "modelAway": 0.5842,
-          "marketHomeNoVig": 0.2655,
-          "marketAwayNoVig": 0.7345,
-          "homeProbabilityEdge": 0.1503
+          "marketHomeNoVig": 0.2648,
+          "marketAwayNoVig": 0.7352,
+          "homeProbabilityEdge": 0.151
         },
         "baseHomeMargin": -2.87,
         "baseTotal": 50.4,
@@ -1215,8 +1215,8 @@
         "spread_line": -7.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 53.5,
-        "away_moneyline": -324.0,
-        "home_moneyline": 262.0
+        "away_moneyline": -325.0,
+        "home_moneyline": 263.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -1247,7 +1247,7 @@
         "kind": "MONEYLINE",
         "label": "MIN",
         "confidence": 63,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1306,7 +1306,7 @@
         "kind": "SPREAD",
         "label": "WAS +7.0",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1359,7 +1359,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1447,9 +1447,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6536,
           "modelAway": 0.3464,
-          "marketHomeNoVig": 0.7293,
-          "marketAwayNoVig": 0.2707,
-          "homeProbabilityEdge": -0.0757
+          "marketHomeNoVig": 0.7299,
+          "marketAwayNoVig": 0.2701,
+          "homeProbabilityEdge": -0.0762
         },
         "baseHomeMargin": 5.33,
         "baseTotal": 41.94,
@@ -1461,7 +1461,7 @@
         "spread_line": 7.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 42.5,
-        "away_moneyline": 255.0,
+        "away_moneyline": 256.0,
         "home_moneyline": -315.0
       },
       "injuryImpact": {
@@ -1493,7 +1493,7 @@
         "kind": "MONEYLINE",
         "label": "TB",
         "confidence": 61,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1552,7 +1552,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1605,7 +1605,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1693,9 +1693,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4101,
           "modelAway": 0.5899,
-          "marketHomeNoVig": 0.4234,
-          "marketAwayNoVig": 0.5766,
-          "homeProbabilityEdge": -0.0133
+          "marketHomeNoVig": 0.4244,
+          "marketAwayNoVig": 0.5756,
+          "homeProbabilityEdge": -0.0144
         },
         "baseHomeMargin": -3.07,
         "baseTotal": 43.73,
@@ -1708,7 +1708,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 42.5,
         "away_moneyline": -150.0,
-        "home_moneyline": 127.0
+        "home_moneyline": 126.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -1739,7 +1739,7 @@
         "kind": "MONEYLINE",
         "label": "CLE",
         "confidence": 57,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1798,7 +1798,7 @@
         "kind": "SPREAD",
         "label": "CLE +3.0",
         "confidence": 62,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1851,7 +1851,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1939,9 +1939,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5005,
           "modelAway": 0.4995,
-          "marketHomeNoVig": 0.5707,
-          "marketAwayNoVig": 0.4293,
-          "homeProbabilityEdge": -0.0702
+          "marketHomeNoVig": 0.5857,
+          "marketAwayNoVig": 0.4143,
+          "homeProbabilityEdge": -0.0852
         },
         "baseHomeMargin": 0.02,
         "baseTotal": 41.84,
@@ -1953,8 +1953,8 @@
         "spread_line": 3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": 124.0,
-        "home_moneyline": -146.0
+        "away_moneyline": 132.0,
+        "home_moneyline": -156.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.1,
@@ -1996,7 +1996,7 @@
         "kind": "MONEYLINE",
         "label": "LAC",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2055,7 +2055,7 @@
         "kind": "SPREAD",
         "label": "MIA +4.5",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2108,7 +2108,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2196,9 +2196,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4243,
           "modelAway": 0.5757,
-          "marketHomeNoVig": 0.3601,
-          "marketAwayNoVig": 0.6399,
-          "homeProbabilityEdge": 0.0642
+          "marketHomeNoVig": 0.3493,
+          "marketAwayNoVig": 0.6507,
+          "homeProbabilityEdge": 0.075
         },
         "baseHomeMargin": -2.58,
         "baseTotal": 42.46,
@@ -2210,8 +2210,8 @@
         "spread_line": -4.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": -199.0,
-        "home_moneyline": 167.0
+        "away_moneyline": -210.0,
+        "home_moneyline": 175.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -2242,7 +2242,7 @@
         "kind": "MONEYLINE",
         "label": "NO",
         "confidence": 63,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2301,7 +2301,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2354,7 +2354,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2487,14 +2487,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "NYJ",
-        "confidence": 58,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "confidence": 59,
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +1.1 (alap +1.1, sérülési korrekció +0.00)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +1.3 (alap +1.3, sérülési korrekció +0.00)."
           },
           {
             "title": "2026-os szezon",
@@ -2524,7 +2524,7 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin +1.5 (hazai handicap -1.5)."
+            "detail": "A referencia piaci hazai margin +2.5 (hazai handicap -2.5)."
           },
           {
             "title": "Sérülések és kezdők",
@@ -2547,13 +2547,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin +1.1, piaci margin +1.5; edge -0.4, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin +1.3, piaci margin +2.5; edge -1.2, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -2600,7 +2600,7 @@
         "kind": "OVER",
         "label": "Over 40.5",
         "confidence": 58,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2662,10 +2662,10 @@
         "underRisk": 40.5
       },
       "forecast": {
-        "homeMargin": 1.14,
+        "homeMargin": 1.34,
         "rawHomeMargin": 1.05,
-        "marketHomeMargin": 1.5,
-        "spreadEdge": -0.36,
+        "marketHomeMargin": 2.5,
+        "spreadEdge": -1.16,
         "total": 43.41,
         "rawTotal": 46.98,
         "marketTotal": 40.5,
@@ -2686,24 +2686,24 @@
         "overFairOdds": 1.701,
         "underFairOdds": 2.426,
         "moneylineProbabilities": {
-          "modelHome": 0.5337,
-          "modelAway": 0.4663,
-          "marketHomeNoVig": 0.5358,
-          "marketAwayNoVig": 0.4642,
-          "homeProbabilityEdge": -0.002
+          "modelHome": 0.5396,
+          "modelAway": 0.4604,
+          "marketHomeNoVig": 0.5534,
+          "marketAwayNoVig": 0.4466,
+          "homeProbabilityEdge": -0.0137
         },
-        "baseHomeMargin": 1.14,
+        "baseHomeMargin": 1.34,
         "baseTotal": 43.41,
         "injurySpreadAdjustment": 0.0,
         "injuryTotalAdjustment": 0.0,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": 1.5,
+        "spread_line": 2.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": 107.0,
-        "home_moneyline": -126.0
+        "away_moneyline": 115.0,
+        "home_moneyline": -136.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -2734,7 +2734,7 @@
         "kind": "MONEYLINE",
         "label": "CAR",
         "confidence": 57,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2793,7 +2793,7 @@
         "kind": "SPREAD",
         "label": "PIT +3.0",
         "confidence": 61,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2846,7 +2846,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2934,9 +2934,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4874,
           "modelAway": 0.5126,
-          "marketHomeNoVig": 0.4217,
-          "marketAwayNoVig": 0.5783,
-          "homeProbabilityEdge": 0.0658
+          "marketHomeNoVig": 0.4137,
+          "marketAwayNoVig": 0.5863,
+          "homeProbabilityEdge": 0.0737
         },
         "baseHomeMargin": -0.43,
         "baseTotal": 44.1,
@@ -2948,8 +2948,8 @@
         "spread_line": -3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 42.5,
-        "away_moneyline": -151.0,
-        "home_moneyline": 128.0
+        "away_moneyline": -157.0,
+        "home_moneyline": 132.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -2979,14 +2979,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "LV",
-        "confidence": 59,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "confidence": 60,
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +2.1 (alap +2.1, sérülési korrekció +0.00)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +2.2 (alap +2.2, sérülési korrekció +0.00)."
           },
           {
             "title": "2026-os szezon",
@@ -3016,7 +3016,7 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin +2.5 (hazai handicap -2.5)."
+            "detail": "A referencia piaci hazai margin +3.0 (hazai handicap -3.0)."
           },
           {
             "title": "Sérülések és kezdők",
@@ -3039,13 +3039,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin +2.1, piaci margin +2.5; edge -0.4, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin +2.2, piaci margin +3.0; edge -0.8, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3092,7 +3092,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3154,10 +3154,10 @@
         "underRisk": 51.5
       },
       "forecast": {
-        "homeMargin": 2.08,
+        "homeMargin": 2.18,
         "rawHomeMargin": 1.97,
-        "marketHomeMargin": 2.5,
-        "spreadEdge": -0.42,
+        "marketHomeMargin": 3.0,
+        "spreadEdge": -0.82,
         "total": 51.25,
         "rawTotal": 50.93,
         "marketTotal": 51.5,
@@ -3178,24 +3178,24 @@
         "overFairOdds": 2.031,
         "underFairOdds": 1.97,
         "moneylineProbabilities": {
-          "modelHome": 0.5611,
-          "modelAway": 0.4389,
-          "marketHomeNoVig": 0.5731,
-          "marketAwayNoVig": 0.4269,
-          "homeProbabilityEdge": -0.0121
+          "modelHome": 0.564,
+          "modelAway": 0.436,
+          "marketHomeNoVig": 0.5807,
+          "marketAwayNoVig": 0.4193,
+          "homeProbabilityEdge": -0.0167
         },
-        "baseHomeMargin": 2.08,
+        "baseHomeMargin": 2.18,
         "baseTotal": 51.25,
         "injurySpreadAdjustment": 0.0,
         "injuryTotalAdjustment": 0.0,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": 2.5,
+        "spread_line": 3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 51.5,
-        "away_moneyline": 125.0,
-        "home_moneyline": -148.0
+        "away_moneyline": 129.0,
+        "home_moneyline": -153.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -3226,7 +3226,7 @@
         "kind": "MONEYLINE",
         "label": "SF",
         "confidence": 58,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3285,7 +3285,7 @@
         "kind": "SPREAD",
         "label": "KC +3.0",
         "confidence": 60,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3338,7 +3338,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3426,9 +3426,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4677,
           "modelAway": 0.5323,
-          "marketHomeNoVig": 0.3812,
-          "marketAwayNoVig": 0.6188,
-          "homeProbabilityEdge": 0.0865
+          "marketHomeNoVig": 0.3808,
+          "marketAwayNoVig": 0.6192,
+          "homeProbabilityEdge": 0.087
         },
         "baseHomeMargin": -1.09,
         "baseTotal": 46.02,
@@ -3440,7 +3440,7 @@
         "spread_line": -3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 46.5,
-        "away_moneyline": -181.0,
+        "away_moneyline": -182.0,
         "home_moneyline": 152.0
       },
       "injuryImpact": {
@@ -3472,7 +3472,7 @@
         "kind": "MONEYLINE",
         "label": "JAX",
         "confidence": 62,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3531,7 +3531,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3584,7 +3584,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3672,9 +3672,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.3726,
           "modelAway": 0.6274,
-          "marketHomeNoVig": 0.3493,
-          "marketAwayNoVig": 0.6507,
-          "homeProbabilityEdge": 0.0233
+          "marketHomeNoVig": 0.3544,
+          "marketAwayNoVig": 0.6456,
+          "homeProbabilityEdge": 0.0181
         },
         "baseHomeMargin": -4.39,
         "baseTotal": 52.94,
@@ -3686,8 +3686,8 @@
         "spread_line": -3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 54.5,
-        "away_moneyline": -210.0,
-        "home_moneyline": 175.0
+        "away_moneyline": -205.0,
+        "home_moneyline": 171.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
@@ -3718,7 +3718,7 @@
         "kind": "MONEYLINE",
         "label": "DET",
         "confidence": 65,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3776,7 +3776,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3828,7 +3828,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-23T12:27:01.942851+00:00",
+        "updated": "2026-12-23T21:58:56.795276+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3915,9 +3915,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6907,
           "modelAway": 0.3093,
-          "marketHomeNoVig": 0.6785,
-          "marketAwayNoVig": 0.3215,
-          "homeProbabilityEdge": 0.0122
+          "marketHomeNoVig": 0.694,
+          "marketAwayNoVig": 0.306,
+          "homeProbabilityEdge": -0.0033
         },
         "baseHomeMargin": 6.72,
         "baseTotal": 49.16,
@@ -3929,8 +3929,8 @@
         "spread_line": 5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 50.5,
-        "away_moneyline": 199.0,
-        "home_moneyline": -240.0
+        "away_moneyline": 214.0,
+        "home_moneyline": -260.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
