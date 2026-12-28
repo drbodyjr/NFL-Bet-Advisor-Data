@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updatedAt": "2026-12-28T06:14:35.530529+00:00",
+  "updatedAt": "2026-12-28T14:30:49.831908+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -3329,7 +3329,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night 9.54°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 7.83°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3382,7 +3382,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night 9.54°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 7.83°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3441,7 +3441,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night 9.54°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 7.83°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3512,7 +3512,7 @@
         "kind": "MONEYLINE",
         "label": "DET",
         "confidence": 65,
-        "updated": "2026-12-28T06:14:35.530529+00:00",
+        "updated": "2026-12-28T14:30:49.831908+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3570,7 +3570,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-28T06:14:35.530529+00:00",
+        "updated": "2026-12-28T14:30:49.831908+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3622,7 +3622,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-28T06:14:35.530529+00:00",
+        "updated": "2026-12-28T14:30:49.831908+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3709,9 +3709,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6959,
           "modelAway": 0.3041,
-          "marketHomeNoVig": 0.7338,
-          "marketAwayNoVig": 0.2662,
-          "homeProbabilityEdge": -0.0379
+          "marketHomeNoVig": 0.738,
+          "marketAwayNoVig": 0.262,
+          "homeProbabilityEdge": -0.0421
         },
         "baseHomeMargin": 6.92,
         "baseTotal": 49.11,
@@ -3723,8 +3723,8 @@
         "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 50.5,
-        "away_moneyline": 261.0,
-        "home_moneyline": -323.0
+        "away_moneyline": 267.0,
+        "home_moneyline": -330.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
