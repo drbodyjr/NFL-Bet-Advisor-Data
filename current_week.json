@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updatedAt": "2026-12-27T22:18:48.468823+00:00",
+  "updatedAt": "2026-12-28T02:52:23.526917+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -2806,9 +2806,9 @@
       "away": "TEN",
       "home": "LV",
       "venue": "Allegiant Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 10,
+      "homeScore": 16,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "LV",
@@ -3039,9 +3039,9 @@
       "away": "SF",
       "home": "KC",
       "venue": "GEHA Field at Arrowhead Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 9,
+      "homeScore": 20,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "SF",
@@ -3492,23 +3492,10 @@
       "market": {
         "spread_line": -3.0,
         "spread_convention": "nflverse_signed_home_margin",
-        "total_line": 56.5,
-        "away_moneyline": -176.0,
-        "home_moneyline": 148.0
+        "total_line": 57.5,
+        "away_moneyline": -163.0,
+        "home_moneyline": 138.0
       },
-      "injuryImpact": {
-        "spreadAdjustment": 0.0,
-        "totalAdjustment": 0.0,
-        "awayBurden": 0.0,
-        "homeBurden": 0.0,
-        "keyDrivers": [],
-        "model": "provisional-injury-impact-v1.1-depth-role",
-        "calibrated": false,
-        "dataAvailable": true,
-        "appliedToForecast": true
-      },
-      "injuries": [],
-      "injurySource": "NFL.com weekly status",
       "awayLogo": "https://highlightly.net/american-football/images/teams/92737.png",
       "homeLogo": "https://highlightly.net/american-football/images/teams/92746.png"
     },
@@ -3525,13 +3512,13 @@
         "kind": "MONEYLINE",
         "label": "DET",
         "confidence": 65,
-        "updated": "2026-12-27T22:18:48.468823+00:00",
+        "updated": "2026-12-28T02:52:23.526917+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +6.8 (alap +6.8, sérülési korrekció +0.00)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +6.9 (alap +6.9, sérülési korrekció +0.00)."
           },
           {
             "title": "2026-os szezon",
@@ -3567,7 +3554,7 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin +6.0 (hazai handicap -6.0)."
+            "detail": "A referencia piaci hazai margin +6.5 (hazai handicap -6.5)."
           },
           {
             "title": "Sérülések és kezdők",
@@ -3583,13 +3570,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-27T22:18:48.468823+00:00",
+        "updated": "2026-12-28T02:52:23.526917+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin +6.8, piaci margin +6.0; edge +0.8, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin +6.9, piaci margin +6.5; edge +0.4, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3635,7 +3622,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-27T22:18:48.468823+00:00",
+        "updated": "2026-12-28T02:52:23.526917+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3696,23 +3683,23 @@
         "underRisk": 50.5
       },
       "forecast": {
-        "homeMargin": 6.82,
+        "homeMargin": 6.92,
         "rawHomeMargin": 7.03,
-        "marketHomeMargin": 6.0,
-        "spreadEdge": 0.82,
-        "total": 49.13,
-        "rawTotal": 47.45,
+        "marketHomeMargin": 6.5,
+        "spreadEdge": 0.42,
+        "total": 49.11,
+        "rawTotal": 47.41,
         "marketTotal": 50.5,
-        "totalEdge": -1.37,
-        "leagueTotalPrior": 45.87,
+        "totalEdge": -1.39,
+        "leagueTotalPrior": 45.72,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
         "totalThreshold": 2.0,
         "modelVersion": "v4-historical-market",
-        "totalSigma": 13.11,
+        "totalSigma": 13.29,
         "totalMarketWeight": 0.55,
-        "expectedHomePoints": 25.02,
-        "expectedAwayPoints": 22.42,
+        "expectedHomePoints": 25.0,
+        "expectedAwayPoints": 22.41,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
         "overProbability": 0.4584,
@@ -3720,24 +3707,24 @@
         "overFairOdds": 2.182,
         "underFairOdds": 1.846,
         "moneylineProbabilities": {
-          "modelHome": 0.6933,
-          "modelAway": 0.3067,
-          "marketHomeNoVig": 0.714,
-          "marketAwayNoVig": 0.286,
-          "homeProbabilityEdge": -0.0207
+          "modelHome": 0.6959,
+          "modelAway": 0.3041,
+          "marketHomeNoVig": 0.7337,
+          "marketAwayNoVig": 0.2663,
+          "homeProbabilityEdge": -0.0378
         },
-        "baseHomeMargin": 6.82,
-        "baseTotal": 49.13,
+        "baseHomeMargin": 6.92,
+        "baseTotal": 49.11,
         "injurySpreadAdjustment": 0.0,
         "injuryTotalAdjustment": 0.0,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": 6.0,
+        "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 50.5,
-        "away_moneyline": 236.0,
-        "home_moneyline": -289.0
+        "away_moneyline": 261.0,
+        "home_moneyline": -322.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
