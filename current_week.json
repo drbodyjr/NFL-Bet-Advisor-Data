@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updatedAt": "2026-12-28T02:55:03.127696+00:00",
+  "updatedAt": "2026-12-28T06:14:35.530529+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -3272,9 +3272,9 @@
       "away": "JAX",
       "home": "DAL",
       "venue": "AT&T Stadium",
-      "state": "UPCOMING",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "FINAL",
+      "awayScore": 30,
+      "homeScore": 24,
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "JAX",
@@ -3512,7 +3512,7 @@
         "kind": "MONEYLINE",
         "label": "DET",
         "confidence": 65,
-        "updated": "2026-12-28T02:55:03.127696+00:00",
+        "updated": "2026-12-28T06:14:35.530529+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3570,7 +3570,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-28T02:55:03.127696+00:00",
+        "updated": "2026-12-28T06:14:35.530529+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3622,7 +3622,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-28T02:55:03.127696+00:00",
+        "updated": "2026-12-28T06:14:35.530529+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3688,30 +3688,30 @@
         "marketHomeMargin": 6.5,
         "spreadEdge": 0.42,
         "total": 49.11,
-        "rawTotal": 47.41,
+        "rawTotal": 47.42,
         "marketTotal": 50.5,
         "totalEdge": -1.39,
-        "leagueTotalPrior": 45.72,
+        "leagueTotalPrior": 45.75,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
         "totalThreshold": 2.0,
         "modelVersion": "v4-historical-market",
-        "totalSigma": 13.29,
+        "totalSigma": 13.23,
         "totalMarketWeight": 0.55,
-        "expectedHomePoints": 25.0,
+        "expectedHomePoints": 25.01,
         "expectedAwayPoints": 22.41,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4584,
-        "underProbability": 0.5416,
-        "overFairOdds": 2.182,
+        "overProbability": 0.4582,
+        "underProbability": 0.5418,
+        "overFairOdds": 2.183,
         "underFairOdds": 1.846,
         "moneylineProbabilities": {
           "modelHome": 0.6959,
           "modelAway": 0.3041,
-          "marketHomeNoVig": 0.7337,
-          "marketAwayNoVig": 0.2663,
-          "homeProbabilityEdge": -0.0378
+          "marketHomeNoVig": 0.7338,
+          "marketAwayNoVig": 0.2662,
+          "homeProbabilityEdge": -0.0379
         },
         "baseHomeMargin": 6.92,
         "baseTotal": 49.11,
@@ -3724,7 +3724,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 50.5,
         "away_moneyline": 261.0,
-        "home_moneyline": -322.0
+        "home_moneyline": -323.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.0,
