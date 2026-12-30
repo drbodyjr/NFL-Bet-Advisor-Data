@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 17,
-  "updatedAt": "2026-12-29T22:44:08.265512+00:00",
+  "updatedAt": "2026-12-30T03:33:47.994411+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -17,13 +17,13 @@
         "kind": "MONEYLINE",
         "label": "CIN",
         "confidence": 65,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +7.1 (alap +7.1, sérülési korrekció -0.02)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +7.3 (alap +7.1, sérülési korrekció +0.17)."
           },
           {
             "title": "2026-os szezon",
@@ -64,8 +64,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.02,
-            "detail": "BAL: Nate Wiggins (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Keyon Martin (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Marlon Humphrey (CB) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Kyle Hamilton (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Chidobe Awuzie (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Samaje Perine (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CIN: Swayze Bozeman (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Dax Hill (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Dalton Risner (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CIN: Joe Giles-Harris (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Cedric Johnson (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.02 pont, vendég oldal felé.",
+            "impact": 0.17,
+            "detail": "BAL: Ronnie Stanley (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; BAL: Nate Wiggins (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Keyon Martin (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Marlon Humphrey (CB) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Kyle Hamilton (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Chidobe Awuzie (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Samaje Perine (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CIN: Swayze Bozeman (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Dax Hill (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Dalton Risner (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CIN: Joe Giles-Harris (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Cedric Johnson (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.17 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -74,14 +74,14 @@
       "spread": {
         "kind": "SPREAD",
         "label": "BAL +10.5",
-        "confidence": 63,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "confidence": 62,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +7.1 (alap +7.1, sérülési korrekció -0.02), piaci margin +10.5; edge -3.4."
+            "detail": "Sérülésekkel korrigált hazai margin +7.3 (alap +7.1, sérülési korrekció +0.17), piaci margin +10.5; edge -3.2."
           },
           {
             "title": "2026-os szezon",
@@ -116,8 +116,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.02,
-            "detail": "BAL: Nate Wiggins (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Keyon Martin (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Marlon Humphrey (CB) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Kyle Hamilton (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Chidobe Awuzie (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Samaje Perine (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CIN: Swayze Bozeman (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Dax Hill (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Dalton Risner (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CIN: Joe Giles-Harris (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Cedric Johnson (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.02 pont, vendég oldal felé.",
+            "impact": 0.17,
+            "detail": "BAL: Ronnie Stanley (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; BAL: Nate Wiggins (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Keyon Martin (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Marlon Humphrey (CB) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Kyle Hamilton (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Chidobe Awuzie (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Samaje Perine (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CIN: Swayze Bozeman (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Dax Hill (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Dalton Risner (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CIN: Joe Giles-Harris (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Cedric Johnson (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.17 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -127,13 +127,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 50.2 (alap 49.9, sérülési korrekció +0.25), referencia 51.5; eltérés -1.3, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 50.1 (alap 49.9, sérülési korrekció +0.20), referencia 51.5; eltérés -1.4, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -174,8 +174,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.25,
-            "detail": "BAL: Nate Wiggins (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Keyon Martin (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Marlon Humphrey (CB) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Kyle Hamilton (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Chidobe Awuzie (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Samaje Perine (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CIN: Swayze Bozeman (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Dax Hill (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Dalton Risner (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CIN: Joe Giles-Harris (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Cedric Johnson (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.25 pont, magasabb total felé.",
+            "impact": 0.2,
+            "detail": "BAL: Ronnie Stanley (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; BAL: Nate Wiggins (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Keyon Martin (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Marlon Humphrey (CB) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Kyle Hamilton (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; BAL: Chidobe Awuzie (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Samaje Perine (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CIN: Swayze Bozeman (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Dax Hill (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CIN: Dalton Risner (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CIN: Joe Giles-Harris (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CIN: Cedric Johnson (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.20 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           }
@@ -188,14 +188,14 @@
         "underRisk": 51.5
       },
       "forecast": {
-        "homeMargin": 7.11,
+        "homeMargin": 7.3,
         "rawHomeMargin": 6.29,
         "marketHomeMargin": 10.5,
-        "spreadEdge": -3.39,
-        "total": 50.17,
+        "spreadEdge": -3.2,
+        "total": 50.12,
         "rawTotal": 48.0,
         "marketTotal": 51.5,
-        "totalEdge": -1.33,
+        "totalEdge": -1.38,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -207,34 +207,34 @@
         "expectedAwayPoints": 22.23,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4603,
-        "underProbability": 0.5397,
-        "overFairOdds": 2.173,
-        "underFairOdds": 1.853,
+        "overProbability": 0.4588,
+        "underProbability": 0.5412,
+        "overFairOdds": 2.18,
+        "underFairOdds": 1.848,
         "moneylineProbabilities": {
           "modelHome": 0.7013,
           "modelAway": 0.2987,
-          "marketHomeNoVig": 0.8096,
-          "marketAwayNoVig": 0.1904,
-          "homeProbabilityEdge": -0.1084
+          "marketHomeNoVig": 0.807,
+          "marketAwayNoVig": 0.193,
+          "homeProbabilityEdge": -0.1057
         },
         "baseHomeMargin": 7.13,
         "baseTotal": 49.92,
-        "injurySpreadAdjustment": -0.02,
-        "injuryTotalAdjustment": 0.25,
+        "injurySpreadAdjustment": 0.17,
+        "injuryTotalAdjustment": 0.2,
         "injuryApplied": true
       },
       "market": {
         "spread_line": 10.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 51.5,
-        "away_moneyline": 405.0,
-        "home_moneyline": -534.0
+        "away_moneyline": 398.0,
+        "home_moneyline": -523.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.02,
-        "totalAdjustment": 0.25,
-        "awayBurden": 0.59,
+        "spreadAdjustment": 0.17,
+        "totalAdjustment": 0.2,
+        "awayBurden": 0.78,
         "homeBurden": 0.61,
         "keyDrivers": [],
         "model": "provisional-injury-impact-v1.1-depth-role",
@@ -243,6 +243,16 @@
         "appliedToForecast": true
       },
       "injuries": [
+        {
+          "team": "BAL",
+          "name": "Ronnie Stanley",
+          "position": "OT",
+          "status": "QUESTIONABLE",
+          "injury": "Not Specified",
+          "importance": "KIS",
+          "modelPoints": 0.19,
+          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
+        },
         {
           "team": "BAL",
           "name": "Nate Wiggins",
@@ -368,14 +378,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "JAX",
-        "confidence": 66,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "confidence": 67,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +8.1 (alap +8.3, sérülési korrekció -0.21)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +8.5 (alap +8.3, sérülési korrekció +0.20)."
           },
           {
             "title": "2026-os szezon",
@@ -410,8 +420,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.21,
-            "detail": "WAS: Treylon Burks (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Quan Martin (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Charles Omenihu (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Percy Butler (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Daniel Faalele (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; JAX: LeQuint Allen Jr. (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Travis Hunter (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Brian Thomas Jr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Jessie Bates III (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Josh Cameron (WR) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.21 pont, vendég oldal felé.",
+            "impact": 0.2,
+            "detail": "WAS: Amik Robertson (CB) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Treylon Burks (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Tim Settle (DT) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Lucas Patrick (G) — QUESTIONABLE, Elbow [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Austin Keys (LB) — QUESTIONABLE, Neck [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: K'Lavon Chaisson (LB) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Brandon Coleman (G) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Sam Cosmi (G) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Stefon Diggs (WR) — QUESTIONABLE, Illness [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Quan Martin (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Charles Omenihu (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; JAX: LeQuint Allen Jr. (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Travis Hunter (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Jessie Bates III (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Brian Thomas Jr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Chris Rodriguez Jr. (RB) — QUESTIONABLE, Neck [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Josh Cameron (WR) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Ventrell Miller (LB) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.20 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -428,13 +438,13 @@
         "kind": "SPREAD",
         "label": "JAX -6.5",
         "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +8.1 (alap +8.3, sérülési korrekció -0.21), piaci margin +6.5; edge +1.6."
+            "detail": "Sérülésekkel korrigált hazai margin +8.5 (alap +8.3, sérülési korrekció +0.20), piaci margin +6.5; edge +2.0."
           },
           {
             "title": "2026-os szezon",
@@ -463,8 +473,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.21,
-            "detail": "WAS: Treylon Burks (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Quan Martin (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Charles Omenihu (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Percy Butler (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Daniel Faalele (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; JAX: LeQuint Allen Jr. (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Travis Hunter (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Brian Thomas Jr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Jessie Bates III (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Josh Cameron (WR) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.21 pont, vendég oldal felé.",
+            "impact": 0.2,
+            "detail": "WAS: Amik Robertson (CB) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Treylon Burks (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Tim Settle (DT) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Lucas Patrick (G) — QUESTIONABLE, Elbow [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Austin Keys (LB) — QUESTIONABLE, Neck [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: K'Lavon Chaisson (LB) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Brandon Coleman (G) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Sam Cosmi (G) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Stefon Diggs (WR) — QUESTIONABLE, Illness [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Quan Martin (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Charles Omenihu (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; JAX: LeQuint Allen Jr. (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Travis Hunter (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Jessie Bates III (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Brian Thomas Jr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Chris Rodriguez Jr. (RB) — QUESTIONABLE, Neck [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Josh Cameron (WR) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Ventrell Miller (LB) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.20 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -481,13 +491,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 43.6 (alap 43.7, sérülési korrekció -0.09), referencia 43.5; eltérés +0.1, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 43.5 (alap 43.7, sérülési korrekció -0.19), referencia 43.5; eltérés +0.0, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -522,8 +532,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.09,
-            "detail": "WAS: Treylon Burks (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Quan Martin (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Charles Omenihu (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Percy Butler (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Daniel Faalele (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; JAX: LeQuint Allen Jr. (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Travis Hunter (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Brian Thomas Jr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Jessie Bates III (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Josh Cameron (WR) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.09 pont, alacsonyabb total felé.",
+            "impact": -0.19,
+            "detail": "WAS: Amik Robertson (CB) — QUESTIONABLE, Ankle [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Treylon Burks (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Tim Settle (DT) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Lucas Patrick (G) — QUESTIONABLE, Elbow [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Austin Keys (LB) — QUESTIONABLE, Neck [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: K'Lavon Chaisson (LB) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; WAS: Brandon Coleman (G) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Sam Cosmi (G) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; WAS: Stefon Diggs (WR) — QUESTIONABLE, Illness [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; WAS: Quan Martin (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; WAS: Charles Omenihu (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; JAX: LeQuint Allen Jr. (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Travis Hunter (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Jessie Bates III (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; JAX: Brian Thomas Jr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Chris Rodriguez Jr. (RB) — QUESTIONABLE, Neck [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; JAX: Josh Cameron (WR) — QUESTIONABLE, Stinger [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; JAX: Ventrell Miller (LB) — QUESTIONABLE, Knee [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.19 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -543,14 +553,14 @@
         "underRisk": 43.5
       },
       "forecast": {
-        "homeMargin": 8.07,
+        "homeMargin": 8.48,
         "rawHomeMargin": 8.72,
         "marketHomeMargin": 6.5,
-        "spreadEdge": 1.57,
-        "total": 43.61,
+        "spreadEdge": 1.98,
+        "total": 43.51,
         "rawTotal": 43.95,
         "marketTotal": 43.5,
-        "totalEdge": 0.11,
+        "totalEdge": 0.01,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -562,35 +572,35 @@
         "expectedAwayPoints": 19.98,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5033,
-        "underProbability": 0.4967,
-        "overFairOdds": 1.987,
-        "underFairOdds": 2.013,
+        "overProbability": 0.5003,
+        "underProbability": 0.4997,
+        "overFairOdds": 1.999,
+        "underFairOdds": 2.001,
         "moneylineProbabilities": {
           "modelHome": 0.7302,
           "modelAway": 0.2698,
-          "marketHomeNoVig": 0.719,
-          "marketAwayNoVig": 0.281,
-          "homeProbabilityEdge": 0.0112
+          "marketHomeNoVig": 0.7163,
+          "marketAwayNoVig": 0.2837,
+          "homeProbabilityEdge": 0.0138
         },
         "baseHomeMargin": 8.28,
         "baseTotal": 43.7,
-        "injurySpreadAdjustment": -0.21,
-        "injuryTotalAdjustment": -0.09,
+        "injurySpreadAdjustment": 0.2,
+        "injuryTotalAdjustment": -0.19,
         "injuryApplied": true
       },
       "market": {
         "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": 242.0,
-        "home_moneyline": -297.0
+        "away_moneyline": 239.0,
+        "home_moneyline": -292.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.21,
-        "totalAdjustment": -0.09,
-        "awayBurden": 0.44,
-        "homeBurden": 0.65,
+        "spreadAdjustment": 0.2,
+        "totalAdjustment": -0.19,
+        "awayBurden": 1.22,
+        "homeBurden": 1.02,
         "keyDrivers": [],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
@@ -600,10 +610,60 @@
       "injuries": [
         {
           "team": "WAS",
+          "name": "Amik Robertson",
+          "position": "CB",
+          "status": "QUESTIONABLE",
+          "injury": "Ankle",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
+        },
+        {
+          "team": "WAS",
           "name": "Treylon Burks",
           "position": "WR",
           "status": "QUESTIONABLE",
           "injury": "Not Specified",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
+        },
+        {
+          "team": "WAS",
+          "name": "Lucas Patrick",
+          "position": "G",
+          "status": "QUESTIONABLE",
+          "injury": "Elbow",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
+        },
+        {
+          "team": "WAS",
+          "name": "Brandon Coleman",
+          "position": "G",
+          "status": "QUESTIONABLE",
+          "injury": "Knee",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
+        },
+        {
+          "team": "WAS",
+          "name": "Sam Cosmi",
+          "position": "G",
+          "status": "QUESTIONABLE",
+          "injury": "Knee",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
+        },
+        {
+          "team": "WAS",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "injury": "Illness",
           "importance": "KIS",
           "modelPoints": 0.12,
           "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
@@ -617,16 +677,6 @@
           "importance": "KIS",
           "modelPoints": 0.12,
           "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "JAX",
-          "name": "Daniel Faalele",
-          "position": "G",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
         },
         {
           "team": "JAX",
@@ -659,18 +709,28 @@
           "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
         },
         {
-          "team": "WAS",
-          "name": "Quan Martin",
-          "position": "S",
+          "team": "JAX",
+          "name": "Wyatt Milum",
+          "position": "G",
+          "status": "QUESTIONABLE",
+          "injury": "Ankle",
+          "importance": "KIS",
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
+        },
+        {
+          "team": "JAX",
+          "name": "Daniel Faalele",
+          "position": "G",
           "status": "QUESTIONABLE",
           "injury": "Not Specified",
           "importance": "KIS",
-          "modelPoints": 0.1,
-          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
+          "modelPoints": 0.12,
+          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
         },
         {
           "team": "WAS",
-          "name": "Percy Butler",
+          "name": "Quan Martin",
           "position": "S",
           "status": "QUESTIONABLE",
           "injury": "Not Specified",
@@ -690,10 +750,70 @@
         },
         {
           "team": "JAX",
+          "name": "Antonio Johnson",
+          "position": "S",
+          "status": "QUESTIONABLE",
+          "injury": "Shoulder",
+          "importance": "KIS",
+          "modelPoints": 0.1,
+          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
+        },
+        {
+          "team": "WAS",
+          "name": "Tim Settle",
+          "position": "DT",
+          "status": "QUESTIONABLE",
+          "injury": "Knee",
+          "importance": "KIS",
+          "modelPoints": 0.09,
+          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "WAS",
+          "name": "Austin Keys",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "injury": "Neck",
+          "importance": "KIS",
+          "modelPoints": 0.09,
+          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "WAS",
+          "name": "K'Lavon Chaisson",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "injury": "Knee",
+          "importance": "KIS",
+          "modelPoints": 0.09,
+          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "JAX",
+          "name": "Ventrell Miller",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "injury": "Knee",
+          "importance": "KIS",
+          "modelPoints": 0.09,
+          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "JAX",
           "name": "LeQuint Allen Jr.",
           "position": "RB",
           "status": "QUESTIONABLE",
           "injury": "Not Specified",
+          "importance": "KIS",
+          "modelPoints": 0.06,
+          "consequence": "kérdéses; lehetséges hatás: futójáték és checkdown/pass protection"
+        },
+        {
+          "team": "JAX",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "status": "QUESTIONABLE",
+          "injury": "Neck",
           "importance": "KIS",
           "modelPoints": 0.06,
           "consequence": "kérdéses; lehetséges hatás: futójáték és checkdown/pass protection"
@@ -715,14 +835,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "KC",
-        "confidence": 65,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "confidence": 64,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -6.7 (alap -6.5, sérülési korrekció -0.28)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -6.2 (alap -6.5, sérülési korrekció +0.27)."
           },
           {
             "title": "2026-os szezon",
@@ -757,8 +877,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.28,
-            "detail": "KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Felix Anudike-Uzomah (DE) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Xavier Worthy (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jadon Canady (CB) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: RJ Mickens (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Tre' Harris (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LAC: Daiyan Henley (LB) — QUESTIONABLE, Soreness [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LAC: Isaiah World (OT) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.28 pont, vendég oldal felé.",
+            "impact": 0.27,
+            "detail": "KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Felix Anudike-Uzomah (DE) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Xavier Worthy (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jadon Canady (CB) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Tre' Harris (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LAC: RJ Mickens (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Daiyan Henley (LB) — QUESTIONABLE, Soreness [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.27 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -775,13 +895,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin -6.7, piaci margin -7.5; edge +0.8, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin -6.2, piaci margin -7.5; edge +1.3, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -810,8 +930,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.28,
-            "detail": "KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Felix Anudike-Uzomah (DE) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Xavier Worthy (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jadon Canady (CB) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: RJ Mickens (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Tre' Harris (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LAC: Daiyan Henley (LB) — QUESTIONABLE, Soreness [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LAC: Isaiah World (OT) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.28 pont, vendég oldal felé.",
+            "impact": 0.27,
+            "detail": "KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Felix Anudike-Uzomah (DE) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Xavier Worthy (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jadon Canady (CB) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Tre' Harris (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LAC: RJ Mickens (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Daiyan Henley (LB) — QUESTIONABLE, Soreness [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.27 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -828,13 +948,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 42.8 (alap 42.9, sérülési korrekció -0.06), referencia 43.5; eltérés -0.7, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 42.9 (alap 42.9, sérülési korrekció +0.09), referencia 43.5; eltérés -0.6, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -869,8 +989,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.06,
-            "detail": "KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Felix Anudike-Uzomah (DE) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Xavier Worthy (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jadon Canady (CB) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: RJ Mickens (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Tre' Harris (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LAC: Daiyan Henley (LB) — QUESTIONABLE, Soreness [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LAC: Isaiah World (OT) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.06 pont, alacsonyabb total felé.",
+            "impact": 0.09,
+            "detail": "KC: L'Jarius Sneed (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; KC: Felix Anudike-Uzomah (DE) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Xavier Worthy (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; KC: Omarr Norman-Lott (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; KC: Jadon Canady (CB) — QUESTIONABLE, Dislocated [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Tre' Harris (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LAC: RJ Mickens (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LAC: Daiyan Henley (LB) — QUESTIONABLE, Soreness [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.09 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -890,14 +1010,14 @@
         "underRisk": 43.5
       },
       "forecast": {
-        "homeMargin": -6.73,
+        "homeMargin": -6.18,
         "rawHomeMargin": -6.18,
         "marketHomeMargin": -7.5,
-        "spreadEdge": 0.77,
-        "total": 42.79,
+        "spreadEdge": 1.32,
+        "total": 42.94,
         "rawTotal": 42.06,
         "marketTotal": 43.5,
-        "totalEdge": -0.71,
+        "totalEdge": -0.56,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -909,54 +1029,42 @@
         "expectedAwayPoints": 23.09,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4788,
-        "underProbability": 0.5212,
-        "overFairOdds": 2.089,
-        "underFairOdds": 1.919,
+        "overProbability": 0.4833,
+        "underProbability": 0.5167,
+        "overFairOdds": 2.069,
+        "underFairOdds": 1.935,
         "moneylineProbabilities": {
           "modelHome": 0.3165,
           "modelAway": 0.6835,
-          "marketHomeNoVig": 0.2345,
-          "marketAwayNoVig": 0.7655,
-          "homeProbabilityEdge": 0.082
+          "marketHomeNoVig": 0.235,
+          "marketAwayNoVig": 0.765,
+          "homeProbabilityEdge": 0.0815
         },
         "baseHomeMargin": -6.45,
         "baseTotal": 42.85,
-        "injurySpreadAdjustment": -0.28,
-        "injuryTotalAdjustment": -0.06,
+        "injurySpreadAdjustment": 0.27,
+        "injuryTotalAdjustment": 0.09,
         "injuryApplied": true
       },
       "market": {
         "spread_line": -7.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": -391.0,
-        "home_moneyline": 310.0
+        "away_moneyline": -390.0,
+        "home_moneyline": 309.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.28,
-        "totalAdjustment": -0.06,
+        "spreadAdjustment": 0.27,
+        "totalAdjustment": 0.09,
         "awayBurden": 0.58,
-        "homeBurden": 0.86,
-        "keyDrivers": [
-          "Isaiah World OUT: 0.55 pt"
-        ],
+        "homeBurden": 0.31,
+        "keyDrivers": [],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
         "dataAvailable": true,
         "appliedToForecast": true
       },
       "injuries": [
-        {
-          "team": "LAC",
-          "name": "Isaiah World",
-          "position": "OT",
-          "status": "OUT",
-          "injury": "Surgery",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.55,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
         {
           "team": "KC",
           "name": "L'Jarius Sneed",
@@ -1055,7 +1163,7 @@
         "kind": "MONEYLINE",
         "label": "NO",
         "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1114,7 +1222,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1167,7 +1275,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1255,9 +1363,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4138,
           "modelAway": 0.5862,
-          "marketHomeNoVig": 0.4126,
-          "marketAwayNoVig": 0.5874,
-          "homeProbabilityEdge": 0.0012
+          "marketHomeNoVig": 0.4176,
+          "marketAwayNoVig": 0.5824,
+          "homeProbabilityEdge": -0.0038
         },
         "baseHomeMargin": -2.94,
         "baseTotal": 45.13,
@@ -1269,8 +1377,8 @@
         "spread_line": -3.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 44.5,
-        "away_moneyline": -157.0,
-        "home_moneyline": 133.0
+        "away_moneyline": -154.0,
+        "home_moneyline": 130.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.56,
@@ -1374,7 +1482,7 @@
         "kind": "MONEYLINE",
         "label": "SEA",
         "confidence": 59,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1433,7 +1541,7 @@
         "kind": "SPREAD",
         "label": "CAR +3.5",
         "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1486,7 +1594,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1574,9 +1682,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4565,
           "modelAway": 0.5435,
-          "marketHomeNoVig": 0.3812,
-          "marketAwayNoVig": 0.6188,
-          "homeProbabilityEdge": 0.0753
+          "marketHomeNoVig": 0.3784,
+          "marketAwayNoVig": 0.6216,
+          "homeProbabilityEdge": 0.0781
         },
         "baseHomeMargin": -1.47,
         "baseTotal": 45.42,
@@ -1588,8 +1696,8 @@
         "spread_line": -3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 45.5,
-        "away_moneyline": -181.0,
-        "home_moneyline": 152.0
+        "away_moneyline": -183.0,
+        "home_moneyline": 154.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.34,
@@ -1691,7 +1799,7 @@
         "kind": "MONEYLINE",
         "label": "CLE",
         "confidence": 62,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1750,7 +1858,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1803,7 +1911,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1891,9 +1999,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.6344,
           "modelAway": 0.3656,
-          "marketHomeNoVig": 0.6752,
-          "marketAwayNoVig": 0.3248,
-          "homeProbabilityEdge": -0.0408
+          "marketHomeNoVig": 0.6721,
+          "marketAwayNoVig": 0.3279,
+          "homeProbabilityEdge": -0.0377
         },
         "baseHomeMargin": 4.64,
         "baseTotal": 41.5,
@@ -1905,8 +2013,8 @@
         "spread_line": 4.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": 196.0,
-        "home_moneyline": -236.0
+        "away_moneyline": 193.0,
+        "home_moneyline": -233.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.11,
@@ -1978,7 +2086,7 @@
         "kind": "MONEYLINE",
         "label": "DAL",
         "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2037,7 +2145,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2090,7 +2198,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2178,9 +2286,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5666,
           "modelAway": 0.4334,
-          "marketHomeNoVig": 0.6216,
-          "marketAwayNoVig": 0.3784,
-          "homeProbabilityEdge": -0.055
+          "marketHomeNoVig": 0.6229,
+          "marketAwayNoVig": 0.3771,
+          "homeProbabilityEdge": -0.0564
         },
         "baseHomeMargin": 2.26,
         "baseTotal": 52.54,
@@ -2192,8 +2300,8 @@
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 53.5,
-        "away_moneyline": 154.0,
-        "home_moneyline": -183.0
+        "away_moneyline": 155.0,
+        "home_moneyline": -184.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.18,
@@ -2328,13 +2436,13 @@
         "kind": "MONEYLINE",
         "label": "BUF",
         "confidence": 70,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -11.5 (alap -11.2, sérülési korrekció -0.24)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -11.3 (alap -11.2, sérülési korrekció -0.05)."
           },
           {
             "title": "2026-os szezon",
@@ -2369,8 +2477,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.24,
-            "detail": "BUF: Keleki Latu (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: Landon Jackson (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; BUF: Dalton Kincaid (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: DJ Moore (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jalen Reagor (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jonah Savaiinaea (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; MIA: JuJu Brents (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Zayne Anderson (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Jarrett Kingston (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.24 pont, vendég oldal felé.",
+            "impact": -0.05,
+            "detail": "BUF: Keleki Latu (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: Landon Jackson (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; BUF: Dalton Kincaid (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: DJ Moore (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jalen Reagor (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jonah Savaiinaea (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; MIA: JuJu Brents (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Zayne Anderson (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.05 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -2387,13 +2495,13 @@
         "kind": "SPREAD",
         "label": "MIA +17.5",
         "confidence": 67,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin -11.5 (alap -11.2, sérülési korrekció -0.24), piaci margin -17.5; edge +6.0."
+            "detail": "Sérülésekkel korrigált hazai margin -11.3 (alap -11.2, sérülési korrekció -0.05), piaci margin -17.5; edge +6.2."
           },
           {
             "title": "2026-os szezon",
@@ -2422,8 +2530,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.24,
-            "detail": "BUF: Keleki Latu (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: Landon Jackson (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; BUF: Dalton Kincaid (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: DJ Moore (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jalen Reagor (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jonah Savaiinaea (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; MIA: JuJu Brents (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Zayne Anderson (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Jarrett Kingston (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.24 pont, vendég oldal felé.",
+            "impact": -0.05,
+            "detail": "BUF: Keleki Latu (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: Landon Jackson (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; BUF: Dalton Kincaid (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: DJ Moore (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jalen Reagor (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jonah Savaiinaea (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; MIA: JuJu Brents (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Zayne Anderson (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.05 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -2440,13 +2548,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 44.4 (alap 44.5, sérülési korrekció -0.12), referencia 43.5; eltérés +0.9, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 44.4 (alap 44.5, sérülési korrekció -0.07), referencia 43.5; eltérés +0.9, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -2481,8 +2589,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.12,
-            "detail": "BUF: Keleki Latu (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: Landon Jackson (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; BUF: Dalton Kincaid (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: DJ Moore (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jalen Reagor (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jonah Savaiinaea (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; MIA: JuJu Brents (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Zayne Anderson (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Jarrett Kingston (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.12 pont, alacsonyabb total felé.",
+            "impact": -0.07,
+            "detail": "BUF: Keleki Latu (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: Landon Jackson (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; BUF: Dalton Kincaid (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; BUF: DJ Moore (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jalen Reagor (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; MIA: Jonah Savaiinaea (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; MIA: JuJu Brents (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; MIA: Zayne Anderson (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.07 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -2502,14 +2610,14 @@
         "underRisk": 43.5
       },
       "forecast": {
-        "homeMargin": -11.45,
+        "homeMargin": -11.26,
         "rawHomeMargin": -9.63,
         "marketHomeMargin": -17.5,
-        "spreadEdge": 6.05,
-        "total": 44.38,
+        "spreadEdge": 6.24,
+        "total": 44.43,
         "rawTotal": 45.73,
         "marketTotal": 43.5,
-        "totalEdge": 0.88,
+        "totalEdge": 0.93,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -2521,35 +2629,35 @@
         "expectedAwayPoints": 26.45,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5263,
-        "underProbability": 0.4737,
-        "overFairOdds": 1.9,
-        "underFairOdds": 2.111,
+        "overProbability": 0.5278,
+        "underProbability": 0.4722,
+        "overFairOdds": 1.895,
+        "underFairOdds": 2.118,
         "moneylineProbabilities": {
           "modelHome": 0.2032,
           "modelAway": 0.7968,
-          "marketHomeNoVig": 0.096,
-          "marketAwayNoVig": 0.904,
-          "homeProbabilityEdge": 0.1072
+          "marketHomeNoVig": 0.1105,
+          "marketAwayNoVig": 0.8895,
+          "homeProbabilityEdge": 0.0927
         },
         "baseHomeMargin": -11.21,
         "baseTotal": 44.5,
-        "injurySpreadAdjustment": -0.24,
-        "injuryTotalAdjustment": -0.12,
+        "injurySpreadAdjustment": -0.05,
+        "injuryTotalAdjustment": -0.07,
         "injuryApplied": true
       },
       "market": {
         "spread_line": -17.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": -1600.0,
-        "home_moneyline": 900.0
+        "away_moneyline": -1240.0,
+        "home_moneyline": 770.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.24,
-        "totalAdjustment": -0.12,
+        "spreadAdjustment": -0.05,
+        "totalAdjustment": -0.07,
         "awayBurden": 0.42,
-        "homeBurden": 0.66,
+        "homeBurden": 0.47,
         "keyDrivers": [],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
@@ -2557,16 +2665,6 @@
         "appliedToForecast": true
       },
       "injuries": [
-        {
-          "team": "MIA",
-          "name": "Jarrett Kingston",
-          "position": "OT",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.19,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
         {
           "team": "BUF",
           "name": "Landon Jackson",
@@ -2665,7 +2763,7 @@
         "kind": "MONEYLINE",
         "label": "NYJ",
         "confidence": 58,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2724,7 +2822,7 @@
         "kind": "SPREAD",
         "label": "NYJ +4.5",
         "confidence": 65,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2777,7 +2875,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2865,9 +2963,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5224,
           "modelAway": 0.4776,
-          "marketHomeNoVig": 0.3532,
-          "marketAwayNoVig": 0.6468,
-          "homeProbabilityEdge": 0.1691
+          "marketHomeNoVig": 0.3544,
+          "marketAwayNoVig": 0.6456,
+          "homeProbabilityEdge": 0.1679
         },
         "baseHomeMargin": 0.76,
         "baseTotal": 39.09,
@@ -2879,8 +2977,8 @@
         "spread_line": -4.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 37.5,
-        "away_moneyline": -206.0,
-        "home_moneyline": 172.0
+        "away_moneyline": -205.0,
+        "home_moneyline": 171.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.24,
@@ -2962,7 +3060,7 @@
         "kind": "MONEYLINE",
         "label": "LA",
         "confidence": 58,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3021,7 +3119,7 @@
         "kind": "SPREAD",
         "label": "TB +3.5",
         "confidence": 62,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3074,7 +3172,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3162,9 +3260,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4833,
           "modelAway": 0.5167,
-          "marketHomeNoVig": 0.3695,
-          "marketAwayNoVig": 0.6305,
-          "homeProbabilityEdge": 0.1138
+          "marketHomeNoVig": 0.3652,
+          "marketAwayNoVig": 0.6348,
+          "homeProbabilityEdge": 0.1181
         },
         "baseHomeMargin": -0.57,
         "baseTotal": 42.22,
@@ -3176,8 +3274,8 @@
         "spread_line": -3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": -191.0,
-        "home_moneyline": 160.0
+        "away_moneyline": -195.0,
+        "home_moneyline": 163.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.14,
@@ -3298,14 +3396,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "PIT",
-        "confidence": 58,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "confidence": 59,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -0.9 (alap -1.5, sérülési korrekció +0.67)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -1.4 (alap -1.7, sérülési korrekció +0.32)."
           },
           {
             "title": "2026-os szezon",
@@ -3335,13 +3433,13 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin -1.5 (hazai handicap +1.5)."
+            "detail": "A referencia piaci hazai margin -2.5 (hazai handicap +2.5)."
           },
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.67,
-            "detail": "PIT: Mason Rudolph (QB) — OUT, Strain [biztos hiányzó; lehetséges hatás: irányító/passing offense]; PIT: Pat Freiermuth (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; PIT: Jamel Dean (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PIT: Donte Kent (CB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TEN: Carnell Tate (WR) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TEN: Truman Jones (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: John Franklin-Myers (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: Cor'Dale Flott (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.67 pont, hazai oldal felé.",
+            "impact": 0.32,
+            "detail": "PIT: Mason Rudolph (QB) — OUT, Strain [biztos hiányzó; lehetséges hatás: irányító/passing offense]; PIT: Pat Freiermuth (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; PIT: Jamel Dean (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; TEN: Carnell Tate (WR) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TEN: Truman Jones (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: John Franklin-Myers (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: Cor'Dale Flott (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.32 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3358,13 +3456,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin -0.9, piaci margin -1.5; edge +0.6, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin -1.4, piaci margin -2.5; edge +1.1, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3393,8 +3491,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.67,
-            "detail": "PIT: Mason Rudolph (QB) — OUT, Strain [biztos hiányzó; lehetséges hatás: irányító/passing offense]; PIT: Pat Freiermuth (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; PIT: Jamel Dean (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PIT: Donte Kent (CB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TEN: Carnell Tate (WR) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TEN: Truman Jones (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: John Franklin-Myers (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: Cor'Dale Flott (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.67 pont, hazai oldal felé.",
+            "impact": 0.32,
+            "detail": "PIT: Mason Rudolph (QB) — OUT, Strain [biztos hiányzó; lehetséges hatás: irányító/passing offense]; PIT: Pat Freiermuth (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; PIT: Jamel Dean (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; TEN: Carnell Tate (WR) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TEN: Truman Jones (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: John Franklin-Myers (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: Cor'Dale Flott (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.32 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3411,13 +3509,13 @@
         "kind": "OVER",
         "label": "Over 37.5",
         "confidence": 58,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 40.3 (alap 40.3, sérülési korrekció -0.04), referencia 37.5; edge +2.8."
+            "detail": "Sérülésekkel korrigált total 40.2 (alap 40.3, sérülési korrekció -0.16), referencia 37.5; edge +2.7."
           },
           {
             "title": "2026-os szezon",
@@ -3452,8 +3550,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.04,
-            "detail": "PIT: Mason Rudolph (QB) — OUT, Strain [biztos hiányzó; lehetséges hatás: irányító/passing offense]; PIT: Pat Freiermuth (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; PIT: Jamel Dean (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PIT: Donte Kent (CB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: passzvédekezés/coverage]; TEN: Carnell Tate (WR) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TEN: Truman Jones (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: John Franklin-Myers (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: Cor'Dale Flott (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.04 pont, alacsonyabb total felé.",
+            "impact": -0.16,
+            "detail": "PIT: Mason Rudolph (QB) — OUT, Strain [biztos hiányzó; lehetséges hatás: irányító/passing offense]; PIT: Pat Freiermuth (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; PIT: Jamel Dean (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; TEN: Carnell Tate (WR) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; TEN: Truman Jones (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: John Franklin-Myers (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; TEN: Cor'Dale Flott (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage] | Beépített modellhatás: 0.16 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3473,14 +3571,14 @@
         "underRisk": 37.5
       },
       "forecast": {
-        "homeMargin": -0.87,
+        "homeMargin": -1.42,
         "rawHomeMargin": -1.55,
-        "marketHomeMargin": -1.5,
-        "spreadEdge": 0.63,
-        "total": 40.28,
+        "marketHomeMargin": -2.5,
+        "spreadEdge": 1.08,
+        "total": 40.16,
         "rawTotal": 43.77,
         "marketTotal": 37.5,
-        "totalEdge": 2.78,
+        "totalEdge": 2.66,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -3492,38 +3590,37 @@
         "expectedAwayPoints": 23.58,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5825,
-        "underProbability": 0.4175,
-        "overFairOdds": 1.717,
-        "underFairOdds": 2.395,
+        "overProbability": 0.579,
+        "underProbability": 0.421,
+        "overFairOdds": 1.727,
+        "underFairOdds": 2.375,
         "moneylineProbabilities": {
-          "modelHome": 0.4545,
-          "modelAway": 0.5455,
-          "marketHomeNoVig": 0.4684,
-          "marketAwayNoVig": 0.5316,
-          "homeProbabilityEdge": -0.0139
+          "modelHome": 0.4486,
+          "modelAway": 0.5514,
+          "marketHomeNoVig": 0.4466,
+          "marketAwayNoVig": 0.5534,
+          "homeProbabilityEdge": 0.002
         },
-        "baseHomeMargin": -1.54,
+        "baseHomeMargin": -1.74,
         "baseTotal": 40.32,
-        "injurySpreadAdjustment": 0.67,
-        "injuryTotalAdjustment": -0.04,
+        "injurySpreadAdjustment": 0.32,
+        "injuryTotalAdjustment": -0.16,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": -1.5,
+        "spread_line": -2.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 37.5,
-        "away_moneyline": -124.0,
-        "home_moneyline": 105.0
+        "away_moneyline": -136.0,
+        "home_moneyline": 115.0
       },
       "injuryImpact": {
-        "spreadAdjustment": 0.67,
-        "totalAdjustment": -0.04,
-        "awayBurden": 1.16,
+        "spreadAdjustment": 0.32,
+        "totalAdjustment": -0.16,
+        "awayBurden": 0.81,
         "homeBurden": 0.49,
         "keyDrivers": [
-          "Mason Rudolph OUT: 0.60 pt",
-          "Donte Kent OUT: 0.35 pt"
+          "Mason Rudolph OUT: 0.60 pt"
         ],
         "model": "provisional-injury-impact-v1.1-depth-role",
         "calibrated": false,
@@ -3540,16 +3637,6 @@
           "importance": "NAGY",
           "modelPoints": 0.6,
           "consequence": "biztos hiányzó; lehetséges hatás: irányító/passing offense"
-        },
-        {
-          "team": "PIT",
-          "name": "Donte Kent",
-          "position": "CB",
-          "status": "OUT",
-          "injury": "Surgery",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: passzvédekezés/coverage"
         },
         {
           "team": "PIT",
@@ -3628,14 +3715,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "LV",
-        "confidence": 62,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "confidence": 63,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -4.2 (alap -4.3, sérülési korrekció +0.10)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -4.9 (alap -4.4, sérülési korrekció -0.46)."
           },
           {
             "title": "2026-os szezon",
@@ -3665,13 +3752,13 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin -5.5 (hazai handicap +5.5)."
+            "detail": "A referencia piaci hazai margin -6.0 (hazai handicap +6.0)."
           },
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.1,
-            "detail": "LV: Michael Mayer (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Tyler Linderbaum (C) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; LV: Ian Thomas (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Taron Johnson (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Jon Gaines II (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Josh Sweat (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, hazai oldal felé.",
+            "impact": -0.46,
+            "detail": "LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Ian Thomas (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Jon Gaines II (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Josh Sweat (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.46 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3688,13 +3775,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin -4.2, piaci margin -5.5; edge +1.3, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin -4.9, piaci margin -6.0; edge +1.1, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3723,8 +3810,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.1,
-            "detail": "LV: Michael Mayer (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Tyler Linderbaum (C) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; LV: Ian Thomas (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Taron Johnson (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Jon Gaines II (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Josh Sweat (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, hazai oldal felé.",
+            "impact": -0.46,
+            "detail": "LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Ian Thomas (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Jon Gaines II (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Josh Sweat (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.46 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3741,13 +3828,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 47.6 (alap 47.8, sérülési korrekció -0.18), referencia 46.5; eltérés +1.1, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 47.7 (alap 47.8, sérülési korrekció -0.10), referencia 46.5; eltérés +1.2, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3782,8 +3869,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.18,
-            "detail": "LV: Michael Mayer (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Tyler Linderbaum (C) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; LV: Ian Thomas (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Taron Johnson (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Jon Gaines II (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Josh Sweat (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.18 pont, alacsonyabb total felé.",
+            "impact": -0.1,
+            "detail": "LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Ian Thomas (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Jon Gaines II (G) — OUT, Not Specified [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; ARI: Josh Sweat (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3803,14 +3890,14 @@
         "underRisk": 46.5
       },
       "forecast": {
-        "homeMargin": -4.2,
+        "homeMargin": -4.86,
         "rawHomeMargin": -4.0,
-        "marketHomeMargin": -5.5,
-        "spreadEdge": 1.3,
-        "total": 47.62,
+        "marketHomeMargin": -6.0,
+        "spreadEdge": 1.14,
+        "total": 47.7,
         "rawTotal": 49.39,
         "marketTotal": 46.5,
-        "totalEdge": 1.12,
+        "totalEdge": 1.2,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -3822,37 +3909,36 @@
         "expectedAwayPoints": 25.94,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5335,
-        "underProbability": 0.4665,
-        "overFairOdds": 1.875,
-        "underFairOdds": 2.143,
+        "overProbability": 0.5358,
+        "underProbability": 0.4642,
+        "overFairOdds": 1.866,
+        "underFairOdds": 2.154,
         "moneylineProbabilities": {
-          "modelHome": 0.375,
-          "modelAway": 0.625,
-          "marketHomeNoVig": 0.2904,
-          "marketAwayNoVig": 0.7096,
-          "homeProbabilityEdge": 0.0846
+          "modelHome": 0.3722,
+          "modelAway": 0.6278,
+          "marketHomeNoVig": 0.2994,
+          "marketAwayNoVig": 0.7006,
+          "homeProbabilityEdge": 0.0728
         },
-        "baseHomeMargin": -4.3,
+        "baseHomeMargin": -4.4,
         "baseTotal": 47.8,
-        "injurySpreadAdjustment": 0.1,
-        "injuryTotalAdjustment": -0.18,
+        "injurySpreadAdjustment": -0.46,
+        "injuryTotalAdjustment": -0.1,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": -5.5,
+        "spread_line": -6.0,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 46.5,
-        "away_moneyline": -282.0,
-        "home_moneyline": 231.0
+        "away_moneyline": -269.0,
+        "home_moneyline": 221.0
       },
       "injuryImpact": {
-        "spreadAdjustment": 0.1,
-        "totalAdjustment": -0.18,
-        "awayBurden": 0.93,
+        "spreadAdjustment": -0.46,
+        "totalAdjustment": -0.1,
+        "awayBurden": 0.37,
         "homeBurden": 0.83,
         "keyDrivers": [
-          "Tyler Linderbaum OUT: 0.35 pt",
           "Jon Gaines II OUT: 0.35 pt"
         ],
         "model": "provisional-injury-impact-v1.1-depth-role",
@@ -3861,16 +3947,6 @@
         "appliedToForecast": true
       },
       "injuries": [
-        {
-          "team": "LV",
-          "name": "Tyler Linderbaum",
-          "position": "C",
-          "status": "OUT",
-          "injury": "Surgery",
-          "importance": "KÖZEPES",
-          "modelPoints": 0.35,
-          "consequence": "biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás"
-        },
         {
           "team": "ARI",
           "name": "Jon Gaines II",
@@ -3903,16 +3979,6 @@
         },
         {
           "team": "LV",
-          "name": "Taron Johnson",
-          "position": "CB",
-          "status": "QUESTIONABLE",
-          "injury": "Concussion",
-          "importance": "KIS",
-          "modelPoints": 0.12,
-          "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "LV",
           "name": "Jeremy Chinn",
           "position": "S",
           "status": "QUESTIONABLE",
@@ -3930,16 +3996,6 @@
           "importance": "KIS",
           "modelPoints": 0.1,
           "consequence": "kérdéses; lehetséges hatás: passzvédekezés/coverage"
-        },
-        {
-          "team": "LV",
-          "name": "Michael Mayer",
-          "position": "TE",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: passzjáték és célpontmélység"
         },
         {
           "team": "LV",
@@ -3999,13 +4055,13 @@
         "kind": "MONEYLINE",
         "label": "CHI",
         "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +2.5 (alap +2.2, sérülési korrekció +0.25)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +2.4 (alap +2.2, sérülési korrekció +0.19)."
           },
           {
             "title": "2026-os szezon",
@@ -4040,8 +4096,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.25,
-            "detail": "DET: Chris Hubbard (G) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DET: Blake Miller (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Brian Branch (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; DET: Jahmyr Gibbs (RB) — QUESTIONABLE, Bruise [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; DET: Devin Cochran (OT) — QUESTIONABLE, Surgery [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Tyler Lacy (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DET: Isiah Pacheco (RB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Kyle Monangai (RB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Clark Phillips III (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Buddy Johnson (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyler Gordon (CB) — DOUBTFUL, Strain [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Jonah Jackson (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.25 pont, hazai oldal felé.",
+            "impact": 0.19,
+            "detail": "DET: Blake Miller (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Chris Hubbard (G) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DET: Jahmyr Gibbs (RB) — QUESTIONABLE, Bruise [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; DET: Brian Branch (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; DET: Devin Cochran (OT) — QUESTIONABLE, Surgery [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Tyler Lacy (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyle Monangai (RB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Clark Phillips III (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Buddy Johnson (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyler Gordon (CB) — DOUBTFUL, Strain [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Jonah Jackson (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.19 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4058,13 +4114,13 @@
         "kind": "SPREAD",
         "label": "DET +5.5",
         "confidence": 62,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +2.5 (alap +2.2, sérülési korrekció +0.25), piaci margin +5.5; edge -3.0."
+            "detail": "Sérülésekkel korrigált hazai margin +2.4 (alap +2.2, sérülési korrekció +0.19), piaci margin +5.5; edge -3.1."
           },
           {
             "title": "2026-os szezon",
@@ -4093,8 +4149,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.25,
-            "detail": "DET: Chris Hubbard (G) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DET: Blake Miller (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Brian Branch (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; DET: Jahmyr Gibbs (RB) — QUESTIONABLE, Bruise [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; DET: Devin Cochran (OT) — QUESTIONABLE, Surgery [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Tyler Lacy (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DET: Isiah Pacheco (RB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Kyle Monangai (RB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Clark Phillips III (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Buddy Johnson (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyler Gordon (CB) — DOUBTFUL, Strain [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Jonah Jackson (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.25 pont, hazai oldal felé.",
+            "impact": 0.19,
+            "detail": "DET: Blake Miller (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Chris Hubbard (G) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DET: Jahmyr Gibbs (RB) — QUESTIONABLE, Bruise [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; DET: Brian Branch (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; DET: Devin Cochran (OT) — QUESTIONABLE, Surgery [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Tyler Lacy (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyle Monangai (RB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Clark Phillips III (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Buddy Johnson (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyler Gordon (CB) — DOUBTFUL, Strain [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Jonah Jackson (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.19 pont, hazai oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4111,13 +4167,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 48.4 (alap 48.5, sérülési korrekció -0.12), referencia 49.5; eltérés -1.1, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 48.4 (alap 48.5, sérülési korrekció -0.10), referencia 49.5; eltérés -1.1, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -4152,8 +4208,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.12,
-            "detail": "DET: Chris Hubbard (G) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DET: Blake Miller (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Brian Branch (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; DET: Jahmyr Gibbs (RB) — QUESTIONABLE, Bruise [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; DET: Devin Cochran (OT) — QUESTIONABLE, Surgery [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Tyler Lacy (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DET: Isiah Pacheco (RB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Kyle Monangai (RB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Clark Phillips III (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Buddy Johnson (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyler Gordon (CB) — DOUBTFUL, Strain [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Jonah Jackson (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.12 pont, alacsonyabb total felé.",
+            "impact": -0.1,
+            "detail": "DET: Blake Miller (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Chris Hubbard (G) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass protection és futásblokkolás]; DET: Jahmyr Gibbs (RB) — QUESTIONABLE, Bruise [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; DET: Brian Branch (S) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; DET: Devin Cochran (OT) — QUESTIONABLE, Surgery [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; DET: Tyler Lacy (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyle Monangai (RB) — OUT, Sprain [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection]; CHI: Clark Phillips III (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Buddy Johnson (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CHI: Kyler Gordon (CB) — DOUBTFUL, Strain [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CHI: Jonah Jackson (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás] | Beépített modellhatás: 0.10 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4173,14 +4229,14 @@
         "underRisk": 49.5
       },
       "forecast": {
-        "homeMargin": 2.46,
+        "homeMargin": 2.4,
         "rawHomeMargin": 1.39,
         "marketHomeMargin": 5.5,
-        "spreadEdge": -3.04,
-        "total": 48.35,
+        "spreadEdge": -3.1,
+        "total": 48.37,
         "rawTotal": 47.22,
         "marketTotal": 49.5,
-        "totalEdge": -1.15,
+        "totalEdge": -1.13,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -4192,34 +4248,34 @@
         "expectedAwayPoints": 23.99,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.4657,
-        "underProbability": 0.5343,
-        "overFairOdds": 2.148,
-        "underFairOdds": 1.871,
+        "overProbability": 0.4662,
+        "underProbability": 0.5338,
+        "overFairOdds": 2.145,
+        "underFairOdds": 1.874,
         "moneylineProbabilities": {
           "modelHome": 0.5651,
           "modelAway": 0.4349,
-          "marketHomeNoVig": 0.6652,
-          "marketAwayNoVig": 0.3348,
-          "homeProbabilityEdge": -0.1001
+          "marketHomeNoVig": 0.6663,
+          "marketAwayNoVig": 0.3337,
+          "homeProbabilityEdge": -0.1012
         },
         "baseHomeMargin": 2.21,
         "baseTotal": 48.47,
-        "injurySpreadAdjustment": 0.25,
-        "injuryTotalAdjustment": -0.12,
+        "injurySpreadAdjustment": 0.19,
+        "injuryTotalAdjustment": -0.1,
         "injuryApplied": true
       },
       "market": {
         "spread_line": 5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 49.5,
-        "away_moneyline": 187.0,
-        "home_moneyline": -225.0
+        "away_moneyline": 188.0,
+        "home_moneyline": -226.0
       },
       "injuryImpact": {
-        "spreadAdjustment": 0.25,
-        "totalAdjustment": -0.12,
-        "awayBurden": 1.05,
+        "spreadAdjustment": 0.19,
+        "totalAdjustment": -0.1,
+        "awayBurden": 0.98,
         "homeBurden": 0.79,
         "keyDrivers": [
           "Chris Hubbard OUT: 0.35 pt"
@@ -4339,16 +4395,6 @@
           "importance": "KIS",
           "modelPoints": 0.06,
           "consequence": "kérdéses; lehetséges hatás: futójáték és checkdown/pass protection"
-        },
-        {
-          "team": "DET",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "status": "QUESTIONABLE",
-          "injury": "Sprain",
-          "importance": "KIS",
-          "modelPoints": 0.06,
-          "consequence": "kérdéses; lehetséges hatás: futójáték és checkdown/pass protection"
         }
       ],
       "injurySource": "ESPN core injury feed",
@@ -4368,13 +4414,13 @@
         "kind": "MONEYLINE",
         "label": "SF",
         "confidence": 71,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +12.3 (alap +13.1, sérülési korrekció -0.81)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +12.5 (alap +13.1, sérülési korrekció -0.63)."
           },
           {
             "title": "2026-os szezon",
@@ -4409,8 +4455,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.81,
-            "detail": "PHI: Riq Woolen (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Will Shipley (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; PHI: Jonathan Jones (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Darius Cooper (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Dominick Puni (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; SF: Mykel Williams (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Romello Height (DE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Deommodore Lenoir (CB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Deebo Samuel Sr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Ji'Ayir Brown (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Mike Evans (WR) — QUESTIONABLE, Tendinitis [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Isaac Guerendo (RB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 0.81 pont, vendég oldal felé.",
+            "impact": -0.63,
+            "detail": "PHI: Riq Woolen (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Will Shipley (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; PHI: Jonathan Jones (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Darius Cooper (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Dominick Puni (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; SF: Mykel Williams (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Romello Height (DE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Deommodore Lenoir (CB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Deebo Samuel Sr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Ji'Ayir Brown (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Mike Evans (WR) — QUESTIONABLE, Tendinitis [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.63 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4427,13 +4473,13 @@
         "kind": "SPREAD",
         "label": "PHI +16.5",
         "confidence": 64,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +12.3 (alap +13.1, sérülési korrekció -0.81), piaci margin +16.5; edge -4.2."
+            "detail": "Sérülésekkel korrigált hazai margin +12.5 (alap +13.1, sérülési korrekció -0.63), piaci margin +16.5; edge -4.0."
           },
           {
             "title": "2026-os szezon",
@@ -4462,8 +4508,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.81,
-            "detail": "PHI: Riq Woolen (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Will Shipley (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; PHI: Jonathan Jones (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Darius Cooper (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Dominick Puni (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; SF: Mykel Williams (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Romello Height (DE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Deommodore Lenoir (CB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Deebo Samuel Sr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Ji'Ayir Brown (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Mike Evans (WR) — QUESTIONABLE, Tendinitis [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Isaac Guerendo (RB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 0.81 pont, vendég oldal felé.",
+            "impact": -0.63,
+            "detail": "PHI: Riq Woolen (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Will Shipley (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; PHI: Jonathan Jones (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Darius Cooper (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Dominick Puni (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; SF: Mykel Williams (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Romello Height (DE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Deommodore Lenoir (CB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Deebo Samuel Sr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Ji'Ayir Brown (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Mike Evans (WR) — QUESTIONABLE, Tendinitis [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.63 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4480,13 +4526,13 @@
         "kind": "OVER",
         "label": "Over 40.5",
         "confidence": 57,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 43.0 (alap 43.0, sérülési korrekció +0.04), referencia 40.5; edge +2.5."
+            "detail": "Sérülésekkel korrigált total 43.1 (alap 43.0, sérülési korrekció +0.09), referencia 40.5; edge +2.6."
           },
           {
             "title": "2026-os szezon",
@@ -4521,8 +4567,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.04,
-            "detail": "PHI: Riq Woolen (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Will Shipley (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; PHI: Jonathan Jones (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Darius Cooper (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Dominick Puni (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; SF: Mykel Williams (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Romello Height (DE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Deommodore Lenoir (CB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Deebo Samuel Sr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Ji'Ayir Brown (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Mike Evans (WR) — QUESTIONABLE, Tendinitis [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Isaac Guerendo (RB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection] | Beépített modellhatás: 0.04 pont, magasabb total felé.",
+            "impact": 0.09,
+            "detail": "PHI: Riq Woolen (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Will Shipley (RB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; PHI: Jonathan Jones (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; PHI: Darius Cooper (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Dominick Puni (G) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; SF: Mykel Williams (DE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Romello Height (DE) — OUT, Sprain [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; SF: Deommodore Lenoir (CB) — QUESTIONABLE, Sprain [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Deebo Samuel Sr. (WR) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; SF: Ji'Ayir Brown (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; SF: Mike Evans (WR) — QUESTIONABLE, Tendinitis [kérdéses; lehetséges hatás: passzjáték és célpontmélység] | Beépített modellhatás: 0.09 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4542,14 +4588,14 @@
         "underRisk": 40.5
       },
       "forecast": {
-        "homeMargin": 12.29,
+        "homeMargin": 12.47,
         "rawHomeMargin": 12.25,
         "marketHomeMargin": 16.5,
-        "spreadEdge": -4.21,
-        "total": 43.04,
+        "spreadEdge": -4.03,
+        "total": 43.09,
         "rawTotal": 46.06,
         "marketTotal": 40.5,
-        "totalEdge": 2.54,
+        "totalEdge": 2.59,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -4561,35 +4607,35 @@
         "expectedAwayPoints": 20.22,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5755,
-        "underProbability": 0.4245,
-        "overFairOdds": 1.738,
-        "underFairOdds": 2.356,
+        "overProbability": 0.577,
+        "underProbability": 0.423,
+        "overFairOdds": 1.733,
+        "underFairOdds": 2.364,
         "moneylineProbabilities": {
           "modelHome": 0.8341,
           "modelAway": 0.1659,
-          "marketHomeNoVig": 0.9067,
-          "marketAwayNoVig": 0.0933,
-          "homeProbabilityEdge": -0.0726
+          "marketHomeNoVig": 0.911,
+          "marketAwayNoVig": 0.089,
+          "homeProbabilityEdge": -0.0769
         },
         "baseHomeMargin": 13.1,
         "baseTotal": 43.0,
-        "injurySpreadAdjustment": -0.81,
-        "injuryTotalAdjustment": 0.04,
+        "injurySpreadAdjustment": -0.63,
+        "injuryTotalAdjustment": 0.09,
         "injuryApplied": true
       },
       "market": {
         "spread_line": 16.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
-        "away_moneyline": 930.0,
-        "home_moneyline": -1680.0
+        "away_moneyline": 980.0,
+        "home_moneyline": -1820.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.81,
-        "totalAdjustment": 0.04,
+        "spreadAdjustment": -0.63,
+        "totalAdjustment": 0.09,
         "awayBurden": 0.43,
-        "homeBurden": 1.24,
+        "homeBurden": 1.06,
         "keyDrivers": [
           "Romello Height OUT: 0.35 pt"
         ],
@@ -4608,16 +4654,6 @@
           "importance": "KÖZEPES",
           "modelPoints": 0.35,
           "consequence": "biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "SF",
-          "name": "Isaac Guerendo",
-          "position": "RB",
-          "status": "OUT",
-          "injury": "Surgery",
-          "importance": "KIS",
-          "modelPoints": 0.18,
-          "consequence": "biztos hiányzó; lehetséges hatás: futójáték és checkdown/pass protection"
         },
         {
           "team": "PHI",
@@ -4736,14 +4772,14 @@
       "moneyline": {
         "kind": "MONEYLINE",
         "label": "DEN",
-        "confidence": 59,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "confidence": 58,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -1.4 (alap -1.0, sérülési korrekció -0.40)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -1.2 (alap -0.9, sérülési korrekció -0.32)."
           },
           {
             "title": "2026-os szezon",
@@ -4773,13 +4809,13 @@
             "title": "Piaci referencia",
             "weight": 10,
             "impact": 0,
-            "detail": "A referencia piaci hazai margin -3.0 (hazai handicap +3.0)."
+            "detail": "A referencia piaci hazai margin -2.5 (hazai handicap +2.5)."
           },
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.4,
-            "detail": "DEN: Jonathon Cooper (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Alex Singleton (LB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Riley Moss (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; NE: Cory Durden (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Darius Muasau (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Christian Elliss (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.40 pont, vendég oldal felé.",
+            "impact": -0.32,
+            "detail": "DEN: Jonathon Cooper (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Alex Singleton (LB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Riley Moss (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; NE: Cory Durden (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Darius Muasau (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.32 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4793,16 +4829,16 @@
         ]
       },
       "spread": {
-        "kind": "SPREAD",
-        "label": "NE +3.0",
-        "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "kind": "NO_BET",
+        "label": "NO BET",
+        "confidence": 0,
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin -1.4 (alap -1.0, sérülési korrekció -0.40), piaci margin -3.0; edge +1.6."
+            "detail": "Sérülésekkel korrigált margin -1.2, piaci margin -2.5; edge +1.3, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -4831,8 +4867,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.4,
-            "detail": "DEN: Jonathon Cooper (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Alex Singleton (LB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Riley Moss (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; NE: Cory Durden (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Darius Muasau (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Christian Elliss (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.40 pont, vendég oldal felé.",
+            "impact": -0.32,
+            "detail": "DEN: Jonathon Cooper (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Alex Singleton (LB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Riley Moss (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; NE: Cory Durden (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Darius Muasau (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.32 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4849,13 +4885,13 @@
         "kind": "OVER",
         "label": "Over 38.5",
         "confidence": 58,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 41.8 (alap 41.9, sérülési korrekció -0.08), referencia 38.5; edge +3.3."
+            "detail": "Sérülésekkel korrigált total 41.8 (alap 41.9, sérülési korrekció -0.10), referencia 38.5; edge +3.3."
           },
           {
             "title": "2026-os szezon",
@@ -4890,8 +4926,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.08,
-            "detail": "DEN: Jonathon Cooper (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Alex Singleton (LB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Riley Moss (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; NE: Cory Durden (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Darius Muasau (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Christian Elliss (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.08 pont, alacsonyabb total felé.",
+            "impact": -0.1,
+            "detail": "DEN: Jonathon Cooper (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Alex Singleton (LB) — OUT, Surgery [biztos hiányzó; lehetséges hatás: pass rush és/vagy futásvédekezés]; DEN: Riley Moss (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; NE: Drake Maye (QB) — OUT, Fracture [biztos hiányzó; lehetséges hatás: irányító/passing offense]; NE: Cory Durden (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; NE: Darius Muasau (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.10 pont, alacsonyabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -4911,14 +4947,14 @@
         "underRisk": 38.5
       },
       "forecast": {
-        "homeMargin": -1.36,
+        "homeMargin": -1.18,
         "rawHomeMargin": -0.45,
-        "marketHomeMargin": -3.0,
-        "spreadEdge": 1.64,
-        "total": 41.81,
+        "marketHomeMargin": -2.5,
+        "spreadEdge": 1.32,
+        "total": 41.79,
         "rawTotal": 46.04,
         "marketTotal": 38.5,
-        "totalEdge": 3.31,
+        "totalEdge": 3.29,
         "leagueTotalPrior": 45.67,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -4930,35 +4966,35 @@
         "expectedAwayPoints": 23.75,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.598,
-        "underProbability": 0.402,
-        "overFairOdds": 1.672,
-        "underFairOdds": 2.487,
+        "overProbability": 0.5974,
+        "underProbability": 0.4026,
+        "overFairOdds": 1.674,
+        "underFairOdds": 2.484,
         "moneylineProbabilities": {
-          "modelHome": 0.4716,
-          "modelAway": 0.5284,
-          "marketHomeNoVig": 0.4183,
-          "marketAwayNoVig": 0.5817,
-          "homeProbabilityEdge": 0.0533
+          "modelHome": 0.4745,
+          "modelAway": 0.5255,
+          "marketHomeNoVig": 0.4365,
+          "marketAwayNoVig": 0.5635,
+          "homeProbabilityEdge": 0.038
         },
-        "baseHomeMargin": -0.96,
+        "baseHomeMargin": -0.86,
         "baseTotal": 41.89,
-        "injurySpreadAdjustment": -0.4,
-        "injuryTotalAdjustment": -0.08,
+        "injurySpreadAdjustment": -0.32,
+        "injuryTotalAdjustment": -0.1,
         "injuryApplied": true
       },
       "market": {
-        "spread_line": -3.0,
+        "spread_line": -2.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 38.5,
-        "away_moneyline": -153.0,
-        "home_moneyline": 130.0
+        "away_moneyline": -142.0,
+        "home_moneyline": 120.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.4,
-        "totalAdjustment": -0.08,
+        "spreadAdjustment": -0.32,
+        "totalAdjustment": -0.1,
         "awayBurden": 0.46,
-        "homeBurden": 0.86,
+        "homeBurden": 0.78,
         "keyDrivers": [
           "Drake Maye OUT: 0.60 pt"
         ],
@@ -5027,16 +5063,6 @@
           "importance": "KIS",
           "modelPoints": 0.09,
           "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
-        },
-        {
-          "team": "NE",
-          "name": "Christian Elliss",
-          "position": "LB",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.09,
-          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
         }
       ],
       "injurySource": "ESPN core injury feed",
@@ -5056,7 +5082,7 @@
         "kind": "MONEYLINE",
         "label": "GB",
         "confidence": 60,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5114,7 +5140,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5166,7 +5192,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2026-12-29T22:44:08.265512+00:00",
+        "updated": "2026-12-30T03:33:47.994411+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5253,9 +5279,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5566,
           "modelAway": 0.4434,
-          "marketHomeNoVig": 0.5996,
-          "marketAwayNoVig": 0.4004,
-          "homeProbabilityEdge": -0.043
+          "marketHomeNoVig": 0.6126,
+          "marketAwayNoVig": 0.3874,
+          "homeProbabilityEdge": -0.056
         },
         "baseHomeMargin": 1.92,
         "baseTotal": 42.82,
@@ -5267,8 +5293,8 @@
         "spread_line": 3.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 41.5,
-        "away_moneyline": 140.0,
-        "home_moneyline": -166.0
+        "away_moneyline": 148.0,
+        "home_moneyline": -176.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.3,
