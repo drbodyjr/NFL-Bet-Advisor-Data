@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 17,
-  "updatedAt": "2027-01-01T06:44:24.483794+00:00",
+  "updatedAt": "2027-01-01T13:46:26.869781+00:00",
   "dataStatus": "HISTORICAL_MARKET_V4",
   "games": [
     {
@@ -245,7 +245,7 @@
         "kind": "MONEYLINE",
         "label": "JAX",
         "confidence": 67,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -295,7 +295,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 17.38°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 17.62°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -304,7 +304,7 @@
         "kind": "SPREAD",
         "label": "JAX -6.5",
         "confidence": 60,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -348,7 +348,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 17.38°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 17.62°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -357,7 +357,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -407,7 +407,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 17.38°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 17.62°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -445,9 +445,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.7302,
           "modelAway": 0.2698,
-          "marketHomeNoVig": 0.7292,
-          "marketAwayNoVig": 0.2708,
-          "homeProbabilityEdge": 0.001
+          "marketHomeNoVig": 0.7182,
+          "marketAwayNoVig": 0.2818,
+          "homeProbabilityEdge": 0.012
         },
         "baseHomeMargin": 8.28,
         "baseTotal": 43.71,
@@ -459,8 +459,8 @@
         "spread_line": 6.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": 255.0,
-        "home_moneyline": -314.0
+        "away_moneyline": 241.0,
+        "home_moneyline": -296.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.33,
@@ -626,7 +626,7 @@
         "kind": "MONEYLINE",
         "label": "KC",
         "confidence": 64,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -676,7 +676,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night 15.39°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 15.73°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -685,7 +685,7 @@
         "kind": "SPREAD",
         "label": "LAC +7.5",
         "confidence": 60,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -729,7 +729,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night 15.39°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 15.73°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -738,7 +738,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -788,7 +788,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night 15.39°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night 15.73°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -826,9 +826,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.3165,
           "modelAway": 0.6835,
-          "marketHomeNoVig": 0.2277,
-          "marketAwayNoVig": 0.7723,
-          "homeProbabilityEdge": 0.0888
+          "marketHomeNoVig": 0.2267,
+          "marketAwayNoVig": 0.7733,
+          "homeProbabilityEdge": 0.0897
         },
         "baseHomeMargin": -6.45,
         "baseTotal": 42.86,
@@ -840,8 +840,8 @@
         "spread_line": -7.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 43.5,
-        "away_moneyline": -409.0,
-        "home_moneyline": 322.0
+        "away_moneyline": -411.0,
+        "home_moneyline": 324.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.62,
@@ -968,7 +968,7 @@
         "kind": "MONEYLINE",
         "label": "NO",
         "confidence": 61,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1018,7 +1018,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 10.88°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 9.44°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1027,7 +1027,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1071,7 +1071,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 10.88°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 9.44°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1080,7 +1080,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1130,7 +1130,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 10.88°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 9.44°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1335,7 +1335,7 @@
         "kind": "MONEYLINE",
         "label": "SEA",
         "confidence": 59,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1385,7 +1385,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 8.05°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 7.93°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1394,7 +1394,7 @@
         "kind": "SPREAD",
         "label": "CAR +3.5",
         "confidence": 61,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1438,7 +1438,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 8.05°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 7.93°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1447,7 +1447,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -1497,7 +1497,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 8.05°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 7.93°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1682,13 +1682,13 @@
         "kind": "MONEYLINE",
         "label": "CLE",
         "confidence": 61,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +3.7 (alap +5.0, sérülési korrekció -1.31)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség +3.6 (alap +5.0, sérülési korrekció -1.43)."
           },
           {
             "title": "2026-os szezon",
@@ -1723,8 +1723,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -1.31,
-            "detail": "IND: Tanor Bortolini (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; IND: Justin Walley (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Denzel Boston (WR) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CLE: Mekhi Blackmon (CB) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Jared Verse (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Emmanuel McNeil-Warren (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tytus Howard (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Elgton Jenkins (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Mason Graham (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Myles Harden (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Ronnie Hickman (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Grant Delpit (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tyson Campbell (CB) — DOUBTFUL, Not Specified [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Mike Hall Jr. (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 1.31 pont, vendég oldal felé.",
+            "impact": -1.43,
+            "detail": "IND: Justin Walley (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Denzel Boston (WR) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CLE: Mekhi Blackmon (CB) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Jared Verse (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Emmanuel McNeil-Warren (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tytus Howard (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Elgton Jenkins (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Mason Graham (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Myles Harden (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Ronnie Hickman (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Grant Delpit (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tyson Campbell (CB) — DOUBTFUL, Not Specified [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Mike Hall Jr. (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 1.43 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -1732,7 +1732,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 2.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 3.03°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1741,13 +1741,13 @@
         "kind": "SPREAD",
         "label": "IND +6.5",
         "confidence": 62,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált hazai margin +3.7 (alap +5.0, sérülési korrekció -1.31), piaci margin +6.5; edge -2.8."
+            "detail": "Sérülésekkel korrigált hazai margin +3.6 (alap +5.0, sérülési korrekció -1.43), piaci margin +6.5; edge -2.9."
           },
           {
             "title": "2026-os szezon",
@@ -1776,8 +1776,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -1.31,
-            "detail": "IND: Tanor Bortolini (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; IND: Justin Walley (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Denzel Boston (WR) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CLE: Mekhi Blackmon (CB) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Jared Verse (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Emmanuel McNeil-Warren (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tytus Howard (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Elgton Jenkins (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Mason Graham (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Myles Harden (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Ronnie Hickman (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Grant Delpit (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tyson Campbell (CB) — DOUBTFUL, Not Specified [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Mike Hall Jr. (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 1.31 pont, vendég oldal felé.",
+            "impact": -1.43,
+            "detail": "IND: Justin Walley (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Denzel Boston (WR) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CLE: Mekhi Blackmon (CB) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Jared Verse (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Emmanuel McNeil-Warren (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tytus Howard (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Elgton Jenkins (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Mason Graham (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Myles Harden (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Ronnie Hickman (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Grant Delpit (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tyson Campbell (CB) — DOUBTFUL, Not Specified [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Mike Hall Jr. (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 1.43 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -1785,7 +1785,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 2.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 3.03°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1794,13 +1794,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 42.3 (alap 42.1, sérülési korrekció +0.23), referencia 41.5; eltérés +0.8, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 42.3 (alap 42.1, sérülési korrekció +0.26), referencia 41.5; eltérés +0.8, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -1835,8 +1835,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.23,
-            "detail": "IND: Tanor Bortolini (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; IND: Justin Walley (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Denzel Boston (WR) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CLE: Mekhi Blackmon (CB) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Jared Verse (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Emmanuel McNeil-Warren (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tytus Howard (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Elgton Jenkins (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Mason Graham (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Myles Harden (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Ronnie Hickman (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Grant Delpit (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tyson Campbell (CB) — DOUBTFUL, Not Specified [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Mike Hall Jr. (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.23 pont, magasabb total felé.",
+            "impact": 0.26,
+            "detail": "IND: Justin Walley (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Denzel Boston (WR) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; CLE: Mekhi Blackmon (CB) — QUESTIONABLE, Hamstring [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Jared Verse (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Emmanuel McNeil-Warren (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tytus Howard (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Elgton Jenkins (C) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; CLE: Mason Graham (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; CLE: Myles Harden (CB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Ronnie Hickman (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Grant Delpit (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Tyson Campbell (CB) — DOUBTFUL, Not Specified [erősen kérdéses; lehetséges hatás: passzvédekezés/coverage]; CLE: Mike Hall Jr. (DT) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.26 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -1844,7 +1844,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 2.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 3.03°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -1856,14 +1856,14 @@
         "underRisk": 41.5
       },
       "forecast": {
-        "homeMargin": 3.73,
+        "homeMargin": 3.61,
         "rawHomeMargin": 4.67,
         "marketHomeMargin": 6.5,
-        "spreadEdge": -2.77,
-        "total": 42.29,
+        "spreadEdge": -2.89,
+        "total": 42.32,
         "rawTotal": 42.75,
         "marketTotal": 41.5,
-        "totalEdge": 0.79,
+        "totalEdge": 0.82,
         "leagueTotalPrior": 45.76,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -1875,10 +1875,10 @@
         "expectedAwayPoints": 20.17,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5237,
-        "underProbability": 0.4763,
-        "overFairOdds": 1.909,
-        "underFairOdds": 2.1,
+        "overProbability": 0.5246,
+        "underProbability": 0.4754,
+        "overFairOdds": 1.906,
+        "underFairOdds": 2.104,
         "moneylineProbabilities": {
           "modelHome": 0.6455,
           "modelAway": 0.3545,
@@ -1888,8 +1888,8 @@
         },
         "baseHomeMargin": 5.04,
         "baseTotal": 42.06,
-        "injurySpreadAdjustment": -1.31,
-        "injuryTotalAdjustment": 0.23,
+        "injurySpreadAdjustment": -1.43,
+        "injuryTotalAdjustment": 0.26,
         "injuryApplied": true
       },
       "market": {
@@ -1900,9 +1900,9 @@
         "home_moneyline": -305.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -1.31,
-        "totalAdjustment": 0.23,
-        "awayBurden": 0.24,
+        "spreadAdjustment": -1.43,
+        "totalAdjustment": 0.26,
+        "awayBurden": 0.12,
         "homeBurden": 1.55,
         "keyDrivers": [],
         "model": "provisional-injury-impact-v1.1-depth-role",
@@ -1929,16 +1929,6 @@
           "injury": "Not Specified",
           "importance": "KIS",
           "modelPoints": 0.19,
-          "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
-        },
-        {
-          "team": "IND",
-          "name": "Tanor Bortolini",
-          "position": "C",
-          "status": "QUESTIONABLE",
-          "injury": "Not Specified",
-          "importance": "KIS",
-          "modelPoints": 0.12,
           "consequence": "kérdéses; lehetséges hatás: pass protection és futásblokkolás"
         },
         {
@@ -2069,7 +2059,7 @@
         "kind": "MONEYLINE",
         "label": "DAL",
         "confidence": 60,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2119,7 +2109,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 17.51°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 17.67°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2128,7 +2118,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2172,7 +2162,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 17.51°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 17.67°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2181,7 +2171,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2231,7 +2221,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 17.51°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 17.67°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2269,9 +2259,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5637,
           "modelAway": 0.4363,
-          "marketHomeNoVig": 0.595,
-          "marketAwayNoVig": 0.405,
-          "homeProbabilityEdge": -0.0313
+          "marketHomeNoVig": 0.5944,
+          "marketAwayNoVig": 0.4056,
+          "homeProbabilityEdge": -0.0307
         },
         "baseHomeMargin": 2.16,
         "baseTotal": 52.55,
@@ -2284,7 +2274,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 53.5,
         "away_moneyline": 137.0,
-        "home_moneyline": -163.0
+        "home_moneyline": -162.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.67,
@@ -2448,7 +2438,7 @@
         "kind": "MONEYLINE",
         "label": "BUF",
         "confidence": 69,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2498,7 +2488,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 22.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 22.7°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2507,7 +2497,7 @@
         "kind": "SPREAD",
         "label": "MIA +16.5",
         "confidence": 67,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2551,7 +2541,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 22.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 22.7°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2560,7 +2550,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2610,7 +2600,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 22.78°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 22.7°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2785,7 +2775,7 @@
         "kind": "MONEYLINE",
         "label": "NYJ",
         "confidence": 59,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2835,7 +2825,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 3.55°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 3.63°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2844,7 +2834,7 @@
         "kind": "SPREAD",
         "label": "NYJ +3.5",
         "confidence": 65,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2888,7 +2878,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 3.55°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 3.63°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2897,7 +2887,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -2947,7 +2937,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 3.55°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 3.63°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -2985,9 +2975,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5283,
           "modelAway": 0.4717,
-          "marketHomeNoVig": 0.3656,
-          "marketAwayNoVig": 0.6344,
-          "homeProbabilityEdge": 0.1627
+          "marketHomeNoVig": 0.3665,
+          "marketAwayNoVig": 0.6335,
+          "homeProbabilityEdge": 0.1618
         },
         "baseHomeMargin": 0.96,
         "baseTotal": 39.65,
@@ -3000,7 +2990,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 38.5,
         "away_moneyline": -194.0,
-        "home_moneyline": 163.0
+        "home_moneyline": 162.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.66,
@@ -3132,7 +3122,7 @@
         "kind": "MONEYLINE",
         "label": "LA",
         "confidence": 58,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3182,7 +3172,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 20.63°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 20.76°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3191,7 +3181,7 @@
         "kind": "SPREAD",
         "label": "TB +3.5",
         "confidence": 62,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3235,7 +3225,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 20.63°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 20.76°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3244,7 +3234,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3294,7 +3284,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear day 20.63°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear day 20.76°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3449,7 +3439,7 @@
         "kind": "MONEYLINE",
         "label": "PIT",
         "confidence": 58,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3499,7 +3489,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 13.8°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 13.36°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3508,7 +3498,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3552,7 +3542,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 13.8°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 13.36°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3561,7 +3551,7 @@
         "kind": "OVER",
         "label": "Over 38.5",
         "confidence": 57,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -3611,7 +3601,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 13.8°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 13.36°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3809,13 +3799,13 @@
         "kind": "MONEYLINE",
         "label": "LV",
         "confidence": 62,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -4.6 (alap -4.1, sérülési korrekció -0.52)."
+            "detail": "Sérülésekkel korrigált becsült hazai pontkülönbség -4.5 (alap -4.1, sérülési korrekció -0.44)."
           },
           {
             "title": "2026-os szezon",
@@ -3850,8 +3840,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.52,
-            "detail": "LV: Ian Thomas (TE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Folorunso Fatukasi (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Trey McBride (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; ARI: Andrew Wingard (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Jedrick Wills Jr. (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; ARI: Cody Simon (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Denzel Burke (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.52 pont, vendég oldal felé.",
+            "impact": -0.44,
+            "detail": "LV: Adam Butler (DT) — QUESTIONABLE, Back [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Ian Thomas (TE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Folorunso Fatukasi (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Trey McBride (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; ARI: Andrew Wingard (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Jedrick Wills Jr. (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; ARI: Cody Simon (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Denzel Burke (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.44 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3859,7 +3849,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 15.01°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 14.91°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3868,13 +3858,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált margin -4.6, piaci margin -4.5; edge -0.1, ami nem éri el a 1.5 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált margin -4.5, piaci margin -4.5; edge -0.0, ami nem éri el a 1.5 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3903,8 +3893,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": -0.52,
-            "detail": "LV: Ian Thomas (TE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Folorunso Fatukasi (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Trey McBride (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; ARI: Andrew Wingard (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Jedrick Wills Jr. (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; ARI: Cody Simon (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Denzel Burke (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.52 pont, vendég oldal felé.",
+            "impact": -0.44,
+            "detail": "LV: Adam Butler (DT) — QUESTIONABLE, Back [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Ian Thomas (TE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Folorunso Fatukasi (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Trey McBride (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; ARI: Andrew Wingard (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Jedrick Wills Jr. (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; ARI: Cody Simon (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Denzel Burke (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.44 pont, vendég oldal felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3912,7 +3902,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 15.01°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 14.91°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3921,13 +3911,13 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
             "weight": 25,
             "impact": 1,
-            "detail": "Sérülésekkel korrigált total 47.8 (alap 47.8, sérülési korrekció +0.02), referencia 46.5; eltérés +1.3, ami nem éri el a 2.0 pontos küszöböt."
+            "detail": "Sérülésekkel korrigált total 47.8 (alap 47.8, sérülési korrekció +0.03), referencia 46.5; eltérés +1.3, ami nem éri el a 2.0 pontos küszöböt."
           },
           {
             "title": "2026-os szezon",
@@ -3962,8 +3952,8 @@
           {
             "title": "Sérülések és kezdők",
             "weight": 10,
-            "impact": 0.02,
-            "detail": "LV: Ian Thomas (TE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Folorunso Fatukasi (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Trey McBride (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; ARI: Andrew Wingard (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Jedrick Wills Jr. (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; ARI: Cody Simon (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Denzel Burke (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.02 pont, magasabb total felé.",
+            "impact": 0.03,
+            "detail": "LV: Adam Butler (DT) — QUESTIONABLE, Back [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Ian Thomas (TE) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; LV: Mike Washington Jr. (RB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: futójáték és checkdown/pass protection]; LV: Folorunso Fatukasi (DT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Maxx Crosby (DE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; LV: Jeremy Chinn (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Kedon Slovis (QB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: irányító/passing offense]; ARI: Trey McBride (TE) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzjáték és célpontmélység]; ARI: Andrew Wingard (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Jedrick Wills Jr. (OT) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass protection és futásblokkolás]; ARI: Cody Simon (LB) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés]; ARI: Denzel Burke (CB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Wydett Williams Jr. (S) — QUESTIONABLE, Not Specified [kérdéses; lehetséges hatás: passzvédekezés/coverage]; ARI: Karson Sharar (LB) — QUESTIONABLE, Concussion [kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés] | Beépített modellhatás: 0.03 pont, magasabb total felé.",
             "source": "ESPN core injury feed",
             "sourcePriority": 1
           },
@@ -3971,7 +3961,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 15.01°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: partly cloudy day 14.91°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -3983,14 +3973,14 @@
         "underRisk": 46.5
       },
       "forecast": {
-        "homeMargin": -4.62,
+        "homeMargin": -4.54,
         "rawHomeMargin": -4.0,
         "marketHomeMargin": -4.5,
-        "spreadEdge": -0.12,
-        "total": 47.83,
+        "spreadEdge": -0.04,
+        "total": 47.84,
         "rawTotal": 49.42,
         "marketTotal": 46.5,
-        "totalEdge": 1.33,
+        "totalEdge": 1.34,
         "leagueTotalPrior": 45.76,
         "sampleReliability": 1.0,
         "spreadThreshold": 1.5,
@@ -4002,10 +3992,10 @@
         "expectedAwayPoints": 25.95,
         "historicalGamesHome": 8,
         "historicalGamesAway": 8,
-        "overProbability": 0.5399,
-        "underProbability": 0.4601,
-        "overFairOdds": 1.852,
-        "underFairOdds": 2.174,
+        "overProbability": 0.5402,
+        "underProbability": 0.4598,
+        "overFairOdds": 1.851,
+        "underFairOdds": 2.175,
         "moneylineProbabilities": {
           "modelHome": 0.3807,
           "modelAway": 0.6193,
@@ -4015,8 +4005,8 @@
         },
         "baseHomeMargin": -4.1,
         "baseTotal": 47.81,
-        "injurySpreadAdjustment": -0.52,
-        "injuryTotalAdjustment": 0.02,
+        "injurySpreadAdjustment": -0.44,
+        "injuryTotalAdjustment": 0.03,
         "injuryApplied": true
       },
       "market": {
@@ -4027,9 +4017,9 @@
         "home_moneyline": 192.0
       },
       "injuryImpact": {
-        "spreadAdjustment": -0.52,
-        "totalAdjustment": 0.02,
-        "awayBurden": 0.46,
+        "spreadAdjustment": -0.44,
+        "totalAdjustment": 0.03,
+        "awayBurden": 0.55,
         "homeBurden": 0.98,
         "keyDrivers": [],
         "model": "provisional-injury-impact-v1.1-depth-role",
@@ -4110,6 +4100,16 @@
         },
         {
           "team": "LV",
+          "name": "Adam Butler",
+          "position": "DT",
+          "status": "QUESTIONABLE",
+          "injury": "Back",
+          "importance": "KIS",
+          "modelPoints": 0.09,
+          "consequence": "kérdéses; lehetséges hatás: pass rush és/vagy futásvédekezés"
+        },
+        {
+          "team": "LV",
           "name": "Ian Thomas",
           "position": "TE",
           "status": "QUESTIONABLE",
@@ -4186,7 +4186,7 @@
         "kind": "MONEYLINE",
         "label": "CHI",
         "confidence": 59,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4236,7 +4236,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 5.69°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 4.39°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4245,7 +4245,7 @@
         "kind": "SPREAD",
         "label": "DET +5.5",
         "confidence": 63,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4289,7 +4289,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 5.69°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 4.39°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4298,7 +4298,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4348,7 +4348,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: cloudy 5.69°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: cloudy 4.39°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4386,9 +4386,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5651,
           "modelAway": 0.4349,
-          "marketHomeNoVig": 0.6719,
-          "marketAwayNoVig": 0.3281,
-          "homeProbabilityEdge": -0.1068
+          "marketHomeNoVig": 0.6729,
+          "marketAwayNoVig": 0.3271,
+          "homeProbabilityEdge": -0.1078
         },
         "baseHomeMargin": 2.21,
         "baseTotal": 48.48,
@@ -4400,8 +4400,8 @@
         "spread_line": 5.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 49.5,
-        "away_moneyline": 193.0,
-        "home_moneyline": -232.0
+        "away_moneyline": 194.0,
+        "home_moneyline": -233.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.37,
@@ -4605,7 +4605,7 @@
         "kind": "MONEYLINE",
         "label": "SF",
         "confidence": 72,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4655,7 +4655,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: rain 14.42°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: rain 13.92°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4664,7 +4664,7 @@
         "kind": "SPREAD",
         "label": "PHI +15.5",
         "confidence": 62,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4708,7 +4708,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: rain 14.42°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: rain 13.92°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -4717,7 +4717,7 @@
         "kind": "OVER",
         "label": "Over 38.5",
         "confidence": 59,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -4767,7 +4767,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: rain 14.42°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: rain 13.92°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -5082,7 +5082,7 @@
         "kind": "MONEYLINE",
         "label": "DEN",
         "confidence": 59,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5132,7 +5132,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night -2.56°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night -1.71°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -5141,7 +5141,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5185,7 +5185,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night -2.56°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night -1.71°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -5194,7 +5194,7 @@
         "kind": "OVER",
         "label": "Over 38.5",
         "confidence": 58,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5244,7 +5244,7 @@
             "title": "Időjárás és stadion",
             "weight": 0,
             "impact": 0,
-            "detail": "Forecast: clear night -2.56°C. Egyelőre kontextus, nem kalibrált modell-súly.",
+            "detail": "Forecast: clear night -1.71°C. Egyelőre kontextus, nem kalibrált modell-súly.",
             "source": "Highlightly NFL API"
           }
         ]
@@ -5282,9 +5282,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.4745,
           "modelAway": 0.5255,
-          "marketHomeNoVig": 0.4311,
-          "marketAwayNoVig": 0.5689,
-          "homeProbabilityEdge": 0.0435
+          "marketHomeNoVig": 0.4269,
+          "marketAwayNoVig": 0.5731,
+          "homeProbabilityEdge": 0.0477
         },
         "baseHomeMargin": -0.86,
         "baseTotal": 41.9,
@@ -5296,8 +5296,8 @@
         "spread_line": -2.5,
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 38.5,
-        "away_moneyline": -145.0,
-        "home_moneyline": 123.0
+        "away_moneyline": -148.0,
+        "home_moneyline": 125.0
       },
       "injuryImpact": {
         "spreadAdjustment": -0.94,
@@ -5462,7 +5462,7 @@
         "kind": "MONEYLINE",
         "label": "GB",
         "confidence": 60,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5520,7 +5520,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5572,7 +5572,7 @@
         "kind": "NO_BET",
         "label": "NO BET",
         "confidence": 0,
-        "updated": "2027-01-01T06:44:24.483794+00:00",
+        "updated": "2027-01-01T13:46:26.869781+00:00",
         "evidence": [
           {
             "title": "Mit lát a modell?",
@@ -5659,9 +5659,9 @@
         "moneylineProbabilities": {
           "modelHome": 0.5566,
           "modelAway": 0.4434,
-          "marketHomeNoVig": 0.6121,
-          "marketAwayNoVig": 0.3879,
-          "homeProbabilityEdge": -0.0555
+          "marketHomeNoVig": 0.6126,
+          "marketAwayNoVig": 0.3874,
+          "homeProbabilityEdge": -0.056
         },
         "baseHomeMargin": 1.92,
         "baseTotal": 42.28,
@@ -5674,7 +5674,7 @@
         "spread_convention": "nflverse_signed_home_margin",
         "total_line": 40.5,
         "away_moneyline": 148.0,
-        "home_moneyline": -175.0
+        "home_moneyline": -176.0
       },
       "injuryImpact": {
         "spreadAdjustment": 0.76,
